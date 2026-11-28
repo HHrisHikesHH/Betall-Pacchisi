@@ -15,6 +15,11 @@ export const ui = {
   soundVolume: 'आवाज़',
   soundVolumeLevels: ['धीमी', 'मध्यम', 'ऊँची'],
   continueReading: 'पढ़ना जारी रखें',
+  readingTime: (minutes: number) => `लगभग ${minutes.toLocaleString('hi-IN-u-nu-deva')} मिनट`,
+  stateNew: 'नई',
+  stateInProgress: 'अधूरी',
+  stateFinished: 'पढ़ ली',
+  startHere: 'यहीं से शुरू करें',
 };
 
 // Interface text for the pothi reader.
@@ -48,7 +53,7 @@ export const readingUi = {
   smaller: 'अक्षर छोटे करें',
   larger: 'अक्षर बड़े करें',
   fontLabel: 'अक्षर शैली',
-  fonts: { tiro: 'तिरो', noto: 'नोटो सेरिफ़', mukta: 'मुक्ता' },
+  fonts: { tiro: 'पोथी', eczar: 'दमदार', kalam: 'हस्तलिखित', mukta: 'सादा' },
   leadingLabel: 'पंक्तियों की दूरी',
   leadings: { compact: 'पास', normal: 'सामान्य', airy: 'खुली' },
   themeLabel: 'पन्ना',
