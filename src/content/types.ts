@@ -44,6 +44,8 @@ export interface Collection {
   title: string;
   subtitle: string;
   intro: string;
+  /** The opening page's hook: a large line, then a smaller one. */
+  hook?: string[];
 }
 
 export interface Neighbours {

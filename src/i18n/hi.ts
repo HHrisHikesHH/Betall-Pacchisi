@@ -22,6 +22,18 @@ export const ui = {
   startHere: 'यहीं से शुरू करें',
 };
 
+const hiNumber = (n: number) => n.toLocaleString('hi-IN-u-nu-deva');
+
+// The opening page: what the pothi holds.
+export const coverUi = {
+  insideLabel: 'इस पोथी में',
+  insideCount: (frame: boolean, tales: number) =>
+    `${frame ? 'कथामुख और ' : ''}${hiNumber(tales)} ${tales === 1 ? 'कथा' : 'कथाएँ'}`,
+  insideMinutes: (low: number, high: number) =>
+    low === high ? `हर कथा लगभग ${hiNumber(low)} मिनट` : `हर कथा ${hiNumber(low)}–${hiNumber(high)} मिनट`,
+  insideRiddle: 'हर कथा के अंत में एक पहेली',
+};
+
 // Interface text for the pothi reader.
 export const pothiUi = {
   open: 'पोथी खोलें',

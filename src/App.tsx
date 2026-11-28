@@ -18,7 +18,7 @@ export function App({ collection = defaultCollection, stories = defaultStories }
   return (
     <ReadingProvider>
       <Routes>
-        <Route index element={<HomePage collection={collection} />} />
+        <Route index element={<HomePage collection={collection} stories={stories} />} />
         <Route path="kathaen" element={<CollectionPage collection={collection} stories={stories} />} />
         <Route
           path="kathaen/:slug"

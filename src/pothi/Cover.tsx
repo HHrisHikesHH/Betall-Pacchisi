@@ -1,4 +1,8 @@
-import { pothiUi } from '../i18n/hi';
+import { coverUi, pothiUi } from '../i18n/hi';
+import { imageFor } from '../scene/images';
+
+/** The opening painting, when it exists: content/images/shared/cover.webp (1920 × 1080, figures on the left). */
+export const COVER_KEY = 'shared/cover';
 
 const GOLD = '#d9b45c';
 const GOLD_PALE = '#f0d894';
@@ -56,26 +60,63 @@ function Board() {
   );
 }
 
+/** A clay diya. Its flame and its light flicker (CSS), unless the reader asks for less motion. */
+function Lamp() {
+  return (
+    <div className="pothi-lamp" aria-hidden="true">
+      <svg viewBox="0 0 80 60" focusable="false">
+        <defs>
+          <radialGradient id="pothi-flame" cx="0.5" cy="0.7" r="0.6">
+            <stop offset="0" stopColor="#fff6d0" />
+            <stop offset="0.45" stopColor="#ffc24a" />
+            <stop offset="1" stopColor="#e2591c" />
+          </radialGradient>
+        </defs>
+        <g className="pothi-flame">
+          <path d="M40 6C47 18 49 27 40 34C31 27 33 18 40 6Z" fill="url(#pothi-flame)" />
+        </g>
+        <path d="M8 36C18 37 30 38 40 38C50 38 62 37 72 36C70 47 57 55 40 55C23 55 10 47 8 36Z" fill="#8a3b1b" />
+        <path d="M8 36C18 37 30 38 40 38C50 38 62 37 72 36C62 41 18 41 8 36Z" fill="#c9692f" />
+        <path d="M18 46C28 50 52 50 62 46" stroke="#5a2410" strokeWidth="2" fill="none" />
+      </svg>
+    </div>
+  );
+}
+
 interface CoverProps {
   title: string;
   subtitle: string;
+  /** A large line, then a smaller one. */
+  hook?: string[];
+  /** What the pothi holds. */
+  facts: string[];
   /** While opening, the cover is only a picture lifting away over the first leaf. */
   opening: boolean;
   onOpen: () => void;
   onOpened: () => void;
 }
 
-export function Cover({ title, subtitle, opening, onOpen, onOpened }: CoverProps) {
+export function Cover({ title, subtitle, hook, facts, opening, onOpen, onOpened }: CoverProps) {
   const Title = opening ? 'div' : 'h1';
+  const painting = imageFor(COVER_KEY);
+  const [large, ...small] = hook ?? [];
   return (
     <div
-      className={opening ? 'pothi-cover pothi-cover--opening' : 'pothi-cover'}
+      className={`pothi-cover pothi-night${painting ? ' pothi-night--painted' : ''}${opening ? ' pothi-cover--opening' : ''}`}
       aria-hidden={opening || undefined}
       inert={opening}
       onAnimationEnd={(event) => {
         if (opening && event.target === event.currentTarget) onOpened();
       }}
     >
+      {painting ? (
+        <>
+          <img className="pothi-night-art" src={painting} alt="" draggable={false} />
+          <p className="pothi-credit pothi-night-credit">{pothiUi.aiCredit}</p>
+        </>
+      ) : (
+        <div className="pothi-night-sky" aria-hidden="true" />
+      )}
       <div className="pothi-cover-column">
         <div className="pothi-bundle">
           <div className="pothi-under" />
@@ -86,7 +127,25 @@ export function Cover({ title, subtitle, opening, onOpen, onOpened }: CoverProps
               <p className="pothi-board-subtitle">{subtitle}</p>
             </div>
           </div>
+          <Lamp />
         </div>
+        {large && (
+          <p className="pothi-hook">
+            <span className="pothi-hook-large">{large}</span>
+            {small.map((line) => (
+              <span key={line} className="pothi-hook-small">
+                {line}
+              </span>
+            ))}
+          </p>
+        )}
+        {facts.length > 0 && (
+          <ul className="pothi-inside" aria-label={coverUi.insideLabel}>
+            {facts.map((fact) => (
+              <li key={fact}>{fact}</li>
+            ))}
+          </ul>
+        )}
         <button type="button" className="pothi-open" onClick={onOpen}>
           {pothiUi.open}
         </button>
