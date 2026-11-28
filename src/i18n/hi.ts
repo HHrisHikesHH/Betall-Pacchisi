@@ -41,6 +41,7 @@ export const pothiUi = {
   rotateTitle: 'फ़ोन घुमाइए',
   rotateBody: 'फ़ोन आड़ा करने पर पोथी पूरी खुलती है।',
   readAnyway: 'ऐसे ही पढ़ें',
+  pause: 'रुकिए, आप क्या कहेंगे?',
 };
 
 // Reading comfort: the "Aa" panel.
