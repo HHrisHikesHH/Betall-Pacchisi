@@ -10,7 +10,7 @@ The 19 first-release tales and the frame (D-038). The long-term goal is 25 (D-00
 | 3 | TC-002 | Three young brahmans who restored a dead girl to life | ADAPT | Moderate to high | `approved` | 2026-11-28, `88cd9b1` | Voice A text (D-078), approved by the user. |
 | 4 | TC-007 | The king who married his dependant to a Nereid (Sattvaśīla) | ADAPT | High | `published-draft` | — | Published as a labelled draft (`do-aanwle`), awaiting the user's review. |
 | 5 | TC-006 | The woman who switched her husband's and brother's heads | ADAPT | High | `published-draft` | — | Published as a labelled draft (`badle-hue-sir`), awaiting the user's review. |
-| 6 | TC-010 | Madanasenā and her rash promise (the "promise tale") | ADAPT | High | `brief` | — |  |
+| 6 | TC-010 | Madanasenā and her rash promise (the "promise tale") | ADAPT | High | `published-draft` | — |  |
 | 7 | TC-003 | The king and the two wise birds: are men or women worse? | MAJOR REWRITE | Moderate | `brief` | — | Brief look done (D-091): test comparison (a), else reject. |
 | 8 | TC-013 | Harisvāmin, who died of poisoned food | ADAPT | High | `brief` | — |  |
 | 9 | TC-015 | The magic pill (Manaḥsvāmin as a woman) | MAJOR REWRITE | Moderate | `brief` | — | D-091: Ś's deceit reasoning; shown with the draft. |
