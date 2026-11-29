@@ -1,0 +1,152 @@
+{
+  "scenes": [
+    {
+      "at": "मुर्दा फिर कंधे",
+      "use": "night-walk"
+    },
+    {
+      "at": "\"शोभावती नाम की",
+      "id": "gauri-festival",
+      "mood": "day",
+      "alt": "गौरी के मंदिर के आगे सरोवर में मेले का स्नान",
+      "prompt": "A great temple of Gauri outside a city, a stepped sacred lake before it crowded with festival bathers; marigolds float on the water; on the steps a young woman wrings out her wet hair, laughing with a friend, while a young washerman on the bank stares at her, forgetting the cloth bundle in his hands.",
+      "characters": [],
+      "ambience": "river",
+      "music": "bansuri",
+      "accent": "none"
+    },
+    {
+      "at": "धवल घर लौटा,",
+      "id": "two-fathers",
+      "mood": "day",
+      "alt": "नीम के नीचे बैठे दो धोबी पिता, पीछे घाट पर सूखते सफ़ेद कपड़े",
+      "prompt": "A village washing ghat: white cloths drying in long rows in the sun; under a neem tree two older washermen sit together as equals, talking and settling a marriage; at the stone a young man holds a wet cloth raised in the air, lost in thought.",
+      "characters": [],
+      "ambience": "river",
+      "music": "bansuri",
+      "accent": "none"
+    },
+    {
+      "at": "कुछ महीने बीते,",
+      "id": "three-on-the-road",
+      "mood": "day",
+      "alt": "रास्ते पर हँसते-बतियाते जाते पति, पत्नी और भाई",
+      "prompt": "A dusty country road between fields: three young washer-folk walk together laughing, the brother with a cloth bundle on his shoulder teasing the husband, the young wife between them; an old smooth burn mark on the brother's left wrist.",
+      "characters": [],
+      "ambience": "forest",
+      "music": "playful",
+      "accent": "none"
+    },
+    {
+      "at": "दोपहर ढलते-ढलते",
+      "id": "temple-gate",
+      "mood": "dusk",
+      "alt": "गौरी के मंदिर की सीढ़ियाँ उतरता युवक, बाहर रुके पत्नी और भाई",
+      "prompt": "Late afternoon at the temple of Gauri: a tall spire, deep doorway with steps leading down into darkness; the young husband descends alone into it, while his wife and her brother wait in the sunlight beside their bundle.",
+      "characters": [],
+      "ambience": "city",
+      "music": "night-drone",
+      "accent": "none"
+    },
+    {
+      "at": "ख़ैर। धवल धूप से",
+      "id": "sanctum-sword",
+      "mood": "fire",
+      "alt": "दीयों से धुँधला गर्भगृह, गौरी की मूर्ति, ज़ंजीर से लटका घंटा और फ़र्श पर तलवार",
+      "prompt": "Inside a dim sanctum lit by small oil lamps: the image of the goddess Gauri with lamplight trembling in her eyes, a heavy bell hanging on an iron chain from the ceiling, old faded stains on the stone floor, and near the wall a forgotten sword lying on the floor; a young man stands at the threshold, looking at it. Uncanny stillness, no violence shown.",
+      "characters": [],
+      "ambience": "silence",
+      "music": "night-drone",
+      "accent": "none"
+    },
+    {
+      "at": "बाहर, धूप में,",
+      "id": "the-bell",
+      "mood": "dusk",
+      "alt": "मंदिर के बाहर गठरी के पास चौंककर भीतर देखते बहन और भाई",
+      "prompt": "Outside the temple in slanting light: the wife, kneeling to retie a cloth bundle, and her brother both turn sharply toward the dark doorway as if a bell has just rung inside; the spire's long shadow creeps toward their feet.",
+      "characters": [],
+      "ambience": "silence",
+      "music": "damru",
+      "accent": "child-silence"
+    },
+    {
+      "at": "वह सीढ़ियाँ उतरी।",
+      "id": "the-finding",
+      "mood": "fire",
+      "alt": "दीये की लौ में फ़र्श पर पड़ी तलवार और डोलती ज़ंजीर के आगे बैठी स्त्री",
+      "prompt": "The dim sanctum: lamplight glints on a sword lying on the floor; the bell chain still sways slightly; the young woman sits collapsed on the stone with her back to us, facing the goddess. What she sees is hidden in deep shadow beyond her; no bodies, no blood, no wounds shown.",
+      "characters": [],
+      "ambience": "silence",
+      "music": "grief-string",
+      "accent": "none"
+    },
+    {
+      "at": "मदनसुन्दरी उठी,",
+      "id": "ashoka-tree",
+      "mood": "dusk",
+      "alt": "सरोवर किनारे अशोक के नीचे हाथ जोड़े अकेली स्त्री, डाल पर डोरी",
+      "prompt": "Dusk by the temple lake: a lone young woman stands with folded hands under an ashoka tree, a plain cord thrown over a low branch above her, an opened cloth bundle of folded washed clothes at her feet. Quiet despair, nothing graphic.",
+      "characters": [],
+      "ambience": "forest",
+      "music": "grief-string",
+      "accent": "none"
+    },
+    {
+      "at": "ख़ैर। फंदा अभी",
+      "id": "voice-from-above",
+      "mood": "dusk",
+      "alt": "अशोक के नीचे ऊपर देखती स्त्री, हाथ से छूटती डोरी",
+      "prompt": "The same ashoka tree: a soft golden light falls from the sky through the leaves; the young woman looks up, astonished, and the cord slips from her hands to the grass. The goddess is felt only as light, not shown.",
+      "characters": [],
+      "ambience": "silence",
+      "music": "bansuri",
+      "accent": "child-silence"
+    },
+    {
+      "at": "इस बार उसने",
+      "id": "the-joining",
+      "mood": "fire",
+      "alt": "दीये की रोशनी में जल्दी-जल्दी झुकी स्त्री, सामने गौरी",
+      "prompt": "In the lamplit sanctum the young woman kneels, seen from behind and to the side, bent forward in urgent, tearful haste, her hands busy and hidden by her body and the shadows; the goddess looks down; the sword lies set aside. No heads or wounds visible.",
+      "characters": [],
+      "ambience": "silence",
+      "music": "damru",
+      "accent": "none"
+    },
+    {
+      "at": "ख़ैर। पत्थर पर",
+      "id": "two-rise",
+      "mood": "fire",
+      "alt": "गर्भगृह में उठकर एक-दूसरे को गले लगाते दो युवक",
+      "prompt": "In the lamplit sanctum two young men, alive and whole, sit up and embrace each other, laughing in surprise; the young woman kneels a little apart, her face caught between joy and a first doubt.",
+      "characters": [],
+      "ambience": "indoors",
+      "music": "playful",
+      "accent": "none"
+    },
+    {
+      "at": "मदनसुन्दरी पीछे",
+      "id": "road-behind",
+      "mood": "day",
+      "alt": "आगे हँसते जाते दो आदमी, पीछे सड़क पर ठिठकी स्त्री",
+      "prompt": "The country road again: two young men walk ahead laughing, one turning to wave her on, an old burn mark on his left wrist; the other carries the bundle and scratches his head with broad, cracked washerman's hands; behind them the young woman stands frozen in the middle of the road.",
+      "characters": [],
+      "ambience": "forest",
+      "music": "playful",
+      "accent": "none"
+    },
+    {
+      "at": "बेताल हँसा,",
+      "use": "betal-argues"
+    },
+    {
+      "at": "फिर बेताल की",
+      "use": "riddle"
+    },
+    {
+      "at": "विक्रम ने कंधे",
+      "use": "verdict"
+    }
+  ]
+}

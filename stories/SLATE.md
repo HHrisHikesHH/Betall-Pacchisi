@@ -8,8 +8,8 @@ The 19 first-release tales and the frame (D-038). The long-term goal is 25 (D-00
 | 1 | TC-001 | The prince who won a wife with his minister's son's help (Padmāvatī) | ADAPT | Moderate | `approved` | 2026-11-27, `c7570c6` | Voice A text (D-078), approved by the user. |
 | 2 | TC-008 | The three fastidious men (food, women, bed) | ADAPT | Moderate to high | `approved` | 2026-11-28, `88cd9b1` | Voice A text (D-078), approved by the user. |
 | 3 | TC-002 | Three young brahmans who restored a dead girl to life | ADAPT | Moderate to high | `approved` | 2026-11-28, `88cd9b1` | Voice A text (D-078), approved by the user. |
-| 4 | TC-007 | The king who married his dependant to a Nereid (Sattvaśīla) | ADAPT | High | `brief` | — |  |
-| 5 | TC-006 | The woman who switched her husband's and brother's heads | ADAPT | High | `brief` | — |  |
+| 4 | TC-007 | The king who married his dependant to a Nereid (Sattvaśīla) | ADAPT | High | `published-draft` | — | Published as a labelled draft (`do-aanwle`), awaiting the user's review. |
+| 5 | TC-006 | The woman who switched her husband's and brother's heads | ADAPT | High | `published-draft` | — | Published as a labelled draft (`badle-hue-sir`), awaiting the user's review. |
 | 6 | TC-010 | Madanasenā and her rash promise (the "promise tale") | ADAPT | High | `brief` | — |  |
 | 7 | TC-003 | The king and the two wise birds: are men or women worse? | MAJOR REWRITE | Moderate | `brief` | — | Brief look done (D-091): test comparison (a), else reject. |
 | 8 | TC-013 | Harisvāmin, who died of poisoned food | ADAPT | High | `brief` | — |  |
