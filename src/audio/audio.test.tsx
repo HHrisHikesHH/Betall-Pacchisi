@@ -130,6 +130,18 @@ describe('prefs', () => {
 
 // ---- engine -----------------------------------------------------------------------------------------------------
 describe('engine', () => {
+  it('rustles a turned leaf only while running, through the capped master', async () => {
+    const engine = createEngine({ createContext: asAudio, random: () => 0.5 });
+    engine.turn(); // stopped: nothing is made
+    expect(contexts).toHaveLength(0);
+    await engine.start();
+    const ctx = contexts[0];
+    const before = ctx.nodes.length;
+    engine.turn();
+    expect(ctx.nodes.length).toBe(before + 3); // source, filter, gain
+    engine.dispose();
+  });
+
   it('creates no AudioContext until start() (no audio before a user gesture)', () => {
     const create = vi.fn(asAudio);
     const engine = createEngine({ createContext: create });

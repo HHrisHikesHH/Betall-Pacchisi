@@ -55,6 +55,18 @@ describe('buildStories', () => {
     expect(() => buildStories({ 'x.md': file({ ...valid, kind: 'prologue' }) })).toThrow(/kind/);
   });
 
+  it('finds the paragraph where the answer begins, by its opening words', () => {
+    const body = 'बेताल ने पूछा।\n\nराजा ने कहा: यह।\n\nबेताल हँसा।';
+    expect(buildStories({ 'x.md': file({ ...valid, answer: 'राजा ने कहा' }, body) })[0].answer).toBe(1);
+    expect(buildStories({ 'x.md': file(valid, body) })[0].answer).toBeUndefined();
+    expect(() => buildStories({ 'x.md': file({ ...valid, answer: 'कोई नहीं' }, body) })).toThrow(/0 paragraphs/);
+    expect(() => buildStories({ 'x.md': file({ ...valid, answer: 'बेताल' }, body) })).toThrow(/2 paragraphs/);
+  });
+
+  it('marks the riddle pause in every tale that asks a riddle', () => {
+    for (const story of stories.filter((s) => s.kind === 'tale')) expect(story.answer, story.slug).toBeGreaterThan(0);
+  });
+
   it('rejects a story with no text', () => {
     expect(() => buildStories({ 'x.md': file(valid, '') })).toThrow(/no text/);
   });

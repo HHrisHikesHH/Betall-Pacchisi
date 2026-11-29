@@ -1,9 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { ui } from '../i18n/hi';
 import { useScene } from '../scene/SceneContext';
 import { bedFor } from './beds';
 import type { SoundEngine } from './engine';
+import { Icon } from '../pothi/Icons';
 import { clampVolume, loadPrefs, savePrefs } from './prefs';
+import { TURN_EVENT } from './turn';
 
 type EngineModule = typeof import('./engine');
 
@@ -11,7 +14,7 @@ type EngineModule = typeof import('./engine');
  * The reader's sound switch. Off by default; the engine is not even downloaded until the first tap (D-028).
  * Sound follows the scene (D-026): the bed comes from the mood, and "silence" cues and neutral scenes are quiet (D-027).
  */
-export function SoundControl() {
+export function SoundControl({ slot }: { slot?: Element | null }) {
   const scene = useScene();
   const bed = bedFor(scene);
   const [prefs, setPrefs] = useState(loadPrefs);
@@ -27,6 +30,14 @@ export function SoundControl() {
   useEffect(() => {
     engineRef.current?.setBed(on ? bed : null);
   }, [bed, on]);
+
+  // a soft rustle with each turned leaf, only while sound is on
+  useEffect(() => {
+    if (!on) return;
+    const rustle = () => engineRef.current?.turn();
+    window.addEventListener(TURN_EVENT, rustle);
+    return () => window.removeEventListener(TURN_EVENT, rustle);
+  }, [on]);
 
   useEffect(
     () => () => {
@@ -74,16 +85,20 @@ export function SoundControl() {
     engineRef.current?.setVolume(volume / 3);
   }
 
-  return (
+  // Drawn into the reader's own toolbar when it offers a place, so it covers neither the picture nor the title.
+  // The component itself stays where it is, so moving between views does not stop the sound.
+  const control = (
     <div className="sound-control">
       <button
         type="button"
-        className="sound-toggle"
+        className="pothi-button sound-toggle"
         aria-pressed={on}
+        title={ui.sound(on)}
         data-sound-bed={on ? (bed ?? 'silence') : 'off'}
         onClick={() => void toggle()}
       >
-        {ui.sound(on)}
+        <Icon name={on ? 'soundOn' : 'soundOff'} />
+        <span className="pothi-hidden">{ui.sound(on)}</span>
       </button>
       {on && (
         <label className="sound-volume">
@@ -101,4 +116,5 @@ export function SoundControl() {
       )}
     </div>
   );
+  return slot ? createPortal(control, slot) : control;
 }

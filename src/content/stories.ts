@@ -36,6 +36,14 @@ function parseStory(path: string, source: string): Story {
   if (parsedParagraphs.length === 0) fail('the story has no text after the front matter');
   const paragraphs = parsedParagraphs.map((p) => p.text);
   const marks = parsedParagraphs.map((p) => p.marks);
+  let answer: number | undefined;
+  if (data.answer) {
+    // the opening words of the paragraph where Vikram's answer begins, like a scene's "at"
+    const found = paragraphs.flatMap((text, index) => (text.startsWith(data.answer) ? [index] : []));
+    if (found.length !== 1) fail(`"answer": ${found.length} paragraphs begin with "${data.answer}" (need exactly one)`);
+    if (found[0] === 0) fail('"answer" cannot be the first paragraph');
+    answer = found[0];
+  }
   return {
     order,
     kind,
@@ -45,6 +53,7 @@ function parseStory(path: string, source: string): Story {
     status: data.status as StoryStatus,
     paragraphs,
     marks,
+    ...(answer !== undefined ? { answer } : {}),
   };
 }
 

@@ -83,6 +83,7 @@ function Reader({ story, next, collectionTitle, scenes }: ReaderProps) {
         ? { to: `/kathaen/${next.slug}`, label: pothiUi.nextTale(next.title) }
         : { to: '/kathaen', label: ui.backToCollection },
       label: story.status === 'approved' ? undefined : story.status === 'draft' ? ui.draftBadge : ui.placeholderBadge,
+      answer: story.answer,
     }),
     [story, next, scenes, review],
   );
@@ -131,6 +132,7 @@ function Reader({ story, next, collectionTitle, scenes }: ReaderProps) {
   const silent = sceneAt(scenes, shown)?.ambience === 'silence';
   const sound: SceneState = useMemo(() => ({ mood, ...(silent ? { sound: 'silence' as const } : {}) }), [mood, silent]);
 
+  const [soundSlot, setSoundSlot] = useState<HTMLElement | null>(null);
   const portrait = useMedia('(orientation: portrait)');
   const narrow = useMedia('(max-width: 600px)');
   const [stayUpright, setStayUpright] = useState(choseUpright);
@@ -163,11 +165,12 @@ function Reader({ story, next, collectionTitle, scenes }: ReaderProps) {
               onPosition={onPosition}
               onShow={setShown}
               onClose={close}
+              soundSlot={<span className="pothi-sound-slot" ref={setSoundSlot} />}
             />
           )}
         </TaleEndSeen.Provider>
         {/* one control for every view, so turning the phone does not stop the sound */}
-        {!(portrait && narrow && !stayUpright) && <SoundControl />}
+        {!(portrait && narrow && !stayUpright) && <SoundControl slot={soundSlot} />}
       </SceneContext.Provider>
     </Shell>
   );
@@ -182,6 +185,8 @@ interface LeavesProps {
   onPosition: (position: Position) => void;
   onShow: (paragraph: number) => void;
   onClose: () => void;
+  /** Where the sound switch is drawn: in the toolbar, or the bar of an upright screen. */
+  soundSlot: ReactNode;
 }
 
 function Leaves(props: LeavesProps) {
@@ -248,6 +253,7 @@ function Leaves(props: LeavesProps) {
       {closeButton}
       {fullscreenButton}
       {readingButton}
+      {props.soundSlot}
       {!cannotFit && (
         <button
           type="button"
@@ -333,6 +339,7 @@ function Upright({
   closeButton,
   fullscreenButton,
   readingButton,
+  soundSlot,
 }: LeavesProps & {
   closeButton: ReactNode;
   fullscreenButton: ReactNode;
@@ -349,6 +356,7 @@ function Upright({
           {closeButton}
           <h1>{collectionTitle}</h1>
           {tale.label && <p className="pothi-seal">{tale.label}</p>}
+          {soundSlot}
           {readingButton}
           {fullscreenButton}
         </header>

@@ -1,7 +1,7 @@
 import { Fragment, useLayoutEffect, useRef, type RefObject } from 'react';
 import { SceneArt } from '../scene/SceneArt';
 import { splitSentences, type Position } from './paginate';
-import { TaleEnd, Words, type Tale } from './Sheet';
+import { InterludeMark, interludeBefore, TaleEnd, Words, type Tale } from './Sheet';
 
 /**
  * Keeps the reading position in a scrolling view: scrolls to it when the view appears or changes size,
@@ -66,8 +66,10 @@ export function ScrollText({ tale, pictures = false }: { tale: Tale; pictures?: 
       <h2 className="pothi-tale">{tale.title}</h2>
       {tale.paragraphs.map((text, paragraph) => {
         const scene = pictures ? tale.scenes.find((s) => s.start === paragraph) : undefined;
+        const interlude = interludeBefore(tale, paragraph);
         return (
           <Fragment key={paragraph}>
+            {interlude && <InterludeMark kind={interlude} />}
             {scene && (
               <figure className="pothi-crop">
                 <SceneArt scene={scene} review={tale.review} />
@@ -76,7 +78,12 @@ export function ScrollText({ tale, pictures = false }: { tale: Tale; pictures?: 
             <p className="pothi-p">
               {splitSentences(text).map(({ start, end }) => (
                 <span key={start} data-paragraph={paragraph} data-start={start}>
-                  <Words text={text.slice(start, end)} from={start} marks={tale.marks[paragraph]} />
+                  <Words
+                    text={text.slice(start, end)}
+                    from={start}
+                    marks={tale.marks[paragraph]}
+                    initial={paragraph === 0 && start === 0}
+                  />
                 </span>
               ))}
             </p>
