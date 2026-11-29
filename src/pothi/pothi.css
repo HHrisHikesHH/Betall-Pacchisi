@@ -227,6 +227,267 @@
   }
 }
 
+/* ---------- The opening page: a night scene ---------- */
+.pothi-night {
+  --words: 330px;
+  isolation: isolate;
+  background-color: #07080f;
+  background-image:
+    radial-gradient(ellipse 34% 44% at 80% 16%, rgb(120 130 175 / 0.2), transparent 70%),
+    radial-gradient(ellipse 80% 60% at 30% 100%, rgb(60 28 12 / 0.55), transparent 70%),
+    linear-gradient(180deg, #0b0e22 0%, #0a0b18 55%, #07070c 100%);
+  color: var(--gold-pale);
+}
+
+/* faint stars, kept off the words' side */
+.pothi-night-sky {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    radial-gradient(1.2px 1.2px at 8% 12%, #fff8 50%, transparent),
+    radial-gradient(1px 1px at 17% 31%, #fff6 50%, transparent),
+    radial-gradient(1.4px 1.4px at 26% 8%, #fffa 50%, transparent),
+    radial-gradient(1px 1px at 35% 22%, #fff5 50%, transparent),
+    radial-gradient(1.2px 1.2px at 44% 6%, #fff7 50%, transparent),
+    radial-gradient(1px 1px at 12% 44%, #fff4 50%, transparent),
+    radial-gradient(1.3px 1.3px at 39% 38%, #fff6 50%, transparent),
+    radial-gradient(1px 1px at 4% 27%, #fff5 50%, transparent),
+    radial-gradient(1px 1px at 30% 52%, #fff3 50%, transparent);
+}
+
+.pothi-night-art {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 0% 50%;
+  user-select: none;
+}
+
+/* the painting's calm sky carries the words: deepen it a little so they read */
+.pothi-night--painted::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, transparent 38%, rgb(5 6 14 / 0.5) 62%, rgb(5 6 14 / 0.62) 100%);
+  pointer-events: none;
+}
+
+.pothi .pothi-night .pothi-night-credit {
+  position: absolute;
+  top: auto;
+  right: auto;
+  bottom: max(6px, env(safe-area-inset-bottom));
+  left: max(10px, env(safe-area-inset-left));
+  font-size: 12px;
+  color: #e8d6ae;
+  text-shadow: 0 1px 3px rgb(0 0 0 / 0.9);
+}
+
+.pothi-night .pothi-cover-column {
+  position: relative;
+  gap: 0;
+}
+
+.pothi-night .pothi-bundle {
+  width: min(100%, 760px, calc((100vh - var(--words)) * 2.2));
+  width: min(100%, 760px, calc((100dvh - var(--words)) * 2.2));
+  margin-bottom: clamp(18px, 3.2vh, 34px);
+  box-shadow:
+    0 3px 0 #b89a64,
+    0 4px 0 #5e4426,
+    0 7px 0 #a88b58,
+    0 8px 0 #5e4426,
+    0 11px 0 #9c7f4c,
+    0 12px 0 #4a0e10,
+    0 17px 0 #2e0905,
+    0 26px 40px rgb(0 0 0 / 0.7);
+}
+
+/* lamplight: a warm pool on and around the pothi, from the diya at its front left */
+.pothi-night .pothi-bundle::before {
+  content: '';
+  position: absolute;
+  inset: -40% -30% -55% -45%;
+  z-index: -1;
+  background: radial-gradient(closest-side at 26% 74%, rgb(255 170 70 / 0.34), rgb(255 140 50 / 0.12) 55%, transparent);
+  pointer-events: none;
+  animation: pothi-flicker 3.1s ease-in-out infinite;
+}
+
+.pothi-night .pothi-lid::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 120% at 8% 100%, rgb(255 190 90 / 0.28), transparent 70%),
+    linear-gradient(90deg, transparent 50%, rgb(0 0 0 / 0.28));
+  mix-blend-mode: soft-light;
+  pointer-events: none;
+  animation: pothi-flicker 3.1s ease-in-out infinite;
+}
+
+.pothi-lamp {
+  position: absolute;
+  left: -5%;
+  bottom: -10%;
+  z-index: 2;
+  width: clamp(44px, 12%, 90px);
+  filter: drop-shadow(0 0 14px rgb(255 170 60 / 0.7));
+}
+
+.pothi-lamp svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+
+.pothi-flame {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: pothi-flame 1.7s ease-in-out infinite;
+}
+
+@keyframes pothi-flame {
+  0%,
+  100% {
+    transform: scale(1, 1) rotate(0deg);
+  }
+  22% {
+    transform: scale(0.93, 1.08) rotate(-2deg);
+  }
+  47% {
+    transform: scale(1.04, 0.94) rotate(1.5deg);
+  }
+  71% {
+    transform: scale(0.97, 1.05) rotate(-1deg);
+  }
+}
+
+@keyframes pothi-flicker {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  18% {
+    opacity: 0.86;
+  }
+  41% {
+    opacity: 0.97;
+  }
+  63% {
+    opacity: 0.82;
+  }
+  80% {
+    opacity: 0.95;
+  }
+}
+
+.pothi-hook {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15em;
+  max-width: 34em;
+  text-shadow: 0 2px 10px rgb(0 0 0 / 0.8);
+}
+
+.pothi-hook-large {
+  font-family: var(--title-face);
+  font-size: clamp(1.35rem, 2.6vw, 2.35rem);
+  line-height: 1.45;
+  color: #f6e2aa;
+}
+
+.pothi-hook-small {
+  font-size: clamp(1rem, 1.55vw, 1.4rem);
+  line-height: 1.6;
+  color: #e9c98a;
+}
+
+.pothi-inside {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 0;
+  margin: clamp(10px, 2.2vh, 22px) 0 clamp(14px, 3vh, 28px);
+  padding: 0;
+  list-style: none;
+  color: #d8c49a;
+  font-size: clamp(0.92rem, 1.15vw, 1.08rem);
+}
+
+.pothi-inside li + li::before {
+  content: '॰';
+  margin: 0 0.7em;
+  color: var(--gold);
+}
+
+.pothi-night .pothi-open {
+  box-shadow:
+    0 0 0 3px var(--vermilion),
+    0 0 26px rgb(255 160 60 / 0.25),
+    0 8px 18px rgb(0 0 0 / 0.55);
+}
+
+/* Landscape: the painting's figures keep the left; the pothi and its words stand on the calm right.
+   Until the painting exists, the pothi stays in the middle of the night. */
+@media (min-aspect-ratio: 5 / 4) {
+  .pothi-night--painted .pothi-cover-column {
+    width: 52%;
+    margin: auto 2% auto auto;
+  }
+  .pothi-night:not(.pothi-night--painted) .pothi-cover-column {
+    width: min(100%, 860px);
+  }
+}
+
+/* A sideways phone: little height, so every line is smaller. */
+@media (max-height: 520px) {
+  .pothi-night {
+    --words: 200px;
+  }
+  .pothi-hook-large {
+    font-size: 1.15rem;
+    line-height: 1.35;
+  }
+  .pothi-hook-small {
+    font-size: 0.92rem;
+    line-height: 1.4;
+  }
+  .pothi-inside {
+    font-size: 0.82rem;
+    margin: 6px 0 10px;
+  }
+  .pothi-night .pothi-bundle {
+    margin-bottom: 24px;
+  }
+  .pothi-night .pothi-open {
+    min-height: 44px;
+    padding-top: 3px;
+    padding-bottom: 1px;
+  }
+}
+
+/* Upright: the painting fills the top; the pothi and its words sit in the lower half. */
+@media (max-aspect-ratio: 5 / 4) {
+  .pothi-night-art {
+    height: 58%;
+    object-position: 8% 50%;
+    mask-image: linear-gradient(180deg, #000 70%, transparent);
+  }
+  .pothi-night--painted .pothi-cover-column {
+    margin-bottom: 0;
+  }
+  .pothi-lamp {
+    left: 1%;
+    bottom: -12%;
+  }
+}
+
 /* ---------- The open leaf (landscape) ---------- */
 .pothi-reader {
   position: absolute;
@@ -509,6 +770,7 @@
 /* ---------- Controls ---------- */
 /* On a short, wide screen they sit on the leaf, in the calm strip below the text. */
 .pothi-tools {
+  container: tools / inline-size;
   position: absolute;
   right: calc(var(--frame) + 0.8%);
   bottom: calc(var(--frame) + 1px);
@@ -599,16 +861,31 @@
       line-height: 1.55;
     }
 
+    /* eight controls (close, full screen, Aa, sound, share, scroll, two arrows) share the strip */
+    .pothi-tools .pothi-button,
     .pothi .pothi-button--word {
-      min-width: 44px;
+      min-width: 38px;
       padding-inline: 2px;
+    }
+  }
+
+  /* the strip itself decides: narrower buttons first, then sharing moves to the tale's end alone */
+  @container tools (max-width: 303.98px) {
+    .pothi .pothi-tools .pothi-button {
+      min-width: 32px;
+    }
+  }
+
+  @container tools (max-width: 255.98px) {
+    .pothi .pothi-tools .pothi-share-tool {
+      display: none;
     }
   }
 
   @container (max-width: 650px) {
     .pothi-tools .pothi-button,
     .pothi .pothi-button--word {
-      min-width: 36px;
+      min-width: 33px;
     }
 
     .pothi .pothi-tools .pothi-number {
@@ -1182,10 +1459,13 @@
 
 .pothi-card-art img {
   display: block;
-  width: 100%;
+  /* only the painted part: every painting keeps its figures in the left 63% and leaves the rest for text
+     (content/art.json), so the image is widened until that part fills the card and the empty paper falls outside */
+  width: calc(100% / 0.63);
+  max-width: none;
   height: 100%;
   object-fit: cover;
-  object-position: left center;
+  object-position: 0 45%;
 }
 
 /* without a picture: no empty band, just a lotus on the card's top rule */
@@ -1697,4 +1977,119 @@
 
 .pothi[data-theme='night'] .pothi-card-art--ornament {
   background: none;
+}
+
+/* ---------- Sharing ---------- */
+.pothi-cards li.pothi-card-item {
+  position: relative;
+}
+
+/* three dots on each card, bottom right, beside the reading time */
+.pothi .pothi-card-more {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--control);
+}
+
+.pothi .pothi-card-more:hover,
+.pothi .pothi-card-more:focus-visible {
+  background: rgb(143 36 22 / 0.1);
+}
+
+.pothi-card-more svg {
+  width: 22px;
+  height: 22px;
+}
+
+.pothi-contents-share {
+  margin: 6px 0 0;
+}
+
+.pothi .pothi-share-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 2px 16px 0;
+  border: 1px solid var(--gold);
+  border-radius: 22px;
+  background: transparent;
+  color: var(--control);
+  font-size: calc(0.95rem * var(--read-scale));
+}
+
+.pothi-share-button svg {
+  width: 18px;
+  height: 18px;
+  margin-top: -2px;
+}
+
+.pothi .pothi-end-share {
+  margin-top: 0.4em;
+}
+
+.pothi .pothi-end-share-button {
+  min-height: 44px;
+  padding: 0 0.6em;
+  border: 0;
+  background: none;
+  color: var(--control);
+  font: inherit;
+  font-size: 0.92em;
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 0.25em;
+}
+
+.pothi .pothi-share-message {
+  margin: 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--gold);
+  background: rgb(143 36 22 / 0.06);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.pothi .pothi-share-message p {
+  margin: 0;
+}
+
+.pothi .pothi-share-url {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+.pothi .pothi-share-native {
+  justify-self: stretch;
+}
+
+.pothi-share-targets {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(124px, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pothi-share-targets .pothi-choice {
+  display: grid;
+  width: 100%;
+  place-items: center;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.pothi-share-targets .pothi-share-copy {
+  font-family: inherit;
 }

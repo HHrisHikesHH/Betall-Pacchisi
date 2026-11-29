@@ -4,6 +4,7 @@ import { matches } from './hooks';
 import { Icon } from './Icons';
 import { leafOf, paginate, type Leaf, type Position } from './paginate';
 import { announceTurn } from '../audio/turn';
+import { shareUi } from '../i18n/hi';
 import { appendInterlude, endsTale, interludeAfter, LeafText, Sheet, type Tale } from './Sheet';
 import { aroundDandas, initialLength, runsOf } from './text';
 
@@ -55,6 +56,13 @@ function measure(box: HTMLElement, tale: Tale, leaf: Leaf, index: number): boole
     const end = flow.appendChild(document.createElement('p'));
     end.className = 'pothi-end';
     end.appendChild(document.createElement('a')).textContent = tale.next.label;
+    if (tale.onShare) {
+      const share = flow.appendChild(document.createElement('p'));
+      share.className = 'pothi-end pothi-end-share';
+      const button = share.appendChild(document.createElement('button'));
+      button.className = 'pothi-end-share-button';
+      button.textContent = tale.answer !== undefined ? shareUi.askSomeone : shareUi.sendSomeone;
+    }
   }
   box.replaceChildren(flow);
   return flow.offsetHeight <= box.clientHeight;

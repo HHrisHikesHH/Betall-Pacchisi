@@ -2,6 +2,8 @@
 
 Put each image at `content/images/<story-slug or shared>/<scene-id>.webp` (`.jpg` and `.png` also work). The review panel (`?review=1`) shows each scene's key and the full prompt to copy. Without a file the reader shows a placeholder.
 
+Opening page: `shared/cover.webp`, 1920 × 1080, figures in the left half, calm sky on the right (the pothi and the words stand there). Until it exists, the page shows a plain night.
+
 Frame: 1860 × 845, figures in the left 63% (the text covers the right side). See `content/art.json`.
 
 ## Motion (optional)

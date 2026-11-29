@@ -97,6 +97,19 @@ describe('home and contents', () => {
     expect(screen.getByText('यहीं से शुरू करें')).toBeInTheDocument();
   });
 
+  it('opens on the hook and what the pothi holds', () => {
+    render(
+      <MemoryRouter initialEntries={['/']}>
+        <App collection={{ ...collection, hook: ['बड़ी पंक्ति', 'छोटी पंक्ति'] }} stories={stories} />
+      </MemoryRouter>,
+    );
+    expect(screen.getByRole('heading', { level: 1, name: 'संग्रह' })).toBeInTheDocument();
+    expect(screen.getByText('बड़ी पंक्ति')).toBeInTheDocument();
+    expect(screen.getByText('छोटी पंक्ति')).toBeInTheDocument();
+    const inside = screen.getByRole('list', { name: 'इस पोथी में' });
+    expect(within(inside).getByText('३ कथाएँ')).toBeInTheDocument();
+  });
+
   it('sends the old prototype address home', () => {
     renderAt('/pothi');
     expect(screen.getByRole('button', { name: 'पोथी खोलें' })).toBeInTheDocument();
