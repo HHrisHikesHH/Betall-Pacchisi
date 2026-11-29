@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Link-preview images (1200 x 630 JPG) for WhatsApp and the like, which do not read WebP reliably.
 
-- public/og/<slug>.jpg: the painted part (left 63%, content/art.json) of the story's first picture.
+- public/og/<slug>.jpg: the painted part (left 63%, content/art.json) of the story's first own (not shared) picture.
 - public/og-image.jpg: the opening painting (content/images/shared/cover.*), whole; until it exists, the frame's.
 Run after adding or changing a painting: python3 scripts/og-images.py   (needs Pillow)
 The build uses public/og/<slug>.jpg when it exists (vite.config.ts), else public/og-image.jpg.
@@ -48,8 +48,11 @@ def save(image, painted, target):
 first = {}
 for scenes_file in sorted((ROOT / 'content' / 'stories' / 'hi').glob('*.scenes.json')):
     slug = scenes_file.name.removesuffix('.scenes.json')
-    entry = json.loads(scenes_file.read_text())['scenes'][0]
-    key = f"shared/{entry['use']}" if 'use' in entry else f"{slug}/{entry['id']}"
+    # the story's own first scene: shared ones (the night walk) would give every tale the same picture
+    entry = next((s for s in json.loads(scenes_file.read_text())['scenes'] if 'use' not in s), None)
+    if not entry:
+        continue
+    key = f"{slug}/{entry['id']}"
     first[slug] = key
     path = find(key)
     if path:
