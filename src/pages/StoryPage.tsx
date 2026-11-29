@@ -4,7 +4,7 @@ import { SoundControl } from '../audio/SoundControl';
 import { useDocumentTitle } from '../components/useDocumentTitle';
 import { findNeighbours, findStory, sceneAt, scenes as defaultScenes, type Scene, type Story } from '../content';
 import type { MarkKind } from '../content/marks';
-import { pothiUi, ui } from '../i18n/hi';
+import { pothiUi, shareUi, ui } from '../i18n/hi';
 import { matches, useFonts, useFullscreen, useMedia } from '../pothi/hooks';
 import { Icon } from '../pothi/Icons';
 import { canFullscreen, enterFullscreen, leaveFullscreen } from '../pothi/immersive';
@@ -21,6 +21,8 @@ import { ReadingButton, ReadingPanel } from '../reader/ReadingSettings';
 import { useReading } from '../reader/ReadingContext';
 import { SceneContext, type SceneState } from '../scene/SceneContext';
 import { useReview } from '../scene/review';
+import { storyShare } from '../share/share';
+import { ShareSheet } from '../share/ShareSheet';
 import { SMALL_TOUCH } from './HomePage';
 import { NotFoundPage } from './NotFoundPage';
 
@@ -70,6 +72,8 @@ interface ReaderProps {
 
 function Reader({ story, next, collectionTitle, scenes }: ReaderProps) {
   useDocumentTitle(`${story.title} · ${collectionTitle}`);
+  const [sharing, setSharing] = useState(false);
+  const share = useCallback(() => setSharing(true), []);
   const navigate = useNavigate();
   const review = useReview();
   const tale: Tale = useMemo(
@@ -84,8 +88,9 @@ function Reader({ story, next, collectionTitle, scenes }: ReaderProps) {
         : { to: '/kathaen', label: ui.backToCollection },
       label: story.status === 'approved' ? undefined : story.status === 'draft' ? ui.draftBadge : ui.placeholderBadge,
       answer: story.answer,
+      onShare: share,
     }),
-    [story, next, scenes, review],
+    [story, next, scenes, review, share],
   );
   const { prefs } = useReading();
   const bodyText = `${tale.paragraphs.join(' ')} ${tale.label ?? ''} ${tale.next.label}`;
@@ -171,6 +176,7 @@ function Reader({ story, next, collectionTitle, scenes }: ReaderProps) {
         </TaleEndSeen.Provider>
         {/* one control for every view, so turning the phone does not stop the sound */}
         {!(portrait && narrow && !stayUpright) && <SoundControl slot={soundSlot} />}
+        {sharing && <ShareSheet item={storyShare(story, collectionTitle)} onClose={() => setSharing(false)} />}
       </SceneContext.Provider>
     </Shell>
   );
@@ -233,6 +239,17 @@ function Leaves(props: LeavesProps) {
   );
 
   const readingButton = <ReadingButton open={panel} onOpen={() => setPanel(true)} />;
+  const shareButton = props.tale.onShare && (
+    <button
+      type="button"
+      className="pothi-button pothi-share-tool"
+      aria-label={shareUi.share}
+      title={shareUi.share}
+      onClick={props.tale.onShare}
+    >
+      <Icon name="share" />
+    </button>
+  );
   const readingPanel = panel && <ReadingPanel onClose={() => setPanel(false)} />;
   if (portrait) {
     return (
@@ -242,6 +259,7 @@ function Leaves(props: LeavesProps) {
           closeButton={closeButton}
           fullscreenButton={fullscreenButton}
           readingButton={readingButton}
+          shareButton={shareButton}
         />
         {readingPanel}
       </>
@@ -254,6 +272,7 @@ function Leaves(props: LeavesProps) {
       {fullscreenButton}
       {readingButton}
       {props.soundSlot}
+      {shareButton}
       {!cannotFit && (
         <button
           type="button"
@@ -340,10 +359,12 @@ function Upright({
   fullscreenButton,
   readingButton,
   soundSlot,
+  shareButton,
 }: LeavesProps & {
   closeButton: ReactNode;
   fullscreenButton: ReactNode;
   readingButton: ReactNode;
+  shareButton: ReactNode;
 }) {
   // The page itself is what scrolls, so focusing it lets the arrow keys move the text.
   const scroller = useArrivalFocus<HTMLElement>();
@@ -357,6 +378,7 @@ function Upright({
           <h1>{collectionTitle}</h1>
           {tale.label && <p className="pothi-seal">{tale.label}</p>}
           {soundSlot}
+          {shareButton}
           {readingButton}
           {fullscreenButton}
         </header>

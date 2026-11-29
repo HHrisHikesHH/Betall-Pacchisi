@@ -24,6 +24,28 @@ export const ui = {
 
 const hiNumber = (n: number) => n.toLocaleString('hi-IN-u-nu-deva');
 
+// Sharing: the sheet, and the messages that go with a link.
+export const shareUi = {
+  title: 'साझा करें',
+  close: 'बंद करें',
+  share: 'साझा करें',
+  shareStory: (title: string) => `«${title}» साझा करें`,
+  shareCollection: 'पोथी साझा करें',
+  native: 'फ़ोन से भेजें…',
+  copy: 'लिंक कॉपी करें',
+  copied: 'लिंक कॉपी हो गया',
+  email: 'ईमेल',
+  // at the end of a tale: pass the riddle on
+  askSomeone: 'यह पहेली किसी से पूछिए',
+  sendSomeone: 'यह कथा किसी को भेजिए',
+  collectionText: (title: string) =>
+    `${title}: विक्रम और बेताल की कथाएँ, हिंदी में, एक सचित्र पोथी की तरह।\nहर कथा के अंत में बेताल की एक पहेली। आप कितनी सुलझा पाएँगे?`,
+  taleText: (collection: string, title: string, number: number, summary: string) =>
+    `${collection}, कथा ${hiNumber(number)}: «${title}»\n${summary}\nकथा के अंत में बेताल एक पहेली पूछता है। आपका जवाब क्या होगा?`,
+  frameText: (collection: string, title: string, summary: string) =>
+    `${collection}, कथामुख: «${title}»\n${summary}\nयहीं से विक्रम और बेताल की कहानी शुरू होती है।`,
+};
+
 // The opening page: what the pothi holds.
 export const coverUi = {
   insideLabel: 'इस पोथी में',

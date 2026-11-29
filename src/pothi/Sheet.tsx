@@ -4,7 +4,7 @@ import { sceneAt, type Scene } from '../content';
 import { SceneArt } from '../scene/SceneArt';
 import type { Leaf } from './paginate';
 import type { MarkRange } from '../content/marks';
-import { pothiUi } from '../i18n/hi';
+import { pothiUi, shareUi } from '../i18n/hi';
 import { aroundDandas, initialLength, runsOf } from './text';
 
 export interface Tale {
@@ -21,6 +21,8 @@ export interface Tale {
   label?: string;
   /** Paragraph where the answer to Betal's riddle begins: the reader is asked to pause before it. */
   answer?: number;
+  /** Opens the share sheet; offered again at the tale's end. */
+  onShare?: () => void;
 }
 
 export type Interlude = 'pause' | 'ornament';
@@ -165,6 +167,13 @@ export function TaleEnd({ tale, onLeaf = false }: { tale: Tale; onLeaf?: boolean
       <p className="pothi-end" ref={ref}>
         <Link to={tale.next.to}>{tale.next.label}</Link>
       </p>
+      {tale.onShare && (
+        <p className="pothi-end pothi-end-share">
+          <button type="button" className="pothi-end-share-button" onClick={tale.onShare}>
+            {tale.answer !== undefined ? shareUi.askSomeone : shareUi.sendSomeone}
+          </button>
+        </p>
+      )}
     </>
   );
 }

@@ -770,6 +770,7 @@
 /* ---------- Controls ---------- */
 /* On a short, wide screen they sit on the leaf, in the calm strip below the text. */
 .pothi-tools {
+  container: tools / inline-size;
   position: absolute;
   right: calc(var(--frame) + 0.8%);
   bottom: calc(var(--frame) + 1px);
@@ -860,16 +861,31 @@
       line-height: 1.55;
     }
 
+    /* eight controls (close, full screen, Aa, sound, share, scroll, two arrows) share the strip */
+    .pothi-tools .pothi-button,
     .pothi .pothi-button--word {
-      min-width: 44px;
+      min-width: 38px;
       padding-inline: 2px;
+    }
+  }
+
+  /* the strip itself decides: narrower buttons first, then sharing moves to the tale's end alone */
+  @container tools (max-width: 303.98px) {
+    .pothi .pothi-tools .pothi-button {
+      min-width: 32px;
+    }
+  }
+
+  @container tools (max-width: 255.98px) {
+    .pothi .pothi-tools .pothi-share-tool {
+      display: none;
     }
   }
 
   @container (max-width: 650px) {
     .pothi-tools .pothi-button,
     .pothi .pothi-button--word {
-      min-width: 36px;
+      min-width: 33px;
     }
 
     .pothi .pothi-tools .pothi-number {
@@ -1443,10 +1459,13 @@
 
 .pothi-card-art img {
   display: block;
-  width: 100%;
+  /* only the painted part: every painting keeps its figures in the left 63% and leaves the rest for text
+     (content/art.json), so the image is widened until that part fills the card and the empty paper falls outside */
+  width: calc(100% / 0.63);
+  max-width: none;
   height: 100%;
   object-fit: cover;
-  object-position: left center;
+  object-position: 0 45%;
 }
 
 /* without a picture: no empty band, just a lotus on the card's top rule */
@@ -1958,4 +1977,119 @@
 
 .pothi[data-theme='night'] .pothi-card-art--ornament {
   background: none;
+}
+
+/* ---------- Sharing ---------- */
+.pothi-cards li.pothi-card-item {
+  position: relative;
+}
+
+/* three dots on each card, bottom right, beside the reading time */
+.pothi .pothi-card-more {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--control);
+}
+
+.pothi .pothi-card-more:hover,
+.pothi .pothi-card-more:focus-visible {
+  background: rgb(143 36 22 / 0.1);
+}
+
+.pothi-card-more svg {
+  width: 22px;
+  height: 22px;
+}
+
+.pothi-contents-share {
+  margin: 6px 0 0;
+}
+
+.pothi .pothi-share-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 2px 16px 0;
+  border: 1px solid var(--gold);
+  border-radius: 22px;
+  background: transparent;
+  color: var(--control);
+  font-size: calc(0.95rem * var(--read-scale));
+}
+
+.pothi-share-button svg {
+  width: 18px;
+  height: 18px;
+  margin-top: -2px;
+}
+
+.pothi .pothi-end-share {
+  margin-top: 0.4em;
+}
+
+.pothi .pothi-end-share-button {
+  min-height: 44px;
+  padding: 0 0.6em;
+  border: 0;
+  background: none;
+  color: var(--control);
+  font: inherit;
+  font-size: 0.92em;
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 0.25em;
+}
+
+.pothi .pothi-share-message {
+  margin: 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--gold);
+  background: rgb(143 36 22 / 0.06);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.pothi .pothi-share-message p {
+  margin: 0;
+}
+
+.pothi .pothi-share-url {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+.pothi .pothi-share-native {
+  justify-self: stretch;
+}
+
+.pothi-share-targets {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(124px, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pothi-share-targets .pothi-choice {
+  display: grid;
+  width: 100%;
+  place-items: center;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.pothi-share-targets .pothi-share-copy {
+  font-family: inherit;
 }

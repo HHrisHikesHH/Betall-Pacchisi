@@ -1,9 +1,12 @@
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { StatusBadge } from '../components/StatusBadge';
 import { useDocumentTitle } from '../components/useDocumentTitle';
 import type { Collection, Story } from '../content';
-import { pothiUi, ui } from '../i18n/hi';
+import { pothiUi, shareUi, ui } from '../i18n/hi';
+import { Icon } from '../pothi/Icons';
+import { collectionShare, storyShare, type ShareItem } from '../share/share';
+import { ShareSheet } from '../share/ShareSheet';
 import { latestUnfinished, loadAllProgress, type Progress } from '../reader/progress';
 import { scenes } from '../content';
 import { imageFor } from '../scene/images';
@@ -47,6 +50,7 @@ export function CollectionPage({ collection, stories }: { collection: Collection
   }, [stories]);
   const progress = useMemo(() => loadAllProgress(), []);
   const untouched = useMemo(() => stories.every((story) => stateOf(progress[story.slug]) === 'new'), [stories, progress]);
+  const [sharing, setSharing] = useState<ShareItem | null>(null);
   return (
     <Shell>
       <main className="pothi-page">
@@ -55,6 +59,12 @@ export function CollectionPage({ collection, stories }: { collection: Collection
             {collection.title}
           </h1>
           <p className="pothi-contents-intro">{collection.intro}</p>
+          <p className="pothi-contents-share">
+            <button type="button" className="pothi-share-button" onClick={() => setSharing(collectionShare(collection))}>
+              <Icon name="share" />
+              {shareUi.shareCollection}
+            </button>
+          </p>
           {resume && (
             <p className="pothi-resume">
               <Link to={`/kathaen/${resume.slug}`} className="pothi-open">
@@ -103,6 +113,15 @@ export function CollectionPage({ collection, stories }: { collection: Collection
                         <span className="pothi-card-time">{ui.readingTime(readingMinutes(story.paragraphs))}</span>
                       </span>
                     </Link>
+                    <button
+                      type="button"
+                      className="pothi-card-more"
+                      aria-label={shareUi.shareStory(story.title)}
+                      title={shareUi.share}
+                      onClick={() => setSharing(storyShare(story, collection.title))}
+                    >
+                      <Icon name="more" />
+                    </button>
                   </li>
                 );
               })}
@@ -115,6 +134,7 @@ export function CollectionPage({ collection, stories }: { collection: Collection
           </p>
         </div>
       </main>
+      {sharing && <ShareSheet item={sharing} onClose={() => setSharing(null)} />}
     </Shell>
   );
 }
