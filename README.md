@@ -13,6 +13,11 @@
 </p>
 
 <p align="center">
+  <a href="https://betall-pacchisi.gather-family.workers.dev"><b>📖 Read it now: betall-pacchisi.gather-family.workers.dev</b></a><br>
+  <sub>Free, in the browser, Hindi. The frame story and the first three tales are live; more are added one by one.</sub>
+</p>
+
+<p align="center">
   <img src="assets/readme/ornament.svg" alt="" width="60%">
 </p>
 
@@ -78,7 +83,7 @@ Think it through before you read on. Betal is in no hurry.
 
 In Somadeva's telling (*Kathāsaritsāgara* 12.31), Vikrama turns the relationships over in his mind and cannot work out the answer. He walks on in silence. Betal laughs to himself, and the story turns into the last act of the outer frame.
 
-The source gives no solution, and none is given here. This is a glimpse of one traditional tale, not a retelling of it, and it says nothing about which tales the collection will contain.
+The source gives no solution, and none is given here. This is a glimpse of one traditional tale, not a retelling of it. The collection plans to close on this riddle ([slate](stories/SLATE.md), #19); its retelling is not written yet.
 
 </details>
 
@@ -116,7 +121,7 @@ These tales have travelled through Sanskrit and Hindi tellings, and the tellings
 
 - **Not bound to one version.** The aim is the strongest coherent retelling. A tale may take its setting from one tradition and its ending from another, but only when the result is stronger, and only when its logic and central dilemma survive.
 - **Honest about what is borrowed and what is invented.** Sources and creative additions are recorded, and an invention is never presented as something a source says.
-- **Twenty-five distinct tales.** The collection means the tales Betal himself narrates. The outer story of Vikram and Betal frames them and is not one of the twenty-five. A plot told twice counts once, unless its dilemma is genuinely different.
+- **Twenty-five distinct tales.** The goal is twenty-five; the first release has nineteen ([slate](stories/SLATE.md)). The collection means the tales Betal himself narrates. The outer story of Vikram and Betal frames them and is not one of the twenty-five. A plot told twice counts once, unless its dilemma is genuinely different.
 - **Hindi first.** The stories are written in Hindi, and English is a literary adaptation in its own right, not a word-for-word translation.
 
 <p align="center">
@@ -125,7 +130,7 @@ These tales have travelled through Sanskrit and Hindi tellings, and the tellings
 
 ## What it hopes to become
 
-It should feel like **entering a story**, not visiting a website: narration, illustration, atmosphere and sound working as one act of telling, with the night, the forest and the weight of each riddle felt rather than described. That is the intention. This README describes a creative aim, not a released product, and the way it will be built is still open.
+It should feel like **entering a story**, not visiting a website: narration, illustration, atmosphere and sound working as one act of telling, with the night, the forest and the weight of each riddle felt rather than described. The [web app](https://betall-pacchisi.gather-family.workers.dev) is the first step toward that, and it grows with every tale.
 
 <br>
 
@@ -226,18 +231,35 @@ Every agreed principle with its reasoning, so the project can stay coherent over
 
 <br>
 
-## Run the reading prototype
+## The web app
 
-The repository also contains an early, browser-based, Hindi-first reading prototype. The collection, story pages and navigation work, but **every story entry is clearly labelled placeholder content**: no tale has yet completed the story workflow.
+**Live:** [betall-pacchisi.gather-family.workers.dev](https://betall-pacchisi.gather-family.workers.dev) (static site on Cloudflare Workers; see [HOSTING.md](docs/HOSTING.md)).
 
-Requires Node.js 20 or newer.
+**What is in it now** ([slate](stories/SLATE.md)): the frame story (कथा का आरंभ) and three tales, all approved by the author. The other sixteen first-release tales are briefs, written one at a time.
+
+| Feature | What the reader gets |
+|---|---|
+| Opening page | A night scene with the author's own painting and the pothi lit by a diya |
+| Reading | Page-turn leaves or scroll; text size, font and paper/night page; landscape on phones |
+| Highlights | Betal's voice, key names and turning lines marked in the text ([D-097](docs/DECISIONS.md)) |
+| The riddle | A pause before Betal's answer: "रुकिए, आप क्या कहेंगे?" |
+| Pictures and sound | Scenes change picture, colour and sound as the tale moves (paintings are being added; empty frames hold their place), plus page-turn rustle and a sound switch |
+| Sharing | Share the collection, a tale or its riddle by WhatsApp, Telegram, email or link; each tale has its own link preview |
+
+## Run it locally
+
+Requires Node.js 22.12 or newer (CI uses Node 24).
 
 ```bash
 npm install
-npm run dev        # http://localhost:5173
+npm run dev          # http://localhost:5173
+npm test
+npm run build        # typecheck + content tests + build into dist/
+npm run preview      # serve the build at http://localhost:4173
+npm run docs:check   # links and decision IDs; CI runs it
 ```
 
-Other commands: `npm test` (tests), `npm run typecheck`, `npm run build` (production build into `dist/`), `npm run preview` (serve the build at http://localhost:4173). Story files live in `content/stories/hi/`; see [CLAUDE.md](CLAUDE.md#where-things-live) for the format. Current status: [stories/SLATE.md](stories/SLATE.md); workflow: [docs/STORY_WORKFLOW.md](docs/STORY_WORKFLOW.md).
+Story files live in `content/stories/hi/`; see [CLAUDE.md](CLAUDE.md#where-things-live) for the format. Workflow: [docs/STORY_WORKFLOW.md](docs/STORY_WORKFLOW.md).
 
 <br>
 
