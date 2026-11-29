@@ -82,8 +82,9 @@ export function CollectionPage({ collection, stories }: { collection: Collection
             <ol className="pothi-cards">
               {stories.map((story) => {
                 const state = stateOf(progress[story.slug]);
-                const firstScene = scenes[story.slug]?.[0];
-                const src = firstScene && imageFor(firstScene.key);
+                // the story's own first scene: a shared one (the night walk) would give every tale the same picture
+                const own = scenes[story.slug]?.find((scene) => !scene.key.startsWith('shared/'));
+                const src = own && imageFor(own.key);
                 const frame = story.kind === 'frame';
                 const start = frame && untouched;
                 return (
