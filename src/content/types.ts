@@ -21,6 +21,8 @@ export interface Story {
   paragraphs: string[];
   /** Highlight ranges over each paragraph's plain text; same length as `paragraphs`. */
   marks: MarkRange[][];
+  /** Paragraph where the answer to Betal's riddle begins; the reader pauses before it. Front matter `answer`. */
+  answer?: number;
 }
 
 export interface Scene {

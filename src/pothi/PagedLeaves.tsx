@@ -3,8 +3,9 @@ import { pothiUi } from '../i18n/hi';
 import { matches } from './hooks';
 import { Icon } from './Icons';
 import { leafOf, paginate, type Leaf, type Position } from './paginate';
-import { endsTale, LeafText, Sheet, type Tale } from './Sheet';
-import { aroundDandas, runsOf } from './text';
+import { announceTurn } from '../audio/turn';
+import { appendInterlude, endsTale, interludeAfter, LeafText, Sheet, type Tale } from './Sheet';
+import { aroundDandas, initialLength, runsOf } from './text';
 
 const TURN_MS = 750;
 const MIN_LINES = 6;
@@ -21,7 +22,17 @@ function measure(box: HTMLElement, tale: Tale, leaf: Leaf, index: number): boole
   for (const piece of leaf) {
     const p = flow.appendChild(document.createElement('p'));
     p.className = 'pothi-p';
-    for (const run of runsOf(piece.text, piece.start, tale.marks[piece.paragraph])) {
+    let text = piece.text;
+    let start = piece.start;
+    const letter = piece.paragraph === 0 && piece.start === 0 ? initialLength(text) : 0;
+    if (letter > 0) {
+      const initial = p.appendChild(document.createElement('span'));
+      initial.className = 'pothi-initial';
+      initial.textContent = text.slice(0, letter);
+      text = text.slice(letter);
+      start += letter;
+    }
+    for (const run of runsOf(text, start, tale.marks[piece.paragraph])) {
       let into: HTMLElement = p;
       if (run.kind) {
         into = p.appendChild(document.createElement('span'));
@@ -37,7 +48,10 @@ function measure(box: HTMLElement, tale: Tale, leaf: Leaf, index: number): boole
       });
     }
   }
+  const interlude = interludeAfter(tale, leaf);
+  if (interlude) appendInterlude(flow, interlude);
   if (endsTale(tale, leaf)) {
+    appendInterlude(flow, 'end');
     const end = flow.appendChild(document.createElement('p'));
     end.className = 'pothi-end';
     end.appendChild(document.createElement('a')).textContent = tale.next.label;
@@ -81,7 +95,9 @@ export function PagedLeaves({ tale, fonts, position, onPosition, onCannotFit, to
       size = next;
       const lineHeight = parseFloat(getComputedStyle(box).lineHeight) || 0;
       const tooSmall = box.clientHeight > 0 && box.clientHeight < MIN_LINES * lineHeight;
+      // a new scene starts a new leaf, and so does the answer to the riddle: the turn is the pause
       const breaks = new Set(tale.scenes.map((scene) => scene.start));
+      if (tale.answer !== undefined) breaks.add(tale.answer);
       const result = tooSmall ? null : paginate(tale.paragraphs, (leaf, index) => measure(box, tale, leaf, index), breaks);
       box.replaceChildren();
       setTurn(null);
@@ -105,6 +121,7 @@ export function PagedLeaves({ tale, fonts, position, onPosition, onCannotFit, to
       const to = index + step;
       if (to < 0 || to >= leaves.length) return;
       setTurn(matches('(prefers-reduced-motion: reduce)') ? null : { from: index, to, key: ++turns.current });
+      announceTurn();
       onPosition({ paragraph: leaves[to][0].paragraph, offset: leaves[to][0].start });
     },
     [leaves, index, onPosition],

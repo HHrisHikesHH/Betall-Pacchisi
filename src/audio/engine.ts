@@ -13,6 +13,8 @@ export interface SoundEngine {
   setBed(name: BedName | null): void;
   /** 0 to 1 of the capped master level. */
   setVolume(volume: number): void;
+  /** A soft rustle of a leaf being turned; nothing while stopped. */
+  turn(): void;
   /** Fade out and suspend; start() resumes. */
   stop(): Promise<void>;
   /** Release everything. The engine cannot be used afterwards. */
@@ -31,6 +33,9 @@ export const MASTER_CAP = 0.25;
 export const CROSSFADE_S = 3;
 export const SILENCE_FADE_S = 2;
 const SCHEDULE_EVERY_MS = 400;
+/** The page-turn rustle: length and level before the master gain. */
+export const TURN_S = 0.28;
+export const TURN_LEVEL = 0.5;
 const LOOKAHEAD_S = 1.5;
 
 interface Live {
@@ -147,6 +152,29 @@ export function createEngine(options: EngineOptions = {}): SoundEngine {
     setVolume(v) {
       volume = Math.min(1, Math.max(0, v));
       if (ctx && master && running) ramp(master.gain, master.gain.value, level(), ctx.currentTime, 0.2);
+    },
+    turn() {
+      if (!ctx || !master || !running || doc.hidden) return;
+      // a quarter second of filtered noise, swept down: paper, not a click
+      const now = ctx.currentTime;
+      const length = Math.floor(ctx.sampleRate * TURN_S);
+      const buffer = ctx.createBuffer(1, length, ctx.sampleRate);
+      const data = buffer.getChannelData(0);
+      for (let i = 0; i < length; i++) data[i] = random() * 2 - 1;
+      const source = ctx.createBufferSource();
+      source.buffer = buffer;
+      const filter = ctx.createBiquadFilter();
+      filter.type = 'bandpass';
+      filter.Q.value = 0.8;
+      filter.frequency.setValueAtTime(2600, now);
+      filter.frequency.exponentialRampToValueAtTime(900, now + TURN_S);
+      const gain = ctx.createGain();
+      gain.gain.setValueAtTime(0, now);
+      gain.gain.linearRampToValueAtTime(TURN_LEVEL, now + 0.04);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + TURN_S);
+      source.connect(filter).connect(gain).connect(master);
+      source.start(now);
+      source.stop(now + TURN_S);
     },
     async stop() {
       if (!running || !ctx || !master) return;

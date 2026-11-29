@@ -4,7 +4,8 @@ import { sceneAt, type Scene } from '../content';
 import { SceneArt } from '../scene/SceneArt';
 import type { Leaf } from './paginate';
 import type { MarkRange } from '../content/marks';
-import { aroundDandas, runsOf } from './text';
+import { pothiUi } from '../i18n/hi';
+import { aroundDandas, initialLength, runsOf } from './text';
 
 export interface Tale {
   title: string;
@@ -18,10 +19,76 @@ export interface Tale {
   next: { to: string; label: string };
   /** The status label shown on every leaf; absent only for approved text. */
   label?: string;
+  /** Paragraph where the answer to Betal's riddle begins: the reader is asked to pause before it. */
+  answer?: number;
 }
 
-/** Plain text `text`, found at `from` in its paragraph, with the paragraph's highlight marks and dandas picked out. */
-export function Words({ text, from = 0, marks }: { text: string; from?: number; marks?: readonly MarkRange[] }) {
+export type Interlude = 'pause' | 'ornament';
+
+/** What stands before a paragraph: the riddle pause before the answer, an ornament before each later scene. */
+export function interludeBefore(tale: Tale, paragraph: number): Interlude | null {
+  if (paragraph === tale.answer) return 'pause';
+  if (paragraph > 0 && tale.scenes.some((scene) => scene.start === paragraph)) return 'ornament';
+  return null;
+}
+
+/** The interlude that closes a leaf, when the leaf ends a paragraph that one stands after. */
+export function interludeAfter(tale: Tale, leaf: Leaf): Interlude | null {
+  const last = leaf[leaf.length - 1];
+  if (!last || last.end !== tale.paragraphs[last.paragraph].length) return null;
+  return interludeBefore(tale, last.paragraph + 1);
+}
+
+/** A gold ornament between scenes or at the tale's end; or the pause before the answer. */
+export function InterludeMark({ kind }: { kind: Interlude | 'end' }) {
+  if (kind === 'pause') {
+    return (
+      <div className="pothi-pause">
+        <div className="pothi-ornament" aria-hidden="true" />
+        <p className="pothi-pause-line">{pothiUi.pause}</p>
+      </div>
+    );
+  }
+  return <div className={kind === 'end' ? 'pothi-ornament pothi-ornament--end' : 'pothi-ornament'} aria-hidden="true" />;
+}
+
+/** The same markup as `InterludeMark`, for the measuring box. */
+export function appendInterlude(into: HTMLElement, kind: Interlude | 'end') {
+  const ornament = document.createElement('div');
+  ornament.className = kind === 'end' ? 'pothi-ornament pothi-ornament--end' : 'pothi-ornament';
+  if (kind !== 'pause') return void into.append(ornament);
+  const pause = into.appendChild(document.createElement('div'));
+  pause.className = 'pothi-pause';
+  pause.append(ornament);
+  const line = pause.appendChild(document.createElement('p'));
+  line.className = 'pothi-pause-line';
+  line.textContent = pothiUi.pause;
+}
+
+/**
+ * Plain text `text`, found at `from` in its paragraph, with the paragraph's highlight marks and dandas picked out.
+ * `initial` draws the tale's first letter large, as a scribe would.
+ */
+export function Words({
+  text,
+  from = 0,
+  marks,
+  initial = false,
+}: {
+  text: string;
+  from?: number;
+  marks?: readonly MarkRange[];
+  initial?: boolean;
+}) {
+  const letter = initial ? initialLength(text) : 0;
+  if (letter > 0) {
+    return (
+      <>
+        <span className="pothi-initial">{text.slice(0, letter)}</span>
+        <Words text={text.slice(letter)} from={from + letter} marks={marks} />
+      </>
+    );
+  }
   const dandas = (run: string) =>
     aroundDandas(run).map((part, index) =>
       index % 2 ? (
@@ -93,9 +160,12 @@ export function TaleEnd({ tale, onLeaf = false }: { tale: Tale; onLeaf?: boolean
     return () => observer.disconnect();
   }, [seen, onLeaf]);
   return (
-    <p className="pothi-end" ref={ref}>
-      <Link to={tale.next.to}>{tale.next.label}</Link>
-    </p>
+    <>
+      <InterludeMark kind="end" />
+      <p className="pothi-end" ref={ref}>
+        <Link to={tale.next.to}>{tale.next.label}</Link>
+      </p>
+    </>
   );
 }
 
@@ -106,14 +176,21 @@ export function endsTale(tale: Tale, leaf: Leaf): boolean {
 }
 
 export function LeafText({ tale, leaf, index }: { tale: Tale; leaf: Leaf; index: number }) {
+  const interlude = interludeAfter(tale, leaf);
   return (
     <div className="pothi-flow">
       {index === 0 && <h2 className="pothi-tale">{tale.title}</h2>}
       {leaf.map((piece) => (
         <p key={`${piece.paragraph}:${piece.start}`} className="pothi-p">
-          <Words text={piece.text} from={piece.start} marks={tale.marks[piece.paragraph]} />
+          <Words
+            text={piece.text}
+            from={piece.start}
+            marks={tale.marks[piece.paragraph]}
+            initial={piece.paragraph === 0 && piece.start === 0}
+          />
         </p>
       ))}
+      {interlude && <InterludeMark kind={interlude} />}
       {endsTale(tale, leaf) && <TaleEnd tale={tale} onLeaf />}
     </div>
   );
