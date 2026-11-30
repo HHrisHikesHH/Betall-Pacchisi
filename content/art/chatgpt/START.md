@@ -1,0 +1,29 @@
+# Painting with ChatGPT
+
+One new chat per picture, inside one ChatGPT Project. Turn on the GitHub app, attach the sheets listed below, and send:
+
+> Read `content/art/chatgpt/<file>` in the GitHub repo HHrisHikesHH/betall-pacchisi and follow it.
+
+Check the picture (faces and clothes match the sheets, everyone opaquely clothed, no thread across a chest or forehead mark, adults look adult, no text or border, right time of day and people), then send it to the coordinator. ChatGPT cannot save to the repository.
+
+## Order
+
+| # | File | Attach |
+|---|---|---|
+| 1 | `ref-style.md` | nothing |
+| 2 | `ref-vikram.md` | style |
+| 3 | `ref-betal.md` | style |
+| 4 | `ref-kshantishil.md` | style |
+| 5 | `ref-cremation-ground.md` | style |
+| 6 | `ref-ujjain-court.md` | style |
+| 7 | `katha-ka-aarambh--daily-fruit.md` | style, vikram, kshantishil, ujjain-court |
+| 8 | `katha-ka-aarambh--locked-room.md` | style |
+| 9 | `katha-ka-aarambh--monkey-and-gem.md` | style, vikram, ujjain-court |
+| 10 | `katha-ka-aarambh--rot-and-jewels.md` | style, vikram |
+| 11 | `katha-ka-aarambh--the-request.md` | style, vikram, kshantishil, ujjain-court |
+| 12 | `katha-ka-aarambh--waning-moon.md` | style, vikram |
+| 13 | `katha-ka-aarambh--cremation-ground.md` | style, vikram, cremation-ground |
+| 14 | `katha-ka-aarambh--banyan-circle.md` | style, vikram, kshantishil, cremation-ground |
+| 15 | `shared--shinshapa-tree.md` | style, vikram, betal, cremation-ground |
+| 16 | `shared--night-walk.md` | style, vikram, betal, cremation-ground |
+| 17 | `shared--flight.md` | style, vikram, betal, cremation-ground |

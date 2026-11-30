@@ -4,7 +4,16 @@ Put each image at `content/images/<story-slug or shared>/<scene-id>.webp` (`.jpg
 
 Opening page: `shared/cover.webp`, 1920 × 1080, figures in the left half, calm sky on the right (the pothi and the words stand there). Until it exists, the page shows a plain night.
 
-Frame: 1860 × 845, figures in the left 63% (the text covers the right side). See `content/art.json`.
+Story pages: 1860 × 845, painting in the left 63%, paper on the right for the text. `scripts/place-painting.py` builds this page from a painting, so a prompt never asks for empty paper.
+
+## Making a picture (ChatGPT Images)
+
+1. **Reference sheets first, once** (`content/art.json` → `refs`): `style`, then each character and place sheet, attaching `style`. The user approves each; save it as `content/art/refs/<id>.webp`. Sheets keep faces, clothes and places the same everywhere, so prompts no longer describe looks in words.
+2. **Prompts:** `node scripts/prompt-pack.mjs <slug> [--refs]` (or "Copy full prompt" in `?review=1`). Each prompt lists the sheets to attach, then the style, the canvas, the scene, the dress rule and "Do not include: …" (ChatGPT has no negative-prompt field).
+   ChatGPT can read these itself from the repository: see [content/art/chatgpt/START.md](../art/chatgpt/START.md).
+3. **One new chat per picture**, with only the sheets that prompt lists.
+4. **Check before keeping:** faces and clothes match the sheets; everyone is fully and opaquely clothed; no thread across a chest, forehead mark or sect sign; adults look adult; no text, halo or border; it matches the scene (time of day, who is there). One thing wrong → ask ChatGPT to "change only …, keep everything else the same" rather than starting again.
+5. **Place:** `python3 scripts/place-painting.py <file> <slug or shared>/<scene-id>`, then `python3 scripts/og-images.py`.
 
 ## Motion (optional)
 
@@ -14,3 +23,15 @@ Frame: 1860 × 845, figures in the left 63% (the text covers the right side). Se
 - `layers`: transparent cut-outs of the artwork at `<scene-id>/<file>.webp|png`, each with `box`, `motion` (`sway`, `breathe`, `bob`, `blink`), optional `origin` and `amount`. If a layer moves a part that is painted in the base, add `"plate": "plate.webp"` (the painting with that part removed). If any listed file is missing, all layers are skipped and the plain painting shows.
 
 Readers who ask for reduced motion see the still painting. Example: `katha-ka-aarambh/daily-fruit.motion.json`.
+
+## Making it move (planned per scene in `moves`)
+
+Each scene file can list `moves`, printed by `scripts/prompt-pack.mjs` with a ChatGPT edit prompt for each:
+
+| `how` | What it is | Cost |
+|---|---|---|
+| `code` | Drawn by the app on top of the painting: flame glow, embers, dust, breeze, glint (`effects` in `<scene-id>.motion.json`). | free, no picture |
+| `patch` | A small region of an *edited copy* of the finished painting (eyes open, hand raised, head turned), shown for a beat over the original (`layers` with motion `blink`). | 1 ChatGPT edit |
+| `layer` | A part that moves as a whole, such as a hanging figure swaying (`layers` with `sway`, `bob` or `breathe`). Needs the painting with that part removed (`plate`) and a cut-out. | 1 ChatGPT edit (plate) |
+
+Only the changed region of an edit is used, never the whole edited picture, because edits redraw everything slightly (OpenAI's own advice: composite the approved edit into the original). Scenes that are shared across tales (`content/scenes.shared.hi.json`) get their motion once and it plays in every tale.

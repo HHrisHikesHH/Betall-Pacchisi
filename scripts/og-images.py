@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Link-preview images (1200 x 630 JPG) for WhatsApp and the like, which do not read WebP reliably.
 
-- public/og/<slug>.jpg: the painted part (left 63%, content/art.json) of the story's first own (not shared) picture.
+- public/og/<slug>.jpg: the painted part (left 63%, as scripts/place-painting.py lays it out) of the story's first own (not shared) picture.
 - public/og-image.jpg: once the opening painting exists, a 1200 x 630 capture of the opening page (made in a
   browser, not here); until then the frame painting's painted part.
 Run after adding or changing a painting: python3 scripts/og-images.py   (needs Pillow)

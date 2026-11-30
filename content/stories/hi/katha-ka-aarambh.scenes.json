@@ -5,104 +5,192 @@
       "id": "daily-fruit",
       "mood": "day",
       "alt": "भरे दरबार में राजा को एक साधारण फल देता तपस्वी",
-      "prompt": "A morning court with tall pillars and slanting sunlight; a long line of petitioners; Kshantishil places one ordinary wild fruit in the seated king's palm. Vikram wears royal day robes.",
+      "prompt": "A morning court with slanting sunlight and a long line of petitioners waiting. King Vikram, in his day robes, sits on the throne holding out an open palm; Kshantishil bends and places one ordinary small wild fruit in it. A pet monkey sits near the throne.",
       "characters": [
         "vikram",
         "kshantishil"
       ],
       "ambience": "court",
       "music": "court-strings",
-      "accent": "none"
+      "accent": "none",
+      "places": [
+        "ujjain-court"
+      ]
     },
     {
       "at": "ख़ैर। अब ख़ज़ांची",
       "id": "locked-room",
       "mood": "dusk",
       "alt": "पुरानी कोठरी की ऊँची खिड़की से फल डालता ख़ज़ांची",
-      "prompt": "A treasurer on tiptoe drops a fruit through a small high window of a long-locked storeroom at the back of the treasury; dust, an old lock, evening light.",
+      "prompt": "Evening at the back of the treasury: an older treasurer in a plain white jama and turban stands on tiptoe and drops a small fruit through the high barred window of a storeroom that has stayed locked for years. A heavy old iron lock on the door, dust floating in the last light.",
       "ambience": "indoors",
       "music": "none",
-      "accent": "none"
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "dust drifting in the last light from the window"
+        }
+      ]
     },
     {
       "at": "ख़ैर। एक सुबह",
       "id": "monkey-and-gem",
       "mood": "day",
       "alt": "फटे फल से निकला रत्न, पास बैठा बंदर, स्तब्ध दरबार",
-      "prompt": "In the court, a pet monkey beside the throne chews fruit while a brilliant red gem rolls on the marble floor; the king and courtiers frozen in astonishment.",
+      "prompt": "Morning in the court: a small pet monkey sits on the throne step chewing a split fruit, and a brilliant red gem rolls across the white marble floor. King Vikram, in his day robes, leans forward; the courtiers freeze in astonishment.",
       "characters": [
         "vikram"
       ],
       "ambience": "court",
       "music": "damru",
-      "accent": "gem-fall"
+      "accent": "gem-fall",
+      "places": [
+        "ujjain-court"
+      ],
+      "moves": [
+        {
+          "how": "code",
+          "what": "a glint running across the gem"
+        },
+        {
+          "how": "patch",
+          "what": "the monkey chews: its head tilted and its jaw working",
+          "change": "the pet monkey's head is tilted a little to one side with its mouth mid-chew."
+        }
+      ]
     },
     {
       "at": "कोठरी खोली गई।",
       "id": "rot-and-jewels",
       "mood": "dusk",
       "alt": "दीये की रोशनी में सड़े फलों के बीच चमकते रत्नों का ढेर",
-      "prompt": "The opened storeroom: black rotted soil with white mould, scattered gems glittering where a trembling lamp reaches; the treasurer holds the lamp, the king stands in the doorway.",
+      "prompt": "The long-locked storeroom, just opened, by lamplight: a deep heap of black rotted fruit with white mould and crawling with insects, and gems glittering wherever the trembling lamp reaches. The treasurer holds the lamp high; King Vikram, in his day robes, stands still in the doorway.",
       "characters": [
         "vikram"
       ],
       "ambience": "silence",
       "music": "night-drone",
-      "accent": "none"
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the lamp flame flickers and the glow breathes"
+        },
+        {
+          "how": "code",
+          "what": "gems glint one after another as the light trembles"
+        }
+      ]
     },
     {
       "at": "क्षान्तिशील ने फल",
       "id": "the-request",
       "mood": "day",
       "alt": "राजा के कान में धीमे से अपनी माँग कहता क्षान्तिशील",
-      "prompt": "Kshantishil leans close to speak softly to the king, the fruit back in his cloth bag; the hushed court watches.",
+      "prompt": "In the court, Kshantishil leans close to King Vikram's ear and speaks softly, his cloth bag at his side. The king, in his day robes, listens without moving; the whole court has gone quiet, watching them.",
       "characters": [
         "vikram",
         "kshantishil"
       ],
       "ambience": "court",
       "music": "night-drone",
-      "accent": "none"
+      "accent": "none",
+      "places": [
+        "ujjain-court"
+      ],
+      "moves": [
+        {
+          "how": "code",
+          "what": "a faint breeze lifting the courtiers' cloth"
+        }
+      ]
     },
     {
       "at": "चतुर्दशी में अभी",
       "id": "waning-moon",
       "mood": "night",
       "alt": "घटते चाँद के नीचे छत पर अकेले टहलते राजा",
-      "prompt": "The king walks alone on a palace terrace at night beneath a thin waning moon, restless.",
+      "prompt": "Night on a palace terrace in Ujjain under a thin waning crescent moon. King Vikram, in his night clothes, walks alone along the parapet, restless; the sleeping city lies below.",
       "characters": [
         "vikram"
       ],
       "ambience": "indoors",
       "music": "night-drone",
-      "accent": "none"
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "thin cloud drifting past the moon"
+        },
+        {
+          "how": "code",
+          "what": "his cloth stirring in the night breeze"
+        }
+      ]
     },
     {
       "at": "दिन में श्मशान",
       "id": "cremation-ground",
       "mood": "night",
       "alt": "आधी रात के श्मशान में तलवार की मूठ थामे अकेले राजा",
-      "prompt": "The king enters a vast cremation ground: smouldering pyres throwing long shadows, jackals and an owl, ash underfoot; his hand tight on the sword hilt.",
+      "prompt": "Midnight at the cremation ground: pyres smoulder and flare, shrouded bodies burning on some of them, flames throwing long shadows that stretch and shrink; skulls and bones lie in the ash, jackals slink at the edge, an owl perches on the dead tree, clear against the sky. King Vikram, in his night clothes, walks in alone, his hand tight on his sword hilt.",
       "characters": [
         "vikram"
       ],
       "ambience": "night",
       "music": "night-drone",
-      "accent": "none"
+      "accent": "none",
+      "places": [
+        "cremation-ground"
+      ],
+      "moves": [
+        {
+          "how": "code",
+          "what": "pyre flames flicker and flare"
+        },
+        {
+          "how": "code",
+          "what": "embers rising and smoke drifting"
+        },
+        {
+          "how": "patch",
+          "what": "the owl turns its head to stare at the king",
+          "change": "the owl on the dead tree has turned its head to look straight out of the picture, eyes wide."
+        }
+      ]
     },
     {
       "at": "बरगद दूर से",
       "id": "banyan-circle",
       "mood": "fire",
       "alt": "बरगद के नीचे आग की रोशनी में घेरे बनाता क्षान्तिशील",
-      "prompt": "Under an immense banyan with hanging roots, Kshantishil bends by a small fire drawing exact lines and circles on the ground without looking up; the king arrives.",
+      "prompt": "Under the immense banyan at the edge of the cremation ground, by a small fire, Kshantishil crouches and draws exact lines and circles on the ground with a stick, not looking up. King Vikram, in his night clothes, arrives out of the darkness.",
       "characters": [
         "vikram",
         "kshantishil"
       ],
       "ambience": "pyre",
       "music": "night-drone",
-      "accent": "none"
+      "accent": "none",
+      "places": [
+        "cremation-ground"
+      ],
+      "moves": [
+        {
+          "how": "code",
+          "what": "the small fire flickers and its glow breathes"
+        },
+        {
+          "how": "code",
+          "what": "the hanging roots sway slightly"
+        },
+        {
+          "how": "patch",
+          "what": "Kshantishil's hand drawing on the ground",
+          "change": "Kshantishil's drawing hand is lifted and moved a little further along the line he is drawing, the stick tip touching the ground."
+        }
+      ]
     },
     {
       "at": "बरगद की आग",

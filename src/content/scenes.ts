@@ -1,11 +1,28 @@
 import { MOODS, type Mood } from '../scene/moods';
-import type { Scene, Story } from './types';
+import { buildScenePrompt } from './prompts';
+import type { Move, Scene, Story } from './types';
 
-/** Style and character notes that every image prompt is built from. */
+/** A reference sheet made once and attached to every picture that needs it (content/art/refs/<id>.webp). */
+export interface ArtRef {
+  /** "style", "character" (id matches a character) or "place". */
+  kind: string;
+  name: string;
+  prompt: string;
+}
+
+/** Style, rules and references that every image prompt is built from (content/art.json). */
 export interface ArtNotes {
   style: string;
-  composition: string;
+  /** The painting fills its own canvas; scripts/place-painting.py puts it on the paper. */
+  canvas: string;
+  /** The positive dress rule. */
+  dress: string;
+  /** "Do not include" items for every picture. */
+  exclude: string[];
+  /** The no-text item, left out of reference sheets (they carry a name label). */
+  noText: string;
   characters: Record<string, string>;
+  refs: Record<string, ArtRef>;
 }
 
 /** The named sounds a scene may ask for; also the list of audio still to be made. */
@@ -19,7 +36,7 @@ export interface SceneLibrary {
 }
 
 const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const OVERRIDABLE = ['mood', 'ambience', 'music', 'accent', 'alt'];
+const OVERRIDABLE = ['mood', 'ambience', 'music', 'accent', 'alt', 'moves'];
 
 type Raw = Record<string, unknown>;
 const isObject = (value: unknown): value is Raw => typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -92,9 +109,32 @@ export function parseSceneFile(path: string, source: string, story: Story, libra
     };
     const characters = raw.characters ?? [];
     if (!Array.isArray(characters)) fail(`${key}: "characters" must be a list`);
-    const notes = (characters as unknown[]).map((name) => {
+    for (const name of characters as unknown[]) {
       if (!Object.hasOwn(library.art.characters, String(name))) fail(`${key}: unknown character "${String(name)}"`);
-      return library.art.characters[String(name)];
+    }
+    const list = (field: string): string[] => {
+      const value = raw[field] ?? [];
+      if (!Array.isArray(value) || value.some((v) => typeof v !== 'string' || !v.trim())) {
+        return fail(`${key}: "${field}" must be a list of words`);
+      }
+      return value as string[];
+    };
+    const places = list('places');
+    for (const place of places) {
+      if (library.art.refs[place]?.kind !== 'place') fail(`${key}: unknown place "${place}" (add it to "refs" in content/art.json)`);
+    }
+    const avoid = list('avoid');
+    const rawMoves = raw.moves ?? [];
+    if (!Array.isArray(rawMoves)) fail(`${key}: "moves" must be a list`);
+    const moves = (rawMoves as unknown[]).map((entry, i): Move => {
+      const move = entry as Raw;
+      if (!isObject(move) || !['code', 'patch', 'layer'].includes(String(move.how))) {
+        return fail(`${key}: moves[${i}].how must be code, patch or layer`);
+      }
+      if (typeof move.what !== 'string' || !move.what.trim()) fail(`${key}: moves[${i}].what is required`);
+      const change = typeof move.change === 'string' ? move.change.trim() : undefined;
+      if (move.how !== 'code' && !change) fail(`${key}: moves[${i}].change is required for ${String(move.how)}`);
+      return { how: move.how as Move['how'], what: (move.what as string).trim(), ...(change ? { change } : {}) };
     });
     const prompt = text('prompt');
 
@@ -104,7 +144,8 @@ export function parseSceneFile(path: string, source: string, story: Story, libra
       mood: mood as Mood,
       alt: text('alt'),
       prompt,
-      fullPrompt: [library.art.style, library.art.composition, ...notes, `Scene: ${prompt}`].join('\n\n'),
+      fullPrompt: buildScenePrompt(library.art, { characters: characters as string[], places, prompt, avoid }),
+      moves,
       ambience: sound('ambience'),
       music: sound('music'),
       accent: sound('accent'),
