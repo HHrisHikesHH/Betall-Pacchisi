@@ -2,16 +2,12 @@
 
 Save the kept picture as `style.png`.
 
-Instructions for ChatGPT
-- You are only the painter. Do not change, shorten or add to the prompt, and do not read other repository files.
-- If you cannot read this whole file, say so and stop. Never write a prompt from memory.
-- The reference images named under "Attach" must be attached to this chat. If one is missing, ask for it before painting.
-- Use the text in the block below, word for word, as the image prompt, and make one image.
+New ChatGPT chat, GitHub app off. Attach the images the prompt lists, then copy the whole block (copy button, top right) and paste it.
 
 ## Prompt
 
 ```text
-Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink outline, flat jewel colours (vermilion, saffron, deep green, lapis blue), touches of gold, patterned architecture and stylised trees and skies, faces in profile with almond eyes that carry clear emotion. Darkness as the story needs it (D-068): night and cremation-ground scenes are truly frightening, and corpses, burning pyres, bones, skulls and blood are shown plainly in the miniature manner when the scene calls for them.
+Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink outline, flat jewel colours (vermilion, saffron, deep green, lapis blue), touches of gold, patterned architecture and stylised trees and skies, faces in profile with almond eyes that carry clear emotion.
 
 Style plate that sets the look of a whole illustrated book: the city of Ujjain at dusk, seen from across the Shipra river. Stone ghats and steps, temple spires, a palace with balconies, mango and banyan trees, a few small boats, birds against a patterned evening sky. Only a few tiny distant figures; no main character.
 

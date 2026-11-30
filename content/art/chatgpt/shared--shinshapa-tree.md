@@ -2,11 +2,7 @@
 
 Save the kept picture as `shinshapa-tree.png`.
 
-Instructions for ChatGPT
-- You are only the painter. Do not change, shorten or add to the prompt, and do not read other repository files.
-- If you cannot read this whole file, say so and stop. Never write a prompt from memory.
-- The reference images named under "Attach" must be attached to this chat. If one is missing, ask for it before painting.
-- Use the text in the block below, word for word, as the image prompt, and make one image.
+New ChatGPT chat, GitHub app off. Attach the images the prompt lists, then copy the whole block (copy button, top right) and paste it.
 
 ## Prompt
 
@@ -17,27 +13,13 @@ Image 2: vikram.webp, character sheet for King Vikram. Keep the face, build, ski
 Image 3: betal.webp, character sheet for Betal. Keep the face, build, skin tone and clothes exactly as on the sheet; ignore its layout and name label.
 Image 4: cremation-ground.webp, place reference for the cremation ground of Ujjain. Keep its buildings, trees and landmarks; choose a viewpoint that suits the scene.
 
-Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink outline, flat jewel colours (vermilion, saffron, deep green, lapis blue), touches of gold, patterned architecture and stylised trees and skies, faces in profile with almond eyes that carry clear emotion. Darkness as the story needs it (D-068): night and cremation-ground scenes are truly frightening, and corpses, burning pyres, bones, skulls and blood are shown plainly in the miniature manner when the scene calls for them.
+Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink outline, flat jewel colours (vermilion, saffron, deep green, lapis blue), touches of gold, patterned architecture and stylised trees and skies, faces in profile with almond eyes that carry clear emotion.
 
 Paint edge to edge on a landscape canvas of about 1.4 : 1 (for example 1400 x 1000 pixels). The painting fills the whole canvas: no border, no frame, no blank paper margin. Keep faces and the main action inside the central 90 percent. The picture will be animated in parts, so keep each thing that will move (heads, hands, hanging figures, flames, cloth) drawn clearly and kept apart from the figures around it, not overlapping them.
 
-Scene: The twisted shinshapa tree in the moonless cremation ground. From its long low branch the grey corpse of a hanged man hangs by a rope, turning slowly in the wind, fully visible against the dark sky, with the rope and feet clear of the leaves. King Vikram, in his night clothes, stands below, looking up.
+Scene: The twisted shinshapa tree far out in the cremation ground on an almost black, creepy night. A short frayed end of cut rope is tied to its one long bare branch. Well below it, with a wide empty gap, the spirit Betal drops straight down in a deep lifeless sleep: body exactly vertical, feet downward and a short way above the ground, eyes and mouth closed, arms slack at his sides, long hair streaming straight upward. Nothing is around his neck. King Vikram, in his night clothes, stands below on the left, looking up. Several small pyres burn far off and are the only light, low and to the right: thin hard orange edges on the sides facing them, a dim glow that just lets both faces be read, everything else sinking into black. Scattered bones, an owl on a dead branch, small glowing animal eyes. No moon, front light, fill light or even light.
 
 Everyone is fully clothed in opaque period cloth. Women's saris, odhnis and skirts cover the chest, shoulders and midriff. A man may be bare-shouldered in a dhoti, with a plain chest and nothing across it. All adults look clearly adult.
 
 Do not include: nudity, see-through, sheer or wet-clinging cloth, cleavage, any thread, cord or sash across a bare chest, forehead marks, caste or sect symbols, halos, borders or frames, modern objects, photorealism or 3D rendering, text, lettering, numbers or signatures.
-```
-
-## Motion edits (later, only when asked for "motion edit N": attach the kept painting first)
-
-### Motion edit 1
-
-```text
-Edit the attached painting. Remove the hanging corpse and its rope and paint what would be behind it, continuing the background naturally. Change nothing else. Preserve everything else exactly the same: every other figure, face, colour and line, the background, the composition and the canvas size. Do not add text, borders or new objects.
-```
-
-### Motion edit 2
-
-```text
-Edit the attached painting. Change only: the hanged corpse's head is lifted upright and its eyes are wide open, glittering, with a thin grin. Preserve everything else exactly the same: every other figure, face, colour and line, the background, the composition and the canvas size. Do not add text, borders or new objects.
 ```

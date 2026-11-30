@@ -1,10 +1,14 @@
 # Painting with ChatGPT
 
-One new chat per picture, inside one ChatGPT Project. Turn on the GitHub app, attach the sheets listed below, and send:
+For each row below:
 
-> Read `content/art/chatgpt/<file>` in the GitHub repo HHrisHikesHH/betall-pacchisi and follow it.
+1. Open the file on GitHub and press the copy button on the prompt block.
+2. Start a **new** ChatGPT chat outside any Project, with the GitHub app off.
+3. Attach the sheets listed in the table (none for row 1), paste, send.
 
-Check the picture (faces and clothes match the sheets, everyone opaquely clothed, no thread across a chest or forehead mark, adults look adult, no text or border, right time of day and people), then send it to the coordinator. ChatGPT cannot save to the repository.
+Do not ask ChatGPT to read the prompt from the repository: in the first try (2026-11-30) it returned pictures that did not follow the file.
+
+Check the picture (faces and clothes match the sheets, everyone opaquely clothed, no thread across a chest or forehead mark, adults look adult, no text or border, right time of day and people), then send it to the coordinator.
 
 ## Order
 
@@ -19,8 +23,8 @@ Check the picture (faces and clothes match the sheets, everyone opaquely clothed
 | 7 | `katha-ka-aarambh--daily-fruit.md` | style, vikram, kshantishil, ujjain-court |
 | 8 | `katha-ka-aarambh--locked-room.md` | style |
 | 9 | `katha-ka-aarambh--monkey-and-gem.md` | style, vikram, ujjain-court |
-| 10 | `katha-ka-aarambh--rot-and-jewels.md` | style, vikram |
-| 11 | `katha-ka-aarambh--the-request.md` | style, vikram, kshantishil, ujjain-court |
+| 10 | `katha-ka-aarambh--rot-and-jewels.md` | style, vikram, kept locked-room painting |
+| 11 | `katha-ka-aarambh--the-request.md` | style, vikram, kshantishil, ujjain-court, kept monkey-and-gem painting |
 | 12 | `katha-ka-aarambh--waning-moon.md` | style, vikram |
 | 13 | `katha-ka-aarambh--cremation-ground.md` | style, vikram, cremation-ground |
 | 14 | `katha-ka-aarambh--banyan-circle.md` | style, vikram, kshantishil, cremation-ground |

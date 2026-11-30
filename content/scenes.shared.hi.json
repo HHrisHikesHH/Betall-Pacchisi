@@ -1,8 +1,8 @@
 {
   "shinshapa-tree": {
     "mood": "night",
-    "alt": "रात में शीशम का टेढ़ा पेड़, डाल से लटकी एक आकृति",
-    "prompt": "The twisted shinshapa tree in the moonless cremation ground. From its long low branch the grey corpse of a hanged man hangs by a rope, turning slowly in the wind, fully visible against the dark sky, with the rope and feet clear of the leaves. King Vikram, in his night clothes, stands below, looking up.",
+    "alt": "रात में शीशम का टेढ़ा पेड़, कटी रस्सी के नीचे गिरती एक आकृति",
+    "prompt": "The twisted shinshapa tree far out in the cremation ground on an almost black, creepy night. A short frayed end of cut rope is tied to its one long bare branch. Well below it, with a wide empty gap, the spirit Betal drops straight down in a deep lifeless sleep: body exactly vertical, feet downward and a short way above the ground, eyes and mouth closed, arms slack at his sides, long hair streaming straight upward. Nothing is around his neck. King Vikram, in his night clothes, stands below on the left, looking up. Several small pyres burn far off and are the only light, low and to the right: thin hard orange edges on the sides facing them, a dim glow that just lets both faces be read, everything else sinking into black. Scattered bones, an owl on a dead branch, small glowing animal eyes. No moon, front light, fill light or even light.",
     "characters": [
       "vikram",
       "betal"
@@ -15,25 +15,15 @@
     ],
     "moves": [
       {
-        "how": "layer",
-        "what": "the hanging corpse swaying slowly, the rope creaking",
-        "change": "the hanging corpse and its rope"
-      },
-      {
-        "how": "patch",
-        "what": "the corpse's head lifts and its eyes snap open",
-        "change": "the hanged corpse's head is lifted upright and its eyes are wide open, glittering, with a thin grin."
-      },
-      {
         "how": "code",
-        "what": "a breeze moving the branches and a far pyre glowing"
+        "what": "far pyres flickering, sparks drifting and animal eyes glinting"
       }
     ]
   },
   "night-walk": {
     "mood": "night",
     "alt": "कंधे पर बेताल को लादे श्मशान से गुज़रते राजा विक्रम",
-    "prompt": "King Vikram, in his night clothes, walks through the cremation ground carrying Betal over his right shoulder, Betal's head close to the king's ear. Small fires burn far off under a dark swirling sky.",
+    "prompt": "King Vikram, in his night clothes, walks through the cremation ground toward the right in profile, bent forward from the hips under a heavy dead weight, knees slightly bent. Betal lies slumped along the king's bent back, chest flat on the upper back and over the right shoulder, his head beside the king's ear and clearly separate from the king's face, eyes half open with a faint sly smile. Both of Betal's arms hang slack along the king's sides; his legs trail behind, feet clear of the ground; the king reaches one arm back and holds him firmly under the thighs. Hair and ragged cloth fall with gravity. Nothing is around Betal's neck. One small pyre burns low on the ground just ahead and is the main light, tracing both faces and front edges in hard orange; two tiny pyres glow far off. The night is truly frightening and almost black, and every side facing away from a fire falls into deep shadow. Scattered bones, an owl on a dead branch, small glowing animal eyes. No moon, front light, fill light or even light.",
     "characters": [
       "vikram",
       "betal"
@@ -53,18 +43,13 @@
         "how": "layer",
         "what": "Betal's loose cloth and hair streaming and settling",
         "change": "Betal's hanging cloth and hair"
-      },
-      {
-        "how": "patch",
-        "what": "Betal's eyes open and he smiles at the king's ear",
-        "change": "Betal's eyes are open, glittering, and his smile is wider."
       }
     ]
   },
   "riddle": {
     "mood": "night",
     "alt": "रुके हुए क़दम; राजा के कान के पास बेताल का चेहरा",
-    "prompt": "Close view: King Vikram, in his night clothes, has stopped mid-step, eyes narrowed in thought; Betal, over his shoulder, rests his face beside the king's ear, waiting. Everything around them has fallen into deep, still darkness.",
+    "prompt": "Close view: King Vikram, in his night clothes, has stopped mid-step, eyes narrowed in thought; Betal, over his shoulder, rests his face beside the king's ear, waiting. Everything around them has fallen into deep, still darkness. The night is truly frightening.",
     "characters": [
       "vikram",
       "betal"
@@ -87,7 +72,7 @@
   "verdict": {
     "mood": "night",
     "alt": "चलते हुए फ़ैसला सुनाते राजा विक्रम",
-    "prompt": "King Vikram, in his night clothes, walks and speaks with calm certainty, one hand raised as he reasons; Betal, over his shoulder, listens. A single pyre glows behind them.",
+    "prompt": "King Vikram, in his night clothes, walks and speaks with calm certainty, one hand raised as he reasons; Betal, over his shoulder, listens. A single pyre glows behind them. The night is truly frightening. No moon: the only light is low orange firelight in a near-black night, fading quickly into darkness; every figure's face and outline catch the firelight so they read clearly on a small phone screen.",
     "characters": [
       "vikram",
       "betal"
@@ -113,7 +98,7 @@
   "betal-argues": {
     "mood": "night",
     "alt": "कंधे पर से बहस करता, हँसता बेताल",
-    "prompt": "Close view: Betal leans forward from King Vikram's shoulder, arguing with lively, mocking hands and a laugh; the king, in his night clothes, looks straight ahead, listening. His hands are fully visible, clear of the king.",
+    "prompt": "Close view: Betal leans forward from King Vikram's shoulder, arguing with lively, mocking hands and a laugh; the king, in his night clothes, looks straight ahead, listening. His hands are fully visible, clear of the king. The night is truly frightening.",
     "characters": [
       "vikram",
       "betal"
@@ -137,7 +122,7 @@
   "flight": {
     "mood": "night",
     "alt": "हवा में उड़कर शीशम की ओर लौटता बेताल",
-    "prompt": "Betal flies back through the night sky toward the distant shinshapa tree, laughing, his pale cloth streaming. Below, King Vikram, in his night clothes, turns, his shoulder suddenly empty.",
+    "prompt": "Betal flies back through the night sky toward the distant shinshapa tree, laughing, his pale cloth streaming. Below, King Vikram, in his night clothes, turns and looks up, his shoulder suddenly empty. One small pyre burns on the ground beside the king and is the only strong light, lighting his upturned face and the side of him that faces it; Betal high in the sky is drawn pale against the black, with only a faint orange edge on his underside and a glint in his eyes. The night is truly frightening and almost black. The light is short-ranged and fades quickly to near black: tree, ground and figures are lit only on the side facing a fire, and every side facing away falls into deep shadow. No moon, no front light, fill light, glow from off the canvas or even light.",
     "characters": [
       "vikram",
       "betal"

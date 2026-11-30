@@ -5,7 +5,7 @@
       "id": "daily-fruit",
       "mood": "day",
       "alt": "भरे दरबार में राजा को एक साधारण फल देता तपस्वी",
-      "prompt": "A morning court with slanting sunlight and a long line of petitioners waiting. King Vikram, in his day robes, sits on the throne holding out an open palm; Kshantishil bends and places one ordinary small wild fruit in it. A pet monkey sits near the throne.",
+      "prompt": "A crowded morning court with slanting sunlight: a long queue of petitioners, two and three deep, winds back into the hall and out between the pillars, dozens of men and women getting smaller with distance, several carrying gifts (gold coins on trays, folded silk, rolled petitions); ministers and guards stand beside the throne. King Vikram, in his day court robes (the fourth figure on his sheet: vermilion-and-gold robes, pearl strings and gold crown; not the indigo night clothes), sits on the throne holding out an open palm; Kshantishil, a lean humble man noticeably smaller than the king, bends low on the floor below the throne steps, his head lower than the king's, and places one ordinary small wild fruit in it. King Vikram on his raised throne is clearly the largest, most commanding figure. The throne's backrest cushion and side bolsters are deep emerald green; only the king wears a crown. A pet monkey sits near the throne. The peacock on the throne's backrest is flat enamel inlay, not a live bird. Keep every face and figure clearly separated from the richly patterned background.",
       "characters": [
         "vikram",
         "kshantishil"
@@ -38,7 +38,7 @@
       "id": "monkey-and-gem",
       "mood": "day",
       "alt": "फटे फल से निकला रत्न, पास बैठा बंदर, स्तब्ध दरबार",
-      "prompt": "Morning in the court: a small pet monkey sits on the throne step chewing a split fruit, and a brilliant red gem rolls across the white marble floor. King Vikram, in his day robes, leans forward; the courtiers freeze in astonishment.",
+      "prompt": "Morning in the court: a small pet monkey sits on the throne step chewing a split fruit, and a brilliant red gem rolls across the white marble floor. King Vikram, in his day court robes (the fourth figure on his sheet: vermilion-and-gold robes, pearl strings and gold crown; not the indigo night clothes), leans forward; a full court of many courtiers, ministers and guards freezes in astonishment. King Vikram on his raised throne is clearly the largest, most commanding figure. The throne's backrest cushion and side bolsters are deep emerald green; only the king wears a crown. The peacock on the throne's backrest is flat enamel inlay, not a live bird. Keep every face and figure clearly separated from the richly patterned background.",
       "characters": [
         "vikram"
       ],
@@ -65,7 +65,8 @@
       "id": "rot-and-jewels",
       "mood": "dusk",
       "alt": "दीये की रोशनी में सड़े फलों के बीच चमकते रत्नों का ढेर",
-      "prompt": "The long-locked storeroom, just opened, by lamplight: a deep heap of black rotted fruit with white mould and crawling with insects, and gems glittering wherever the trembling lamp reaches. The treasurer holds the lamp high; King Vikram, in his day robes, stands still in the doorway.",
+      "prompt": "The last attached image is the kept locked-room painting of this storeroom from outside: take from it only the treasurer's face and clothes, the old wooden door and the small high barred window; do not copy its pose, viewpoint or layout. Inside the long-locked storeroom, just opened, seen from within. The back wall is one single flat wall facing the viewer from edge to edge, with no corner and no receding wall; the doorway and the window are both set into it, and the line where it meets the floor is straight. On the left of this wall the old door stands open, pale daylight outside; its inner face is plain wood with iron bands. To the right of the door, in the same wall and high up, is the one small barred window through which a fruit was dropped every day for ten years. Directly below that window, against that wall, rises the heap: highest under the window, spreading and thinning across the floor towards the door. The heap is mostly black crumbly earth, the old fruit rotted away, with patches of white mould and many tiny insects; only near the top lie a few shrivelled fruits, each no bigger than a lime in a man's hand. A breathtaking treasure of hundreds of small gems, most no bigger than a man's thumb tip, painted as rounded miniature jewels, is clustered thickly in the black earth and spills across the floor, blazing in a wide pool around the lamp. The treasurer stands beside the heap with both feet flat on the floor, knees slightly bent, leaning forward a little, and holds a small oil lamp out low over the heap in a trembling hand, the other hand drawn to his chest, his face frightened. King Vikram, in his day court robes (the fourth figure on his sheet: vermilion-and-gold robes, pearl strings and gold crown; not the indigo night clothes), stands still on the threshold inside the open doorway, looking down at the heap; he is the tallest and most commanding figure. The room is a marvellous old royal storeroom, long forgotten: carved pilasters flat against the wall, scalloped arched niches, faded painted flowers in deep red, green, lapis blue and old gold, a carved arch around the window, and cobwebs. Its shadows are deep, so the lamp and the glowing gems are the one focal point, with pale daylight in the doorway and a thin shaft of light from the window.",
+      "avoid": ["large or whole fresh-looking fruit", "pomegranates", "oversized or faceted modern gemstones", "a heap away from the window", "tiptoe poses", "a padlock on the inner face of the door", "stored chests, jars or sacks", "corners or side walls", "gold coin piles", "motion lines"],
       "characters": [
         "vikram"
       ],
@@ -88,7 +89,7 @@
       "id": "the-request",
       "mood": "day",
       "alt": "राजा के कान में धीमे से अपनी माँग कहता क्षान्तिशील",
-      "prompt": "In the court, Kshantishil leans close to King Vikram's ear and speaks softly, his cloth bag at his side. The king, in his day robes, listens without moving; the whole court has gone quiet, watching them.",
+      "prompt": "The last attached image is a kept painting of this court: keep its throne, steps, hall and richness the same, but compose the figures anew. In the court, King Vikram sits on his raised throne. Kshantishil stands on the top step right beside the throne and bends from the waist so that his mouth is close to the king's ear, both feet firmly on the step, speaking softly, his cloth bag hanging at his side; the two heads are the clear focal point, drawn against a calm part of the background. The king, in his day court robes (the fourth figure on his sheet: vermilion-and-gold robes, pearl strings and gold crown; not the indigo night clothes), listens without moving; the whole court has gone quiet, watching them. The court is crowded with courtiers, ministers and guards. King Vikram on his raised throne is clearly the largest, most commanding figure. The throne's backrest cushion and side bolsters are deep emerald green; only the king wears a crown. The peacock on the throne's backrest is flat enamel inlay, not a live bird. Keep every face and figure clearly separated from the richly patterned background.",
       "characters": [
         "vikram",
         "kshantishil"
@@ -111,7 +112,8 @@
       "id": "waning-moon",
       "mood": "night",
       "alt": "घटते चाँद के नीचे छत पर अकेले टहलते राजा",
-      "prompt": "Night on a palace terrace in Ujjain under a thin waning crescent moon. King Vikram, in his night clothes, walks alone along the parapet, restless; the sleeping city lies below.",
+      "prompt": "Late night on a high palace terrace in Ujjain under a thin waning crescent moon. A low carved parapet runs straight across the terrace. King Vikram, with the face from his sheet but dressed for a night at home (a plain deep green long jama with a thin gold edge, an ivory waist sash, an ivory shawl over both shoulders, ivory leggings and a deep green turban; no sword, no crown, no red or indigo clothes), a few grey hairs at his temple, walks alone on the terrace floor just behind the parapet, never on top of it, shown full length in profile, restless, one hand behind his back, looking up at the moon. The moon hangs in open sky in front of his face. Far below and beyond the parapet the sleeping city lies small and dark: flat roofs, domes and trees, with only two or three tiny lamps. Behind him stands a deep, richly carved palace pavilion, its inside lit warmly by one hanging oil lamp. The night is dark, deep and uneasy, lit only by that lamp, the tiny city lamps and the thin moon; the king is the one clear focal point.",
+      "avoid": ["full moon or half moon", "daylight or sunset sky", "other people", "electric light"],
       "characters": [
         "vikram"
       ],
@@ -134,7 +136,7 @@
       "id": "cremation-ground",
       "mood": "night",
       "alt": "आधी रात के श्मशान में तलवार की मूठ थामे अकेले राजा",
-      "prompt": "Midnight at the cremation ground: pyres smoulder and flare, shrouded bodies burning on some of them, flames throwing long shadows that stretch and shrink; skulls and bones lie in the ash, jackals slink at the edge, an owl perches on the dead tree, clear against the sky. King Vikram, in his night clothes, walks in alone, his hand tight on his sword hilt.",
+      "prompt": "Midnight at the cremation ground outside Ujjain, seen at ground level. King Vikram, in the indigo night clothes and indigo turban on his sheet, is the largest figure and the one clear focal point: shown full length in profile in the centre foreground, walking alone from left to right along a narrow path of grey ash, shoulders tense, eyes wide and wary, glancing ahead; the sword hangs in its scabbard at his waist and one hand grips its hilt. In the middle distance, well apart from him, two pyres stand on the ground, one behind him on the left flaring high, one ahead on the right sinking to embers, each a stack of logs with a shrouded body lying flat on top, burning. Skulls and a few bones lie half buried in the ash beside the path, not under his feet. Two or three jackals with glinting eyes slink low at the right edge. A bare dead tree stands at the back, between the king and the right pyre, an owl on one branch, clear against the sky; an immense dark banyan with hanging roots is far off at the right; a low black tree line with a few small pairs of glowing animal eyes closes the distance under a heavy swirling sky; no city or buildings anywhere. The night is truly frightening and almost black. No moon: the large pyre behind the king is the main light, so it picks out only the back edge of his turban, shoulder, robe and back leg in hard orange, while his front falls into deep shadow; only a thin dim red glow from the dying pyre ahead traces his face profile, with a small glint in his eye, so he still reads on a small phone screen. Everything else is lit only on the side facing a pyre, with long shadows falling away. No front light, fill light or even light.",
       "characters": [
         "vikram"
       ],
@@ -165,7 +167,7 @@
       "id": "banyan-circle",
       "mood": "fire",
       "alt": "बरगद के नीचे आग की रोशनी में घेरे बनाता क्षान्तिशील",
-      "prompt": "Under the immense banyan at the edge of the cremation ground, by a small fire, Kshantishil crouches and draws exact lines and circles on the ground with a stick, not looking up. King Vikram, in his night clothes, arrives out of the darkness.",
+      "prompt": "Under the immense banyan at the edge of the cremation ground, seen at ground level, in a night that is truly frightening and almost black. The trunk and a curtain of hanging aerial roots fill the right and top of the picture. One small fire burns on the ground in the centre and is the only strong light. Just right of the fire Kshantishil crouches low, head bent, not looking up, drawing exact circles, straight lines and corners on the flat ground with a stick held in one hand; the drawn figure lies on the earth between him and the fire, clearly visible. On the left King Vikram, in the indigo night clothes and indigo turban on his sheet, the largest and most commanding figure, has just arrived out of the darkness: standing full length in profile facing right, a short distance from the fire, one hand on his sword hilt, watching warily. The fire lights only the sides of the two men that face it, in hard flickering orange: the king's face and front are lit while his back melts into blackness; Kshantishil's face is lit from below. Their long shadows fall away from the fire. Far behind on the left, one tiny distant pyre glows. No moon, no front light, fill light or even light.",
       "characters": [
         "vikram",
         "kshantishil"

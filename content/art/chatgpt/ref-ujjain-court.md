@@ -2,11 +2,7 @@
 
 Save the kept picture as `ujjain-court.png`.
 
-Instructions for ChatGPT
-- You are only the painter. Do not change, shorten or add to the prompt, and do not read other repository files.
-- If you cannot read this whole file, say so and stop. Never write a prompt from memory.
-- The reference images named under "Attach" must be attached to this chat. If one is missing, ask for it before painting.
-- Use the text in the block below, word for word, as the image prompt, and make one image.
+New ChatGPT chat, GitHub app off. Attach the images the prompt lists, then copy the whole block (copy button, top right) and paste it.
 
 ## Prompt
 
@@ -14,9 +10,9 @@ Instructions for ChatGPT
 Attach these images to the chat, in this order:
 Image 1: style.webp, style reference only. Copy its painting style, line, palette and paper; ignore its people, setting and layout.
 
-Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink outline, flat jewel colours (vermilion, saffron, deep green, lapis blue), touches of gold, patterned architecture and stylised trees and skies, faces in profile with almond eyes that carry clear emotion. Darkness as the story needs it (D-068): night and cremation-ground scenes are truly frightening, and corpses, burning pyres, bones, skulls and blood are shown plainly in the miniature manner when the scene calls for them.
+Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink outline, flat jewel colours (vermilion, saffron, deep green, lapis blue), touches of gold, patterned architecture and stylised trees and skies, faces in profile with almond eyes that carry clear emotion.
 
-Place reference with no people: the royal court hall of Ujjain in morning light. Tall carved and painted pillars, a cushioned throne on a low platform with three steps, a white marble floor with a patterned carpet, arches open to a garden of trees, a side doorway leading to the treasury. Write only the name "Court of Ujjain" in small plain letters at the top.
+Place reference with no people: the royal court hall of Ujjain in early morning light, rich enough to hold the eye. Slender carved pillars inlaid with flowers recede into a deep colonnade; long golden shafts of sunlight cross a polished marble floor with cool shadows between them. A painted ceiling with a great lotus dome. Right of centre, a gold throne with lion legs, a peacock-motif backrest and a fringed canopy on three steps, two tall feather fans and incense burners beside it. Silk hangings, brass lamps and marigold garlands at the arches; on the left a garden with a lotus pool, fountain, peacocks, flowering trees and a distant temple spire; on the right a dark treasury doorway with a heavy carved door. The open floor and patterned carpet before the throne stay clear. Write only the name "Court of Ujjain" in small plain letters at the top.
 
 Everyone is fully clothed in opaque period cloth. Women's saris, odhnis and skirts cover the chest, shoulders and midriff. A man may be bare-shouldered in a dhoti, with a plain chest and nothing across it. All adults look clearly adult.
 

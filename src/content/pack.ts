@@ -3,22 +3,18 @@ import type { ArtNotes } from './scenes';
 import type { Scene } from './types';
 
 /**
- * One file per picture in content/art/chatgpt/, so ChatGPT can read its prompt straight from the repository
- * (its GitHub app is read-only). Generated: node scripts/prompt-pack.mjs --write
+ * One file per picture in content/art/chatgpt/, each prompt in a block the user copies from GitHub into ChatGPT.
+ * Generated: node scripts/prompt-pack.mjs --write
  */
 export const PACK_STORIES = ['katha-ka-aarambh'];
 
-const RULES = `Instructions for ChatGPT
-- You are only the painter. Do not change, shorten or add to the prompt, and do not read other repository files.
-- If you cannot read this whole file, say so and stop. Never write a prompt from memory.
-- The reference images named under "Attach" must be attached to this chat. If one is missing, ask for it before painting.
-- Use the text in the block below, word for word, as the image prompt, and make one image.`;
+const HOW = 'New ChatGPT chat, GitHub app off. Attach the images the prompt lists, then copy the whole block (copy button, top right) and paste it.';
 
 function page(title: string, saveAs: string, prompt: string, moves: string[] = []): string {
   return [
     `# ${title}`,
     `Save the kept picture as \`${saveAs}\`.`,
-    RULES,
+    HOW,
     '## Prompt',
     '```text\n' + prompt + '\n```',
     ...(moves.length
