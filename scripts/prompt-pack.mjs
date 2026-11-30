@@ -1,0 +1,42 @@
+#!/usr/bin/env node
+// Prints the ChatGPT prompts for one story (and any reference sheets it still needs) as Markdown, built by the
+// same code as the in-app "Copy full prompt" (src/content/prompts.ts). One new ChatGPT chat per picture.
+//
+// Usage: node scripts/prompt-pack.mjs <story slug | shared> [--refs] > pack.md   ("shared": every shared scene)
+//   --refs  also print every reference sheet prompt (make those first: style, then the others)
+import { existsSync } from 'node:fs';
+import { createServer } from 'vite';
+
+const [slug, flag] = process.argv.slice(2);
+if (!slug) {
+  console.error('Usage: node scripts/prompt-pack.mjs <story slug> [--refs]');
+  process.exit(1);
+}
+const server = await createServer({ server: { middlewareMode: true }, appType: 'custom', logLevel: 'error' });
+try {
+  const { scenes } = await server.ssrLoadModule('/src/content/index.ts');
+  const { buildRefPrompt } = await server.ssrLoadModule('/src/content/prompts.ts');
+  const art = (await server.ssrLoadModule('/content/art.json')).default;
+  const list = slug === 'shared' ? Object.values(scenes).flat().filter((s) => s.key.startsWith('shared/')) : scenes[slug];
+  if (!list) throw new Error(`No scenes for "${slug}"`);
+  const has = (path) => ['webp', 'jpg', 'png'].some((ext) => existsSync(`${path}.${ext}`));
+  const out = [`# Image prompts: ${slug}`, ''];
+
+  if (flag === '--refs') {
+    out.push('## Reference sheets (make once; save as content/art/refs/<id>.webp)', '');
+    for (const id of Object.keys(art.refs)) {
+      out.push(`### ref: ${id}${has(`content/art/refs/${id}`) ? ' (has a picture)' : ''}`, '', '```text', buildRefPrompt(art, id), '```', '');
+    }
+  }
+  out.push('## Scenes (paint, then: python3 scripts/place-painting.py <file> <key>)', '');
+  const seen = new Set();
+  for (const scene of list) {
+    if (seen.has(scene.key)) continue;
+    seen.add(scene.key);
+    const done = has(`content/images/${scene.key}`) ? ' (has a picture)' : '';
+    out.push(`### ${scene.key}${done}`, '', `Hindi alt: ${scene.alt}`, '', '```text', scene.fullPrompt, '```', '');
+  }
+  process.stdout.write(out.join('\n'));
+} finally {
+  await server.close();
+}
