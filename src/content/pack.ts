@@ -1,5 +1,5 @@
-import { buildMovePrompt, buildRefPrompt, buildScenePrompt } from './prompts';
-import type { ArtNotes } from './scenes';
+import { buildMovePrompt, buildRefPrompt, buildScenePrompt, type PromptParts } from './prompts';
+import { sharedScene, type ArtNotes, type SceneLibrary } from './scenes';
 import type { Scene } from './types';
 
 /**
@@ -25,8 +25,11 @@ function page(title: string, saveAs: string, prompt: string, moves: string[] = [
   ].join('\n\n') + '\n';
 }
 
-/** File name → content. Reference sheets, the scenes of PACK_STORIES and PACK_SHARED, then the extras. */
-export function buildPack(art: ArtNotes, scenes: Record<string, Scene[]>): Record<string, string> {
+/**
+ * File name → content. Reference sheets, the scenes of PACK_STORIES and PACK_SHARED, every other view of a shared
+ * scene, then the extras.
+ */
+export function buildPack(art: ArtNotes, scenes: Record<string, Scene[]>, shared: SceneLibrary['shared']): Record<string, string> {
   const files: Record<string, string> = {};
   for (const id of Object.keys(art.refs)) {
     files[`ref-${id}.md`] = page(`Reference sheet: ${id}`, `${id}.png`, buildRefPrompt(art, id));
@@ -40,6 +43,12 @@ export function buildPack(art: ArtNotes, scenes: Record<string, Scene[]>): Recor
     const name = scene.key.replace('/', '--');
     const moves = scene.moves.map(buildMovePrompt).filter((m): m is string => Boolean(m));
     files[`${name}.md`] = page(`Scene: ${scene.key}`, `${scene.key.split('/')[1]}.png`, scene.fullPrompt, moves);
+  }
+  for (const id of Object.keys(shared)) {
+    const view = sharedScene(shared, id) as unknown as PromptParts & { variantOf?: string };
+    if (!view.variantOf) continue;
+    const prompt = buildScenePrompt(art, { ...view, places: view.places ?? [], avoid: view.avoid ?? [] });
+    files[`shared--${id}.md`] = page(`Scene: shared/${id}`, `${id}.png`, prompt);
   }
   for (const [id, extra] of Object.entries(art.extras ?? {})) {
     files[`${id}.md`] = page(extra.title, `${id}.png`, buildScenePrompt(art, extra));
