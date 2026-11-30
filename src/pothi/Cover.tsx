@@ -3,7 +3,8 @@ import { imageFor } from '../scene/images';
 
 /** The opening painting, when it exists: content/images/shared/cover.webp (1920 × 1080, figures on the left). */
 export const COVER_KEY = 'shared/cover';
-/** The painted top board, when it exists: content/images/pothi/front.webp (cropped to the board). It replaces the drawn one. */
+/** The painted top board, when it exists: content/images/pothi/front.webp (cropped to the board, title lettered on it).
+ * It replaces the drawn one, and the title and subtitle are then only read out, not written over it. */
 export const BOARD_KEY = 'pothi/front';
 
 const GOLD = '#d9b45c';
@@ -123,7 +124,7 @@ export function Cover({ title, subtitle, hook, opening, onOpen, onOpened }: Cove
           <div className="pothi-under" />
           <div className={board ? 'pothi-lid pothi-lid--painted' : 'pothi-lid'}>
             {board ? <img className="pothi-board-art" src={board} alt="" draggable={false} decoding="sync" /> : <Board />}
-            <div className="pothi-board-words">
+            <div className={board ? 'pothi-sr' : 'pothi-board-words'}>
               <Title className="pothi-board-title">{title}</Title>
               <p className="pothi-board-subtitle">{subtitle}</p>
             </div>
