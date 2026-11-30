@@ -1,6 +1,6 @@
 import { MOODS, type Mood } from '../scene/moods';
 import { buildScenePrompt } from './prompts';
-import type { Scene, Story } from './types';
+import type { Move, Scene, Story } from './types';
 
 /** A reference sheet made once and attached to every picture that needs it (content/art/refs/<id>.webp). */
 export interface ArtRef {
@@ -36,7 +36,7 @@ export interface SceneLibrary {
 }
 
 const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const OVERRIDABLE = ['mood', 'ambience', 'music', 'accent', 'alt'];
+const OVERRIDABLE = ['mood', 'ambience', 'music', 'accent', 'alt', 'moves'];
 
 type Raw = Record<string, unknown>;
 const isObject = (value: unknown): value is Raw => typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -124,6 +124,18 @@ export function parseSceneFile(path: string, source: string, story: Story, libra
       if (library.art.refs[place]?.kind !== 'place') fail(`${key}: unknown place "${place}" (add it to "refs" in content/art.json)`);
     }
     const avoid = list('avoid');
+    const rawMoves = raw.moves ?? [];
+    if (!Array.isArray(rawMoves)) fail(`${key}: "moves" must be a list`);
+    const moves = (rawMoves as unknown[]).map((entry, i): Move => {
+      const move = entry as Raw;
+      if (!isObject(move) || !['code', 'patch', 'layer'].includes(String(move.how))) {
+        return fail(`${key}: moves[${i}].how must be code, patch or layer`);
+      }
+      if (typeof move.what !== 'string' || !move.what.trim()) fail(`${key}: moves[${i}].what is required`);
+      const change = typeof move.change === 'string' ? move.change.trim() : undefined;
+      if (move.how !== 'code' && !change) fail(`${key}: moves[${i}].change is required for ${String(move.how)}`);
+      return { how: move.how as Move['how'], what: (move.what as string).trim(), ...(change ? { change } : {}) };
+    });
     const prompt = text('prompt');
 
     return {
@@ -133,6 +145,7 @@ export function parseSceneFile(path: string, source: string, story: Story, libra
       alt: text('alt'),
       prompt,
       fullPrompt: buildScenePrompt(library.art, { characters: characters as string[], places, prompt, avoid }),
+      moves,
       ambience: sound('ambience'),
       music: sound('music'),
       accent: sound('accent'),

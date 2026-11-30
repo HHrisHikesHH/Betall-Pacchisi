@@ -1,4 +1,5 @@
 import type { ArtNotes } from './scenes';
+import type { Move } from './types';
 
 /**
  * Image prompts for ChatGPT Images (one new chat per picture). Reference sheets in content/art/refs/ carry how
@@ -70,4 +71,16 @@ export function buildRefPrompt(art: ArtNotes, id: string): string {
   ]
     .filter(Boolean)
     .join('\n\n');
+}
+
+/**
+ * The ChatGPT edit prompt for a planned move, to use in a new chat with the kept painting attached.
+ * Edits never rebuild the picture: the app and scripts/make-patch.py use only the changed region.
+ */
+export function buildMovePrompt(move: Move): string | undefined {
+  if (move.how === 'code' || !move.change) return undefined;
+  const keep = 'Preserve everything else exactly the same: every other figure, face, colour and line, the background, the composition and the canvas size. Do not add text, borders or new objects.';
+  return move.how === 'patch'
+    ? `Edit the attached painting. Change only: ${move.change} ${keep}`
+    : `Edit the attached painting. Remove ${move.change} and paint what would be behind it, continuing the background naturally. Change nothing else. ${keep}`;
 }

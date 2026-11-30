@@ -35,6 +35,15 @@ describe('parseSceneFile', () => {
     expect(sceneAt([first, second], 2)).toBe(second);
   });
 
+  it('reads planned moves and defaults to none', () => {
+    const [first, second] = parse([
+      { ...walk, at: 'पहला', moves: [{ how: 'code', what: 'flame' }, { how: 'patch', what: 'eyes open', change: 'his eyes are open.' }] },
+      { ...walk, id: 'y', at: 'तीसरा' },
+    ]);
+    expect(first.moves).toEqual([{ how: 'code', what: 'flame' }, { how: 'patch', what: 'eyes open', change: 'his eyes are open.' }]);
+    expect(second.moves).toEqual([]);
+  });
+
   it.each([
     [[{ ...walk, at: 'चौथा' }], /0 paragraphs begin/],
     [[{ ...walk, at: 'दूसरा' }], /first scene must start/],
@@ -47,6 +56,8 @@ describe('parseSceneFile', () => {
     [[{ ...walk, at: 'पहला', characters: ['queen'] }], /unknown character/],
     [[{ ...walk, at: 'पहला', places: ['moon'] }], /unknown place/],
     [[{ ...walk, at: 'पहला', avoid: 'bones' }], /must be a list/],
+    [[{ ...walk, at: 'पहला', moves: [{ how: 'wave', what: 'x' }] }], /how must be code, patch or layer/],
+    [[{ ...walk, at: 'पहला', moves: [{ how: 'patch', what: 'eyes' }] }], /change is required for patch/],
     [[{ ...walk, at: 'पहला', alt: '' }], /"alt" is required/],
   ])('rejects a broken file', (list, message) => {
     expect(() => parse(list)).toThrow(message);

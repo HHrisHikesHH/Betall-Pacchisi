@@ -25,6 +25,20 @@ export interface Story {
   answer?: number;
 }
 
+/**
+ * A planned bit of motion for a scene (see content/images/README.md, "Making it move").
+ * - code: drawn by the app (flame, embers, dust, breeze, glint); no picture needed.
+ * - patch: a small region of a ChatGPT edit of the finished painting, shown for a beat (eyes open, hand raised).
+ * - layer: a part that moves as a whole (a hanging figure swaying); needs the painting with that part removed.
+ */
+export interface Move {
+  how: 'code' | 'patch' | 'layer';
+  /** What the reader sees move. */
+  what: string;
+  /** patch: the changed state to paint. layer: the part to remove from the painting. */
+  change?: string;
+}
+
 export interface Scene {
   /** "<story slug or shared>/<scene id>": names the picture file. */
   key: string;
@@ -37,6 +51,8 @@ export interface Scene {
   prompt: string;
   /** References to attach, style, the scene and exclusions: what is pasted into ChatGPT (src/content/prompts.ts). */
   fullPrompt: string;
+  /** Motion planned for this scene; empty when it is a still. */
+  moves: Move[];
   ambience: string;
   music: string;
   accent: string;

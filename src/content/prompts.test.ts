@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import artNotes from '../../content/art.json';
-import { buildRefPrompt, buildScenePrompt } from './prompts';
+import { buildMovePrompt, buildRefPrompt, buildScenePrompt } from './prompts';
 import type { ArtNotes } from './scenes';
 
 const art: ArtNotes = {
@@ -46,5 +46,13 @@ describe('buildRefPrompt', () => {
       if (ref.kind === 'character') expect(real.characters[id]).toBeTruthy();
       expect(buildRefPrompt(real, id).length).toBeGreaterThan(100);
     }
+  });
+});
+
+describe('buildMovePrompt', () => {
+  it('asks for one change with everything else kept, or one removal; nothing for code motion', () => {
+    expect(buildMovePrompt({ how: 'code', what: 'flame' })).toBeUndefined();
+    expect(buildMovePrompt({ how: 'patch', what: 'eyes', change: 'his eyes are open.' })).toMatch(/^Edit the attached painting\. Change only: his eyes are open\. Preserve everything else exactly/);
+    expect(buildMovePrompt({ how: 'layer', what: 'sway', change: 'the hanging figure' })).toMatch(/^Edit the attached painting\. Remove the hanging figure and paint what would be behind it/);
   });
 });
