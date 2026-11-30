@@ -22,3 +22,15 @@ Story pages: 1860 × 845, painting in the left 63%, paper on the right for the t
 - `layers`: transparent cut-outs of the artwork at `<scene-id>/<file>.webp|png`, each with `box`, `motion` (`sway`, `breathe`, `bob`, `blink`), optional `origin` and `amount`. If a layer moves a part that is painted in the base, add `"plate": "plate.webp"` (the painting with that part removed). If any listed file is missing, all layers are skipped and the plain painting shows.
 
 Readers who ask for reduced motion see the still painting. Example: `katha-ka-aarambh/daily-fruit.motion.json`.
+
+## Making it move (planned per scene in `moves`)
+
+Each scene file can list `moves`, printed by `scripts/prompt-pack.mjs` with a ChatGPT edit prompt for each:
+
+| `how` | What it is | Cost |
+|---|---|---|
+| `code` | Drawn by the app on top of the painting: flame glow, embers, dust, breeze, glint (`effects` in `<scene-id>.motion.json`). | free, no picture |
+| `patch` | A small region of an *edited copy* of the finished painting (eyes open, hand raised, head turned), shown for a beat over the original (`layers` with motion `blink`). | 1 ChatGPT edit |
+| `layer` | A part that moves as a whole, such as a hanging figure swaying (`layers` with `sway`, `bob` or `breathe`). Needs the painting with that part removed (`plate`) and a cut-out. | 1 ChatGPT edit (plate) |
+
+Only the changed region of an edit is used, never the whole edited picture, because edits redraw everything slightly (OpenAI's own advice: composite the approved edit into the original). Scenes that are shared across tales (`content/scenes.shared.hi.json`) get their motion once and it plays in every tale.

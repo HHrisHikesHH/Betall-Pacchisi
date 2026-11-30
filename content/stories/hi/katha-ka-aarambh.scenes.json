@@ -25,7 +25,13 @@
       "prompt": "Evening at the back of the treasury: an older treasurer in a plain white jama and turban stands on tiptoe and drops a small fruit through the high barred window of a storeroom that has stayed locked for years. A heavy old iron lock on the door, dust floating in the last light.",
       "ambience": "indoors",
       "music": "none",
-      "accent": "none"
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "dust drifting in the last light from the window"
+        }
+      ]
     },
     {
       "at": "ख़ैर। एक सुबह",
@@ -41,6 +47,17 @@
       "accent": "gem-fall",
       "places": [
         "ujjain-court"
+      ],
+      "moves": [
+        {
+          "how": "code",
+          "what": "a glint running across the gem"
+        },
+        {
+          "how": "patch",
+          "what": "the monkey chews: its head tilted and its jaw working",
+          "change": "the pet monkey's head is tilted a little to one side with its mouth mid-chew."
+        }
       ]
     },
     {
@@ -54,7 +71,17 @@
       ],
       "ambience": "silence",
       "music": "night-drone",
-      "accent": "none"
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the lamp flame flickers and the glow breathes"
+        },
+        {
+          "how": "code",
+          "what": "gems glint one after another as the light trembles"
+        }
+      ]
     },
     {
       "at": "क्षान्तिशील ने फल",
@@ -71,6 +98,12 @@
       "accent": "none",
       "places": [
         "ujjain-court"
+      ],
+      "moves": [
+        {
+          "how": "code",
+          "what": "a faint breeze lifting the courtiers' cloth"
+        }
       ]
     },
     {
@@ -84,14 +117,24 @@
       ],
       "ambience": "indoors",
       "music": "night-drone",
-      "accent": "none"
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "thin cloud drifting past the moon"
+        },
+        {
+          "how": "code",
+          "what": "his cloth stirring in the night breeze"
+        }
+      ]
     },
     {
       "at": "दिन में श्मशान",
       "id": "cremation-ground",
       "mood": "night",
       "alt": "आधी रात के श्मशान में तलवार की मूठ थामे अकेले राजा",
-      "prompt": "Midnight at the cremation ground: pyres smoulder and flare, shrouded bodies burning on some of them, flames throwing long shadows that stretch and shrink; skulls and bones lie in the ash, jackals slink at the edge, an owl watches from the dead tree. King Vikram, in his night clothes, walks in alone, his hand tight on his sword hilt.",
+      "prompt": "Midnight at the cremation ground: pyres smoulder and flare, shrouded bodies burning on some of them, flames throwing long shadows that stretch and shrink; skulls and bones lie in the ash, jackals slink at the edge, an owl perches on the dead tree, clear against the sky. King Vikram, in his night clothes, walks in alone, his hand tight on his sword hilt.",
       "characters": [
         "vikram"
       ],
@@ -100,6 +143,21 @@
       "accent": "none",
       "places": [
         "cremation-ground"
+      ],
+      "moves": [
+        {
+          "how": "code",
+          "what": "pyre flames flicker and flare"
+        },
+        {
+          "how": "code",
+          "what": "embers rising and smoke drifting"
+        },
+        {
+          "how": "patch",
+          "what": "the owl turns its head to stare at the king",
+          "change": "the owl on the dead tree has turned its head to look straight out of the picture, eyes wide."
+        }
       ]
     },
     {
@@ -117,6 +175,21 @@
       "accent": "none",
       "places": [
         "cremation-ground"
+      ],
+      "moves": [
+        {
+          "how": "code",
+          "what": "the small fire flickers and its glow breathes"
+        },
+        {
+          "how": "code",
+          "what": "the hanging roots sway slightly"
+        },
+        {
+          "how": "patch",
+          "what": "Kshantishil's hand drawing on the ground",
+          "change": "Kshantishil's drawing hand is lifted and moved a little further along the line he is drawing, the stick tip touching the ground."
+        }
       ]
     },
     {

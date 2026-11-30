@@ -2,7 +2,7 @@
   "shinshapa-tree": {
     "mood": "night",
     "alt": "रात में शीशम का टेढ़ा पेड़, डाल से लटकी एक आकृति",
-    "prompt": "The twisted shinshapa tree in the moonless cremation ground. From its long low branch the grey corpse of a hanged man hangs by a rope, turning slowly in the wind. King Vikram, in his night clothes, stands below, looking up.",
+    "prompt": "The twisted shinshapa tree in the moonless cremation ground. From its long low branch the grey corpse of a hanged man hangs by a rope, turning slowly in the wind, fully visible against the dark sky, with the rope and feet clear of the leaves. King Vikram, in his night clothes, stands below, looking up.",
     "characters": [
       "vikram",
       "betal"
@@ -12,6 +12,22 @@
     "accent": "rope-creak",
     "places": [
       "cremation-ground"
+    ],
+    "moves": [
+      {
+        "how": "layer",
+        "what": "the hanging corpse swaying slowly, the rope creaking",
+        "change": "the hanging corpse and its rope"
+      },
+      {
+        "how": "patch",
+        "what": "the corpse's head lifts and its eyes snap open",
+        "change": "the hanged corpse's head is lifted upright and its eyes are wide open, glittering, with a thin grin."
+      },
+      {
+        "how": "code",
+        "what": "a breeze moving the branches and a far pyre glowing"
+      }
     ]
   },
   "night-walk": {
@@ -27,6 +43,22 @@
     "accent": "betal-rattle",
     "places": [
       "cremation-ground"
+    ],
+    "moves": [
+      {
+        "how": "code",
+        "what": "far fires flickering and sparks drifting"
+      },
+      {
+        "how": "layer",
+        "what": "Betal's loose cloth and hair streaming and settling",
+        "change": "Betal's hanging cloth and hair"
+      },
+      {
+        "how": "patch",
+        "what": "Betal's eyes open and he smiles at the king's ear",
+        "change": "Betal's eyes are open, glittering, and his smile is wider."
+      }
     ]
   },
   "riddle": {
@@ -39,7 +71,18 @@
     ],
     "ambience": "silence",
     "music": "none",
-    "accent": "none"
+    "accent": "none",
+    "moves": [
+      {
+        "how": "patch",
+        "what": "Betal's eyes open, waiting",
+        "change": "Betal's eyes are open, glittering, and his smile is faint and knowing."
+      },
+      {
+        "how": "code",
+        "what": "the darkness closing in: a slow vignette"
+      }
+    ]
   },
   "verdict": {
     "mood": "night",
@@ -54,19 +97,42 @@
     "accent": "none",
     "places": [
       "cremation-ground"
+    ],
+    "moves": [
+      {
+        "how": "patch",
+        "what": "the king's hand rises as he reasons",
+        "change": "King Vikram's raised hand is held a little higher with the fingers open, as if making his point."
+      },
+      {
+        "how": "code",
+        "what": "the single pyre's flame flickering"
+      }
     ]
   },
   "betal-argues": {
     "mood": "night",
     "alt": "कंधे पर से बहस करता, हँसता बेताल",
-    "prompt": "Close view: Betal leans forward from King Vikram's shoulder, arguing with lively, mocking hands and a laugh; the king, in his night clothes, looks straight ahead, listening.",
+    "prompt": "Close view: Betal leans forward from King Vikram's shoulder, arguing with lively, mocking hands and a laugh; the king, in his night clothes, looks straight ahead, listening. His hands are fully visible, clear of the king.",
     "characters": [
       "vikram",
       "betal"
     ],
     "ambience": "night",
     "music": "night-drone",
-    "accent": "betal-laugh"
+    "accent": "betal-laugh",
+    "moves": [
+      {
+        "how": "patch",
+        "what": "Betal's hands flung up mocking",
+        "change": "Betal's hands are flung high and wide in a mocking gesture, his head thrown back laughing."
+      },
+      {
+        "how": "patch",
+        "what": "Betal's hands pointing at the king",
+        "change": "Betal's hands are pointing down at the king and his head is tilted forward, grinning."
+      }
+    ]
   },
   "flight": {
     "mood": "night",
@@ -81,6 +147,17 @@
     "accent": "wind-rush",
     "places": [
       "cremation-ground"
+    ],
+    "moves": [
+      {
+        "how": "layer",
+        "what": "Betal gliding, his cloth streaming",
+        "change": "Betal in the sky"
+      },
+      {
+        "how": "code",
+        "what": "wind rushing across the scene"
+      }
     ]
   }
 }
