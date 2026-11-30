@@ -1,0 +1,8 @@
+{
+  "cycle": 16,
+  "effects": [
+    { "type": "motes", "box": [24, 8, 12, 28], "count": 12, "window": [0, 70] },
+    { "type": "motes", "box": [28, 20, 12, 30], "count": 8, "window": [35, 100] }
+  ],
+  "layers": []
+}
