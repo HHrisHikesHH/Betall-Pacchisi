@@ -4,7 +4,7 @@ Put each image at `content/images/<story-slug or shared>/<scene-id>.webp` (`.jpg
 
 Opening page: `shared/cover.webp`, 1920 × 1080, figures in the left half, calm sky on the right (the pothi and the words stand there). Until it exists, the page shows a plain night.
 
-The pothi itself (optional; the app draws its own until these exist): `pothi/front.webp`, the top board trimmed to its edges (the title is written over its empty centre), and `pothi/back.webp`, 1860 × 845, the back of a turning leaf. Fit either, or the cover, with `python3 scripts/place-art.py <file> <cover|front|back>`; prompts are `content/art/chatgpt/{cover,pothi-front,pothi-back}.md`.
+The pothi itself (optional; the app draws its own until these exist): `pothi/front.webp`, the top board trimmed to its edges, with the title already lettered on it (the app writes nothing over a painted board, D-103), and `pothi/back.webp`, 1860 × 845, the back of a turning leaf. Fit either, or the cover, with `python3 scripts/place-art.py <file> <cover|front|back>`; prompts are `content/art/chatgpt/{cover,pothi-front,pothi-back}.md`.
 
 The app names the pictures as AI-made once, at the bottom right of the opening page (D-099).
 
