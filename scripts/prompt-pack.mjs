@@ -5,7 +5,8 @@
 // Also lists each scene's planned motion with its ChatGPT edit prompts (src/content/prompts.ts buildMovePrompt).
 // Usage: node scripts/prompt-pack.mjs <story slug | shared> [--refs] > pack.md   ("shared": every shared scene)
 //   --refs  also print every reference sheet prompt (make those first: style, then the others)
-import { existsSync } from 'node:fs';
+//        node scripts/prompt-pack.mjs --write   regenerates content/art/chatgpt/ (files ChatGPT reads from the repo)
+import { existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { createServer } from 'vite';
 
 const [slug, flag] = process.argv.slice(2);
@@ -18,6 +19,16 @@ try {
   const { scenes } = await server.ssrLoadModule('/src/content/index.ts');
   const { buildRefPrompt, buildMovePrompt } = await server.ssrLoadModule('/src/content/prompts.ts');
   const art = (await server.ssrLoadModule('/content/art.json')).default;
+  if (slug === '--write') {
+    const { buildPack } = await server.ssrLoadModule('/src/content/pack.ts');
+    const dir = 'content/art/chatgpt';
+    mkdirSync(dir, { recursive: true });
+    const files = buildPack(art, scenes);
+    for (const old of readdirSync(dir)) if (old !== 'START.md' && !files[old]) rmSync(`${dir}/${old}`);
+    for (const [name, text] of Object.entries(files)) writeFileSync(`${dir}/${name}`, text);
+    console.log(`${Object.keys(files).length} files in ${dir}`);
+    process.exitCode = 0;
+  } else {
   const list = slug === 'shared' ? Object.values(scenes).flat().filter((s) => s.key.startsWith('shared/')) : scenes[slug];
   if (!list) throw new Error(`No scenes for "${slug}"`);
   const has = (path) => ['webp', 'jpg', 'png'].some((ext) => existsSync(`${path}.${ext}`));
@@ -47,6 +58,7 @@ try {
     }
   }
   process.stdout.write(out.join('\n'));
+  }
 } finally {
   await server.close();
 }
