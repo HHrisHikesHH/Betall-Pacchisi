@@ -17,7 +17,7 @@ Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink
 
 Paint edge to edge on a landscape canvas of about 1.4 : 1 (for example 1400 x 1000 pixels). The painting fills the whole canvas: no border, no frame, no blank paper margin. Keep faces and the main action inside the central 90 percent. The picture will be animated in parts, so keep each thing that will move (heads, hands, hanging figures, flames, cloth) drawn clearly and kept apart from the figures around it, not overlapping them.
 
-Scene: In the court, Kshantishil leans close to King Vikram's ear and speaks softly, his cloth bag at his side. The king, in his day robes, listens without moving; the whole court has gone quiet, watching them.
+Scene: In the court, Kshantishil leans close to King Vikram's ear and speaks softly, his cloth bag at his side. The king, in his day robes, listens without moving; the whole court has gone quiet, watching them. The peacock on the throne's backrest is flat enamel inlay, not a live bird. Keep every face and figure clearly separated from the richly patterned background.
 
 Everyone is fully clothed in opaque period cloth. Women's saris, odhnis and skirts cover the chest, shoulders and midriff. A man may be bare-shouldered in a dhoti, with a plain chest and nothing across it. All adults look clearly adult.
 
