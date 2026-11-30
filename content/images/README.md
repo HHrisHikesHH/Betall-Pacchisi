@@ -10,6 +10,10 @@ The app names the pictures as AI-made once, at the bottom right of the opening p
 
 Story pages: 1860 × 845, painting in the left 63%, paper on the right for the text. `scripts/place-painting.py` builds this page from a painting, so a prompt never asks for empty paper.
 
+## Recurring pictures take turns (D-102)
+
+`night-walk`, `flight` and `shinshapa-tree` have other views (`night-walk-2` …, in `content/scenes.shared.hi.json` with `variantOf`). Stories keep naming the base; the app hands the views out in reading order, so none returns within three tales in a row once all are painted. A view joins as soon as its picture is placed (`shared/night-walk-2`, with its own `.motion.json` if wanted).
+
 ## Making a picture (ChatGPT Images)
 
 1. **Reference sheets first, once** (`content/art.json` → `refs`): `style`, then each character and place sheet, attaching `style`. The user approves each; save it as `content/art/refs/<id>.webp`. Sheets keep faces, clothes and places the same everywhere, so prompts no longer describe looks in words.

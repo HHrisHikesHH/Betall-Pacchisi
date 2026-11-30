@@ -37,5 +37,16 @@ Check the picture (faces and clothes match the sheets, everyone opaquely clothed
 | 21 | `cover.md` | style, vikram, betal, cremation-ground |
 | 22 | `pothi-front.md` | style |
 | 23 | `pothi-back.md` | style |
+| 24 | `shared--night-walk-2.md` | style, vikram, betal, cremation-ground |
+| 25 | `shared--night-walk-3.md` | style, vikram, betal, cremation-ground |
+| 26 | `shared--night-walk-4.md` | style, vikram, betal, cremation-ground |
+| 27 | `shared--night-walk-5.md` | style, vikram, betal, cremation-ground |
+| 28 | `shared--night-walk-6.md` | style, vikram, betal, cremation-ground |
+| 29 | `shared--night-walk-7.md` | style, vikram, betal, cremation-ground |
+| 30 | `shared--flight-2.md` | style, vikram, betal, cremation-ground |
+| 31 | `shared--flight-3.md` | style, vikram, betal, cremation-ground |
+| 32 | `shared--flight-4.md` | style, vikram, betal, cremation-ground |
+| 33 | `shared--shinshapa-tree-2.md` | style, vikram, betal, cremation-ground |
+| 34 | `shared--shinshapa-tree-3.md` | style, vikram, betal, cremation-ground |
 
-Rows 21 to 23 are wanted first: they change the opening page and the page turn. Row 22 is placed by trimming the white around the board, so keep that background plain.
+Make these next, in this order: rows 22 and 23 (the pothi), 18 to 20, then 24 to 34 (other views of the carry, flight and tree pictures; each joins the app as soon as it is placed). Rows 1 to 17 and 21 are done. Row 22 is placed by trimming the white around the board, so keep that background plain.

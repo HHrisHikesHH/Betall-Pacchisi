@@ -147,5 +147,159 @@
         "what": "wind rushing across the scene"
       }
     ]
+  },
+  "night-walk-2": {
+    "variantOf": "night-walk",
+    "alt": "सामने से आते राजा विक्रम, कंधे पर से सीधे पाठक को देखता बेताल",
+    "prompt": "Seen from ahead: King Vikram, in his night clothes, carries Betal on his back, bent under a heavy dead weight; Betal's arms hang over the king's shoulders and his legs trail behind, feet clear of the ground, the king holding him under the thighs. Nothing is around Betal's neck. The king walks toward the viewer, body turned three-quarters, his face in profile, jaw set. Over his other shoulder Betal's head rises clear of the king's, turned to look straight out at the viewer with a thin knowing smile. One small pyre burns low at the lower right and is the main light; two tiny pyres far behind. The night is truly frightening and almost black. The pyre light is short-ranged: figures and ground are lit in hard orange only on the sides facing a fire, and every side facing away falls into deep shadow. No moon, front light, fill light or even light.",
+    "avoid": [
+      "any rope or cord around anyone's neck"
+    ],
+    "moves": [
+      {
+        "how": "code",
+        "what": "far pyres flickering and sparks drifting"
+      }
+    ]
+  },
+  "night-walk-3": {
+    "variantOf": "night-walk",
+    "alt": "दूर के बरगद की ओर जाते राजा, पीछे मुड़कर देखता बेताल",
+    "prompt": "Seen from behind: King Vikram, in his night clothes, carries Betal on his back, bent under a heavy dead weight; Betal's arms hang over the king's shoulders and his legs trail behind, feet clear of the ground, the king holding him under the thighs. Nothing is around Betal's neck. The king walks away from the viewer along a narrow path of ash toward an immense banyan far ahead, where one fire glows between the hanging roots and outlines the two figures. Betal has turned his head back over his own shoulder and looks at the viewer with a pale glint in his eyes. Burnt wood and bones beside the path. The night is truly frightening and almost black. The pyre light is short-ranged: figures and ground are lit in hard orange only on the sides facing a fire, and every side facing away falls into deep shadow. No moon, front light, fill light or even light.",
+    "avoid": [
+      "any rope or cord around anyone's neck"
+    ],
+    "moves": [
+      {
+        "how": "code",
+        "what": "the distant fire pulsing and sparks drifting"
+      }
+    ]
+  },
+  "night-walk-4": {
+    "variantOf": "night-walk",
+    "alt": "ऊपर से: चिताओं के बीच राख पर चलते विक्रम और बेताल",
+    "prompt": "Seen from high above, as an owl would see it: King Vikram, in his night clothes, carries Betal on his back, bent under a heavy dead weight; Betal's arms hang over the king's shoulders and his legs trail behind, feet clear of the ground, the king holding him under the thighs. Nothing is around Betal's neck. The two figures are small but clear, crossing a wide grey field of ash that winds between several low pyre platforms; their long shadows stretch across the ground and a trail of footprints follows them. The bare branches of one dead tree cross a corner of the picture. The night is truly frightening and almost black. The pyre light is short-ranged: figures and ground are lit in hard orange only on the sides facing a fire, and every side facing away falls into deep shadow. No moon, front light, fill light or even light.",
+    "avoid": [
+      "any rope or cord around anyone's neck"
+    ],
+    "moves": [
+      {
+        "how": "code",
+        "what": "several small pyres flickering in turn"
+      }
+    ]
+  },
+  "night-walk-5": {
+    "variantOf": "night-walk",
+    "alt": "जलती चिता के पास से, आसमान के आगे ऊँचे दिखते विक्रम और बेताल",
+    "prompt": "Seen from ground level: King Vikram, in his night clothes, carries Betal on his back, bent under a heavy dead weight; Betal's arms hang over the king's shoulders and his legs trail behind, feet clear of the ground, the king holding him under the thighs. Nothing is around Betal's neck. The viewer looks up from beside a low burning pyre in the foreground at the lower left; the king's bare ankles and slippers press into the ash and the two figures loom tall against a swirling black sky, Betal's hair hanging down past the king's chest, his face beside the king's ear, grinning. A skull and bones lie close in the foreground. The night is truly frightening and almost black. The pyre light is short-ranged: figures and ground are lit in hard orange only on the sides facing a fire, and every side facing away falls into deep shadow. No moon, front light, fill light or even light.",
+    "avoid": [
+      "any rope or cord around anyone's neck"
+    ],
+    "moves": [
+      {
+        "how": "code",
+        "what": "foreground flames and rising sparks"
+      }
+    ]
+  },
+  "night-walk-6": {
+    "variantOf": "night-walk",
+    "alt": "धधकती चिता के आगे, काली छाया-से विक्रम और बेताल",
+    "prompt": "A wide view in silhouette: King Vikram, in his night clothes, carries Betal on his back, bent under a heavy dead weight; Betal's arms hang over the king's shoulders and his legs trail behind, feet clear of the ground, the king holding him under the thighs. Nothing is around Betal's neck. The king walks toward the left in profile, passing in front of one great blazing pyre far behind him, so that both figures stand out as dark shapes rimmed in thin orange, with only the whites of their eyes and the king's sword hilt catching light. Jackals watch from the black foreground; smoke curls upward in ornamental scrolls. The night is truly frightening and almost black. The pyre light is short-ranged: figures and ground are lit in hard orange only on the sides facing a fire, and every side facing away falls into deep shadow. No moon, front light, fill light or even light.",
+    "avoid": [
+      "any rope or cord around anyone's neck"
+    ],
+    "moves": [
+      {
+        "how": "code",
+        "what": "the great pyre flickering and smoke drifting"
+      }
+    ]
+  },
+  "night-walk-7": {
+    "variantOf": "night-walk",
+    "alt": "बरगद की लटकती जटाओं के बीच से निकलते विक्रम और बेताल",
+    "prompt": "Seen through hanging banyan roots that frame the edges of the picture: King Vikram, in his night clothes, carries Betal on his back, bent under a heavy dead weight; Betal's arms hang over the king's shoulders and his legs trail behind, feet clear of the ground, the king holding him under the thighs. Nothing is around Betal's neck. The king, in three-quarter profile facing left, pushes between the roots, one root brushing Betal's shoulder; Betal's mouth is close to the king's ear, whispering. A small fire on the ground just ahead of the king is the only light; an owl sits among the dark leaves and small animal eyes glint beyond. The night is truly frightening and almost black. The pyre light is short-ranged: figures and ground are lit in hard orange only on the sides facing a fire, and every side facing away falls into deep shadow. No moon, front light, fill light or even light.",
+    "avoid": [
+      "any rope or cord around anyone's neck"
+    ],
+    "moves": [
+      {
+        "how": "code",
+        "what": "the small fire flickering and animal eyes glinting"
+      }
+    ]
+  },
+  "flight-2": {
+    "variantOf": "flight",
+    "alt": "कंधे से उठता बेताल; बोझ हटते ही आगे को लड़खड़ाते राजा",
+    "prompt": "The very instant of escape, close: Betal lifts off King Vikram's shoulder, legs drawing up, arms spread, laughing, a clear gap already open between them; the king, in his night clothes, stumbles forward as the weight vanishes, one hand grasping at empty air. Nothing is around Betal's neck. One small pyre low on the ground is the only light. The night is truly frightening and almost black. No moon, front light, fill light or even light.",
+    "avoid": [
+      "any rope or cord around anyone's neck"
+    ],
+    "moves": [
+      {
+        "how": "code",
+        "what": "the pyre flickering and wind rushing"
+      }
+    ]
+  },
+  "flight-3": {
+    "variantOf": "flight",
+    "alt": "आसमान से: हँसकर पीछे देखता बेताल, नीचे नन्हे राजा",
+    "prompt": "Seen from high in the air: Betal fills the upper part of the picture, flying toward the left, twisting to look back and downward with a mocking laugh, hair and pale cloth streaming. Far below, tiny, King Vikram, in his night clothes, stands beside one small pyre looking up. Ahead in the distance stands the twisted shinshapa tree. Nothing is around Betal's neck. The pyre fires are the only light, edging Betal from beneath. The night is truly frightening and almost black. No moon, front light, fill light or even light.",
+    "avoid": [
+      "any rope or cord around anyone's neck"
+    ],
+    "moves": [
+      {
+        "how": "code",
+        "what": "far pyres flickering and wind rushing"
+      }
+    ]
+  },
+  "flight-4": {
+    "variantOf": "flight",
+    "alt": "पीठ पीछे दूर उड़ता बेताल; बिना मुड़े खड़े विक्रम",
+    "prompt": "King Vikram, in his night clothes, large on the left, faces left with his head slightly bowed, weary and resolute, one hand tightening on his sword belt, and does not turn round. Behind him, to the right and high up, Betal recedes small and pale through the black sky toward the distant shinshapa tree, laughing, cloth streaming. Nothing is around Betal's neck. One small pyre by the king's feet is the only strong light. The night is truly frightening and almost black. No moon, front light, fill light or even light.",
+    "avoid": [
+      "any rope or cord around anyone's neck"
+    ],
+    "moves": [
+      {
+        "how": "code",
+        "what": "the pyre flickering and wind rushing"
+      }
+    ]
+  },
+  "shinshapa-tree-2": {
+    "variantOf": "shinshapa-tree",
+    "alt": "शीशम पर चढ़ते राजा; डाल से उलटा लटका बेताल",
+    "prompt": "King Vikram, in his night clothes, climbs the rough twisted trunk of the shinshapa tree, one hand gripping the bark, reaching with the other toward the long bare branch. From that branch Betal hangs upside down by his bent knees, arms folded, long hair streaming down, eyes open, watching the king with a thin smile. Nothing is around Betal's neck. Small far pyres are the only light, low and to the right. The night is truly frightening and almost black. No moon, front light, fill light or even light.",
+    "avoid": [
+      "any rope or cord around anyone's neck"
+    ],
+    "moves": [
+      {
+        "how": "code",
+        "what": "far pyres flickering and animal eyes glinting"
+      }
+    ]
+  },
+  "shinshapa-tree-3": {
+    "variantOf": "shinshapa-tree",
+    "alt": "शीशम की ओर लौटते राजा; दूर डाल से उलटा लटकता बेताल",
+    "prompt": "Seen from behind: King Vikram, in his night clothes, tired but steady, walks back across the ash toward the twisted shinshapa tree that stands ahead of him. High on its one long bare branch Betal, small and pale, hangs upside down by his bent knees, long hair streaming down, eyes glinting. Nothing is around Betal's neck. Two low pyres beside the path are the only light. The night is truly frightening and almost black. No moon, front light, fill light or even light.",
+    "avoid": [
+      "any rope or cord around anyone's neck"
+    ],
+    "moves": [
+      {
+        "how": "code",
+        "what": "far pyres flickering and sparks drifting"
+      }
+    ]
   }
 }
