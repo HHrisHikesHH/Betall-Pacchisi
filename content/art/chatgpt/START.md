@@ -24,7 +24,7 @@ Check the picture (faces and clothes match the sheets, everyone opaquely clothed
 | 8 | `katha-ka-aarambh--locked-room.md` | style |
 | 9 | `katha-ka-aarambh--monkey-and-gem.md` | style, vikram, ujjain-court |
 | 10 | `katha-ka-aarambh--rot-and-jewels.md` | style, vikram, kept locked-room painting |
-| 11 | `katha-ka-aarambh--the-request.md` | style, vikram, kshantishil, ujjain-court |
+| 11 | `katha-ka-aarambh--the-request.md` | style, vikram, kshantishil, ujjain-court, kept monkey-and-gem painting |
 | 12 | `katha-ka-aarambh--waning-moon.md` | style, vikram |
 | 13 | `katha-ka-aarambh--cremation-ground.md` | style, vikram, cremation-ground |
 | 14 | `katha-ka-aarambh--banyan-circle.md` | style, vikram, kshantishil, cremation-ground |
