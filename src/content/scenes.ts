@@ -1,11 +1,28 @@
 import { MOODS, type Mood } from '../scene/moods';
+import { buildScenePrompt } from './prompts';
 import type { Scene, Story } from './types';
 
-/** Style and character notes that every image prompt is built from. */
+/** A reference sheet made once and attached to every picture that needs it (content/art/refs/<id>.webp). */
+export interface ArtRef {
+  /** "style", "character" (id matches a character) or "place". */
+  kind: string;
+  name: string;
+  prompt: string;
+}
+
+/** Style, rules and references that every image prompt is built from (content/art.json). */
 export interface ArtNotes {
   style: string;
-  composition: string;
+  /** The painting fills its own canvas; scripts/place-painting.py puts it on the paper. */
+  canvas: string;
+  /** The positive dress rule. */
+  dress: string;
+  /** "Do not include" items for every picture. */
+  exclude: string[];
+  /** The no-text item, left out of reference sheets (they carry a name label). */
+  noText: string;
   characters: Record<string, string>;
+  refs: Record<string, ArtRef>;
 }
 
 /** The named sounds a scene may ask for; also the list of audio still to be made. */
@@ -92,10 +109,21 @@ export function parseSceneFile(path: string, source: string, story: Story, libra
     };
     const characters = raw.characters ?? [];
     if (!Array.isArray(characters)) fail(`${key}: "characters" must be a list`);
-    const notes = (characters as unknown[]).map((name) => {
+    for (const name of characters as unknown[]) {
       if (!Object.hasOwn(library.art.characters, String(name))) fail(`${key}: unknown character "${String(name)}"`);
-      return library.art.characters[String(name)];
-    });
+    }
+    const list = (field: string): string[] => {
+      const value = raw[field] ?? [];
+      if (!Array.isArray(value) || value.some((v) => typeof v !== 'string' || !v.trim())) {
+        return fail(`${key}: "${field}" must be a list of words`);
+      }
+      return value as string[];
+    };
+    const places = list('places');
+    for (const place of places) {
+      if (library.art.refs[place]?.kind !== 'place') fail(`${key}: unknown place "${place}" (add it to "refs" in content/art.json)`);
+    }
+    const avoid = list('avoid');
     const prompt = text('prompt');
 
     return {
@@ -104,7 +132,7 @@ export function parseSceneFile(path: string, source: string, story: Story, libra
       mood: mood as Mood,
       alt: text('alt'),
       prompt,
-      fullPrompt: [library.art.style, library.art.composition, ...notes, `Scene: ${prompt}`].join('\n\n'),
+      fullPrompt: buildScenePrompt(library.art, { characters: characters as string[], places, prompt, avoid }),
       ambience: sound('ambience'),
       music: sound('music'),
       accent: sound('accent'),

@@ -35,7 +35,7 @@ export interface Scene {
   alt: string;
   /** English image prompt for this scene alone. */
   prompt: string;
-  /** Style, composition, characters and the scene: what is pasted into an image tool. */
+  /** References to attach, style, the scene and exclusions: what is pasted into ChatGPT (src/content/prompts.ts). */
   fullPrompt: string;
   ambience: string;
   music: string;

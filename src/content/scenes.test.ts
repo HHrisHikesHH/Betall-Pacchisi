@@ -8,7 +8,15 @@ const [story] = buildStories({
 });
 const walk = { id: 'x', mood: 'night', prompt: 'A walk', alt: 'रात', ambience: 'night', music: 'none', accent: 'none' };
 const library: SceneLibrary = {
-  art: { style: 'STYLE', composition: 'COMPOSITION', characters: { king: 'KING' } },
+  art: {
+    style: 'STYLE',
+    canvas: 'CANVAS',
+    dress: 'DRESS',
+    exclude: ['gore'],
+    noText: 'text',
+    characters: { king: 'KING' },
+    refs: { court: { kind: 'place', name: 'the court', prompt: 'P' } },
+  },
   sound: { ambience: { night: 'n' }, music: { none: '-', damru: 'd' }, accent: { none: '-' } },
   shared: { walk: { ...walk, id: undefined, characters: ['king'] } },
 };
@@ -21,7 +29,7 @@ describe('parseSceneFile', () => {
       { ...walk, at: 'तीसरा' },
     ]);
     expect([first.key, first.start, first.music]).toEqual(['shared/walk', 0, 'damru']);
-    expect(first.fullPrompt).toBe('STYLE\n\nCOMPOSITION\n\nKING\n\nScene: A walk');
+    expect(first.fullPrompt).toBe('STYLE\n\nCANVAS\n\nKING\n\nScene: A walk\n\nDRESS\n\nDo not include: gore, text.');
     expect([second.key, second.start]).toEqual(['a/x', 2]);
     expect(sceneAt([first, second], 1)).toBe(first);
     expect(sceneAt([first, second], 2)).toBe(second);
@@ -37,6 +45,8 @@ describe('parseSceneFile', () => {
     [[{ ...walk, at: 'पहला', mood: 'blue' }], /"mood" must be/],
     [[{ ...walk, at: 'पहला', music: 'drums' }], /unknown music/],
     [[{ ...walk, at: 'पहला', characters: ['queen'] }], /unknown character/],
+    [[{ ...walk, at: 'पहला', places: ['moon'] }], /unknown place/],
+    [[{ ...walk, at: 'पहला', avoid: 'bones' }], /must be a list/],
     [[{ ...walk, at: 'पहला', alt: '' }], /"alt" is required/],
   ])('rejects a broken file', (list, message) => {
     expect(() => parse(list)).toThrow(message);
