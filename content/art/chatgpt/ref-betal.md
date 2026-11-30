@@ -14,7 +14,7 @@ Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink
 
 Character reference sheet on plain aged paper, three full-length views of the same figure side by side, evenly lit, same scale: (1) front view standing, (2) left profile, (3) half-turned, looking back over his shoulder. Above them a head-and-shoulders close-up with the faint knowing smile. Write only the name "Betal" in small plain letters at the top.
 
-The character: Betal: the spirit in a hanged man's body, a lean grey-blue figure in a simple pale cloth, long loose hair, closed eyes and a faint knowing smile; eerie and unsettling, a corpse's grey stillness with something alive behind the closed eyes.
+The character: Betal: the spirit in a hanged man's body, gaunt, bloodless ash grey-blue, ribs showing, hollow cheeks, sunken eyes in deep shadow with a thin pale glint, a crooked knowing smile, long matted black hair, a rope tight around the neck, long dark fingernails, and a plain frayed off-white opaque cloth from waist to ankles; frightening and watchful.
 
 Everyone is fully clothed in opaque period cloth. Women's saris, odhnis and skirts cover the chest, shoulders and midriff. A man may be bare-shouldered in a dhoti, with a plain chest and nothing across it. All adults look clearly adult.
 
