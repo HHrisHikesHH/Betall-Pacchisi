@@ -14,7 +14,7 @@ Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink
 
 Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view holding a small cloth bag, (2) left profile, (3) crouching, drawing on the ground with a stick. Above them a head-and-shoulders close-up in profile. Write only the name "Kshantishil" in small plain letters at the top.
 
-The character: Kshantishil: a quiet middle-aged ascetic with a sun-darkened face and faded undyed cloth, clean of any forehead mark, thread or sect ornament.
+The character: Kshantishil: a quiet, lean, middle-aged ascetic with a sun-darkened face, dark hair streaked with grey in a topknot with loose curls, a short greying beard, faded undyed cloth wrapped over the shoulders and as a long lower cloth, bare feet, clean of any forehead mark, thread or sect ornament.
 
 Everyone is fully clothed in opaque period cloth. Women's saris, odhnis and skirts cover the chest, shoulders and midriff. A man may be bare-shouldered in a dhoti, with a plain chest and nothing across it. All adults look clearly adult.
 
