@@ -1,8 +1,23 @@
 {
   "style": "Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink outline, flat jewel colours (vermilion, saffron, deep green, lapis blue), touches of gold, patterned architecture and stylised trees and skies, faces in profile with almond eyes that carry clear emotion.",
-  "composition": "Wide landscape, 1860 x 845 pixels. Every figure and building stays within the left 63 percent; the right 37 percent is calm, empty aged paper for text. No lettering, no halos, no caste or sect marks, no gore. All adults look clearly adult.",
+  "canvas": "Paint edge to edge on a landscape canvas of about 1.4 : 1 (for example 1400 x 1000 pixels). The painting fills the whole canvas: no border, no frame, no blank paper margin. Keep faces and the main action inside the central 90 percent.",
+  "dress": "Everyone is fully clothed in opaque period cloth. Women's saris, odhnis and skirts cover the chest, shoulders and midriff. A man may be bare-shouldered in a dhoti, with a plain chest and nothing across it. All adults look clearly adult.",
+  "exclude": [
+    "nudity",
+    "see-through, sheer or wet-clinging cloth",
+    "cleavage",
+    "any thread, cord or sash across a bare chest",
+    "forehead marks",
+    "caste or sect symbols",
+    "halos",
+    "borders or frames",
+    "gore or blood",
+    "modern objects",
+    "photorealism or 3D rendering"
+  ],
+  "noText": "text, lettering, numbers or signatures",
   "characters": {
-    "vikram": "King Vikram: a strong man of about forty, black moustache, first grey at the temples; at night a deep indigo tunic, plain turban and a sword at the waist.",
+    "vikram": "King Vikram: a strong man of about forty, black moustache, first grey at the temples. By day: vermilion-and-gold robes, pearl strings and a gold crown. At night: a deep indigo tunic, a plain turban and a sword at the waist.",
     "betal": "Betal: the spirit in a hanged man's body, a lean grey-blue figure in a simple pale cloth, long loose hair, closed eyes and a faint knowing smile; eerie, never gory.",
     "kshantishil": "Kshantishil: a quiet middle-aged ascetic with a sun-darkened face and faded undyed cloth, clean of any forehead mark, thread or sect ornament.",
     "prince": "Prince Vajramukut: a slender young man, thin moustache, saffron coat and a turban with one feather.",
@@ -12,5 +27,37 @@
     "three-suitors": "Three young scholars from Kanyakubja in plain white lower cloths and shawls: one reserved and upright, one soft-faced with a singer's open mouth, one with ink-stained fingers.",
     "three-brothers": "Three well-groomed adult brothers in fine pale clothes: the eldest stout with a cloth held near his nose, the middle one preening, the youngest soft and delicate.",
     "prasenajit": "King Prasenajit: an older king with a grey beard, curious amused eyes, deep green and gold robes."
+  },
+  "refs": {
+    "style": {
+      "kind": "style",
+      "name": "Style plate",
+      "prompt": "Style plate that sets the look of a whole illustrated book: the city of Ujjain at dusk, seen from across the Shipra river. Stone ghats and steps, temple spires, a palace with balconies, mango and banyan trees, a few small boats, birds against a patterned evening sky. Only a few tiny distant figures; no main character."
+    },
+    "vikram": {
+      "kind": "character",
+      "name": "King Vikram",
+      "prompt": "Character reference sheet on plain aged paper, four full-length views of the same man side by side, evenly lit, same scale: (1) front view in night clothes, (2) left profile in night clothes, (3) back view in night clothes, (4) front view in day court robes. Above them a head-and-shoulders close-up in profile. Write only the name \"Vikram\" in small plain letters at the top."
+    },
+    "betal": {
+      "kind": "character",
+      "name": "Betal",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same figure side by side, evenly lit, same scale: (1) front view standing, (2) left profile, (3) half-turned, looking back over his shoulder. Above them a head-and-shoulders close-up with the faint knowing smile. Write only the name \"Betal\" in small plain letters at the top."
+    },
+    "kshantishil": {
+      "kind": "character",
+      "name": "Kshantishil",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view holding a small cloth bag, (2) left profile, (3) crouching, drawing on the ground with a stick. Above them a head-and-shoulders close-up in profile. Write only the name \"Kshantishil\" in small plain letters at the top."
+    },
+    "cremation-ground": {
+      "kind": "place",
+      "name": "the cremation ground of Ujjain",
+      "prompt": "Place reference with no people: a vast cremation ground outside Ujjain on a moonless night. On the left a twisted shinshapa tree with one long low branch; on the right an immense banyan with hanging roots; between them low stone pyre platforms, a few smouldering embers, scattered ash, a dead tree with an owl, a far line of dark trees under a swirling night sky. Write only the name \"Cremation ground\" in small plain letters at the top."
+    },
+    "ujjain-court": {
+      "kind": "place",
+      "name": "the royal court of Ujjain",
+      "prompt": "Place reference with no people: the royal court hall of Ujjain in morning light. Tall carved and painted pillars, a cushioned throne on a low platform with three steps, a white marble floor with a patterned carpet, arches open to a garden of trees, a side doorway leading to the treasury. Write only the name \"Court of Ujjain\" in small plain letters at the top."
+    }
   }
 }

@@ -2,31 +2,40 @@
   "shinshapa-tree": {
     "mood": "night",
     "alt": "रात में शीशम का टेढ़ा पेड़, डाल से लटकी एक आकृति",
-    "prompt": "A twisted shinshapa tree in a moonless cremation ground; from one branch a shrouded figure hangs, turning slowly, seen at a distance; King Vikram stands below looking up.",
+    "prompt": "The twisted shinshapa tree in the moonless cremation ground. From its long low branch a shrouded pale figure hangs, seen at a distance, turning slowly in the wind. King Vikram, in his night clothes, stands below, looking up.",
     "characters": [
       "vikram",
       "betal"
     ],
     "ambience": "night",
     "music": "night-drone",
-    "accent": "rope-creak"
+    "accent": "rope-creak",
+    "places": [
+      "cremation-ground"
+    ],
+    "avoid": [
+      "a close view of the hanging figure's face or neck"
+    ]
   },
   "night-walk": {
     "mood": "night",
     "alt": "कंधे पर बेताल को लादे श्मशान से गुज़रते राजा विक्रम",
-    "prompt": "King Vikram walks through a cremation ground at night carrying Betal over his shoulder; Betal's mouth is close to the king's ear; small fires far off, a dark swirling sky.",
+    "prompt": "King Vikram, in his night clothes, walks through the cremation ground carrying Betal over his right shoulder, Betal's head close to the king's ear. Small fires burn far off under a dark swirling sky.",
     "characters": [
       "vikram",
       "betal"
     ],
     "ambience": "night",
     "music": "night-drone",
-    "accent": "betal-rattle"
+    "accent": "betal-rattle",
+    "places": [
+      "cremation-ground"
+    ]
   },
   "riddle": {
     "mood": "night",
     "alt": "रुके हुए क़दम; राजा के कान के पास बेताल का चेहरा",
-    "prompt": "Close view: King Vikram halted mid-step, eyes narrowed in thought, Betal's face beside his ear waiting; everything else fallen into deep still darkness.",
+    "prompt": "Close view: King Vikram, in his night clothes, has stopped mid-step, eyes narrowed in thought; Betal, over his shoulder, rests his face beside the king's ear, waiting. Everything around them has fallen into deep, still darkness.",
     "characters": [
       "vikram",
       "betal"
@@ -38,19 +47,22 @@
   "verdict": {
     "mood": "night",
     "alt": "चलते हुए फ़ैसला सुनाते राजा विक्रम",
-    "prompt": "King Vikram walking and speaking with calm certainty, one hand raised in reasoning, Betal on his shoulder listening; a single pyre glows behind.",
+    "prompt": "King Vikram, in his night clothes, walks and speaks with calm certainty, one hand raised as he reasons; Betal, over his shoulder, listens. A single pyre glows behind them.",
     "characters": [
       "vikram",
       "betal"
     ],
     "ambience": "night",
     "music": "none",
-    "accent": "none"
+    "accent": "none",
+    "places": [
+      "cremation-ground"
+    ]
   },
   "betal-argues": {
     "mood": "night",
     "alt": "कंधे पर से बहस करता, हँसता बेताल",
-    "prompt": "Close view: Betal leaning forward from the king's shoulder, arguing with lively mocking hands; King Vikram looks straight ahead, listening.",
+    "prompt": "Close view: Betal leans forward from King Vikram's shoulder, arguing with lively, mocking hands and a laugh; the king, in his night clothes, looks straight ahead, listening.",
     "characters": [
       "vikram",
       "betal"
@@ -62,13 +74,16 @@
   "flight": {
     "mood": "night",
     "alt": "हवा में उड़कर शीशम की ओर लौटता बेताल",
-    "prompt": "Betal flies laughing back through the night sky toward the distant shinshapa tree, cloth streaming; below, King Vikram turns, his shoulder suddenly empty.",
+    "prompt": "Betal flies back through the night sky toward the distant shinshapa tree, laughing, his pale cloth streaming. Below, King Vikram, in his night clothes, turns, his shoulder suddenly empty.",
     "characters": [
       "vikram",
       "betal"
     ],
     "ambience": "night",
     "music": "damru",
-    "accent": "wind-rush"
+    "accent": "wind-rush",
+    "places": [
+      "cremation-ground"
+    ]
   }
 }
