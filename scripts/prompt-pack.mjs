@@ -16,14 +16,14 @@ if (!slug) {
 }
 const server = await createServer({ server: { middlewareMode: true }, appType: 'custom', logLevel: 'error' });
 try {
-  const { scenes } = await server.ssrLoadModule('/src/content/index.ts');
+  const { scenes, library } = await server.ssrLoadModule('/src/content/index.ts');
   const { buildRefPrompt, buildMovePrompt } = await server.ssrLoadModule('/src/content/prompts.ts');
   const art = (await server.ssrLoadModule('/content/art.json')).default;
   if (slug === '--write') {
     const { buildPack } = await server.ssrLoadModule('/src/content/pack.ts');
     const dir = 'content/art/chatgpt';
     mkdirSync(dir, { recursive: true });
-    const files = buildPack(art, scenes);
+    const files = buildPack(art, scenes, library.shared);
     for (const old of readdirSync(dir)) if (old !== 'START.md' && !files[old]) rmSync(`${dir}/${old}`);
     for (const [name, text] of Object.entries(files)) writeFileSync(`${dir}/${name}`, text);
     console.log(`${Object.keys(files).length} files in ${dir}`);

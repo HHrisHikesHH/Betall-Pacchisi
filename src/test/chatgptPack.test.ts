@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import artNotes from '../../content/art.json';
-import { scenes } from '../content';
+import { library, scenes } from '../content';
 import { buildPack } from '../content/pack';
 import type { ArtNotes } from '../content/scenes';
 
@@ -9,7 +9,7 @@ const committed = import.meta.glob<string>('/content/art/chatgpt/*.md', { query:
 
 describe('content/art/chatgpt', () => {
   it('matches the current prompts (run: node scripts/prompt-pack.mjs --write)', () => {
-    const built = buildPack(artNotes as ArtNotes, scenes);
+    const built = buildPack(artNotes as ArtNotes, scenes, library.shared);
     for (const [name, text] of Object.entries(built)) {
       expect(committed[`/content/art/chatgpt/${name}`], name).toBe(text);
     }

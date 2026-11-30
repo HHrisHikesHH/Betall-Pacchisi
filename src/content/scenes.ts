@@ -48,7 +48,7 @@ export type SoundPalette = Record<'ambience' | 'music' | 'accent', Record<string
 export interface SceneLibrary {
   art: ArtNotes;
   sound: SoundPalette;
-  /** Scenes reused across tales, by id. */
+  /** Scenes reused across tales, by id. One with "variantOf" is another view of that scene (D-102). */
   shared: Record<string, unknown>;
 }
 
@@ -62,11 +62,50 @@ function slugOf(path: string): string | undefined {
   return /([^/\\]+)\.scenes\.json$/.exec(path)?.[1];
 }
 
+/** The shared scene a `use` shows: the scene itself or one of its other views. */
+export type PickView = (id: string) => string;
+
+/** A variant takes mood, sound and cast from its base; its picture text (alt, prompt, moves) is its own. */
+export function sharedScene(shared: SceneLibrary['shared'], id: string): Record<string, unknown> | undefined {
+  const entry = shared[id];
+  if (!isObject(entry)) return undefined;
+  if (!('variantOf' in entry)) return entry;
+  const base = shared[String(entry.variantOf)];
+  if (!isObject(base) || 'variantOf' in base) throw new Error(`Shared scene "${id}": unknown base "${String(entry.variantOf)}"`);
+  return { ...base, moves: [], ...entry };
+}
+
+/**
+ * Hands out the views of each shared scene in turn, in reading order, so a picture returns only after all the
+ * others have been shown. A variant joins the turn once its picture exists.
+ */
+export function rotateViews(shared: SceneLibrary['shared'], hasImage: (key: string) => boolean): PickView {
+  const turns: Record<string, number> = {};
+  return (id) => {
+    const views = [
+      id,
+      ...Object.keys(shared).filter((other) => {
+        const entry = shared[other];
+        return isObject(entry) && entry.variantOf === id && hasImage(`shared/${other}`);
+      }),
+    ];
+    const turn = turns[id] ?? 0;
+    turns[id] = turn + 1;
+    return views[turn % views.length];
+  };
+}
+
 /**
  * Parses and validates one story's scene file. A scene starts at the paragraph that begins with its `at` words
  * (so editing other text does not move it) and holds until the next one.
  */
-export function parseSceneFile(path: string, source: string, story: Story, library: SceneLibrary): Scene[] {
+export function parseSceneFile(
+  path: string,
+  source: string,
+  story: Story,
+  library: SceneLibrary,
+  pick: PickView = (id) => id,
+): Scene[] {
   const fail = (message: string): never => {
     throw new Error(`Scene file ${path}: ${message}`);
   };
@@ -97,13 +136,16 @@ export function parseSceneFile(path: string, source: string, story: Story, libra
     let folder = story.slug;
     let id = entry.id;
     if ('use' in entry) {
-      const base = library.shared[String(entry.use)];
-      if (!isObject(base)) fail(`scene ${n + 1}: unknown shared scene "${String(entry.use)}"`);
+      const use = String(entry.use);
+      const named = library.shared[use];
+      if (!isObject(named)) fail(`scene ${n + 1}: unknown shared scene "${use}"`);
+      if ('variantOf' in (named as Raw)) fail(`scene ${n + 1}: use "${String((named as Raw).variantOf)}"; its views take turns by themselves`);
+      const view = pick(use);
       const extra = Object.keys(entry).filter((k) => k !== 'at' && k !== 'use' && !OVERRIDABLE.includes(k));
       if (extra.length) fail(`scene ${n + 1}: a shared scene cannot change ${extra.join(', ')}`);
-      raw = { ...(base as Raw), ...entry };
+      raw = { ...sharedScene(library.shared, view), ...entry };
       folder = 'shared';
-      id = entry.use;
+      id = view;
     }
     if (typeof id !== 'string' || !ID.test(id)) fail(`scene ${n + 1}: "id" must be lowercase letters, digits and hyphens`);
     const key = `${folder}/${id as string}`;
@@ -170,14 +212,27 @@ export function parseSceneFile(path: string, source: string, story: Story, libra
   });
 }
 
-/** Builds slug → scenes for every scene file. A scene file must belong to an existing story. */
-export function buildScenes(files: Record<string, string>, stories: Story[], library: SceneLibrary): Record<string, Scene[]> {
+/**
+ * Builds slug → scenes for every scene file. A scene file must belong to an existing story. `stories` is in reading
+ * order, which is the order the views of a shared scene take their turns in.
+ */
+export function buildScenes(
+  files: Record<string, string>,
+  stories: Story[],
+  library: SceneLibrary,
+  hasImage: (key: string) => boolean = () => false,
+): Record<string, Scene[]> {
   const result: Record<string, Scene[]> = {};
+  const pick = rotateViews(library.shared, hasImage);
+  const bySlug = new Map<string, [string, string]>();
   for (const [path, source] of Object.entries(files)) {
     const slug = slugOf(path);
-    const story = stories.find((s) => s.slug === slug);
-    if (!story) throw new Error(`Scene file ${path}: no story with the slug "${slug}"`);
-    result[story.slug] = parseSceneFile(path, source, story, library);
+    if (!stories.some((s) => s.slug === slug)) throw new Error(`Scene file ${path}: no story with the slug "${slug}"`);
+    bySlug.set(slug as string, [path, source]);
+  }
+  for (const story of stories) {
+    const file = bySlug.get(story.slug);
+    if (file) result[story.slug] = parseSceneFile(file[0], file[1], story, library, pick);
   }
   return result;
 }

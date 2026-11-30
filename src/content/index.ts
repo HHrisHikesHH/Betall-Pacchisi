@@ -2,7 +2,8 @@ import artNotes from '../../content/art.json';
 import collectionHi from '../../content/collection.hi.json';
 import sharedScenesHi from '../../content/scenes.shared.hi.json';
 import soundPalette from '../../content/sound.json';
-import { buildScenes } from './scenes';
+import { imageFor } from '../scene/images';
+import { buildScenes, type SceneLibrary } from './scenes';
 import { buildStories } from './stories';
 import type { Collection, Scene, Story } from './types';
 
@@ -22,11 +23,8 @@ const sceneFilesHi = import.meta.glob<string>('/content/stories/hi/*.scenes.json
 
 export const collection: Collection = collectionHi;
 export const stories: Story[] = buildStories(storyFilesHi);
-export const scenes: Record<string, Scene[]> = buildScenes(sceneFilesHi, stories, {
-  art: artNotes,
-  sound: soundPalette,
-  shared: sharedScenesHi,
-});
+export const library: SceneLibrary = { art: artNotes, sound: soundPalette, shared: sharedScenesHi };
+export const scenes: Record<string, Scene[]> = buildScenes(sceneFilesHi, stories, library, (key) => Boolean(imageFor(key)));
 
 export { sceneAt } from './scenes';
 export { findNeighbours, findStory } from './stories';
