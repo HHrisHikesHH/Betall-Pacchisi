@@ -20,6 +20,7 @@ import { markFinished, resumePoint, saveProgress } from '../reader/progress';
 import { ReadingButton, ReadingPanel } from '../reader/ReadingSettings';
 import { useReading } from '../reader/ReadingContext';
 import { SceneContext, type SceneState } from '../scene/SceneContext';
+import { usePreloadScenes } from '../scene/preload';
 import { useReview } from '../scene/review';
 import { storyShare } from '../share/share';
 import { ShareSheet } from '../share/ShareSheet';
@@ -133,6 +134,7 @@ function Reader({ story, next, collectionTitle, scenes }: ReaderProps) {
   }, [story.slug]);
   // The paragraph on show: its scene sets the mood of the room and its sound.
   const [shown, setShown] = useState(0);
+  usePreloadScenes(scenes, position.paragraph);
   const mood = sceneAt(scenes, shown)?.mood ?? 'neutral';
   const silent = sceneAt(scenes, shown)?.ambience === 'silence';
   const sound: SceneState = useMemo(() => ({ mood, ...(silent ? { sound: 'silence' as const } : {}) }), [mood, silent]);

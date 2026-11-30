@@ -217,6 +217,7 @@ export function AnimatedPainting({
         src={motion?.plate ?? src}
         alt={alt}
         draggable={false}
+        decoding="sync"
         onError={motion?.plate ? () => setBroken(true) : undefined}
       />
       {motion && (
@@ -236,6 +237,7 @@ export function AnimatedPainting({
               src={layer.url}
               alt=""
               draggable={false}
+              decoding="sync"
               onError={() => setBroken(true)}
               style={{ ...boxStyle(layer.box), transformOrigin: `${layer.origin[0]}% ${layer.origin[1]}%` }}
               ref={(element) => {

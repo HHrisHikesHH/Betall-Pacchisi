@@ -23,6 +23,23 @@ export interface ArtNotes {
   noText: string;
   characters: Record<string, string>;
   refs: Record<string, ArtRef>;
+  /** Pictures that belong to no story scene: the opening painting and the pothi itself. */
+  extras?: Record<string, ArtExtra>;
+}
+
+export interface ArtExtra {
+  title: string;
+  /** The image key the app looks for: content/images/<key>.webp. */
+  key: string;
+  /** Which way scripts/place-art.py fits it. */
+  place: string;
+  characters: string[];
+  places: string[];
+  canvas: string;
+  prompt: string;
+  avoid: string[];
+  /** Items of the general "exclude" list this picture is meant to have. */
+  allow?: string[];
 }
 
 /** The named sounds a scene may ask for; also the list of audio still to be made. */

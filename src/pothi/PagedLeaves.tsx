@@ -4,12 +4,18 @@ import { matches } from './hooks';
 import { Icon } from './Icons';
 import { leafOf, paginate, type Leaf, type Position } from './paginate';
 import { announceTurn } from '../audio/turn';
+import { sceneAt } from '../content';
+import { imageFor } from '../scene/images';
+import { preload, waitForScene } from '../scene/preload';
 import { shareUi } from '../i18n/hi';
 import { appendInterlude, endsTale, interludeAfter, LeafText, Sheet, type Tale } from './Sheet';
 import { aroundDandas, initialLength, runsOf } from './text';
 
 const TURN_MS = 750;
 const MIN_LINES = 6;
+/** A painted back for the leaves, when it exists (content/images/pothi/back.webp); else the drawn one in the CSS. */
+const back = imageFor('pothi/back');
+const backStyle = back ? { backgroundImage: `url("${back}")` } : undefined;
 
 /** Writes a candidate leaf into the hidden measuring box, with the same markup as `LeafText`. */
 function measure(box: HTMLElement, tale: Tale, leaf: Leaf, index: number): boolean {
@@ -91,6 +97,13 @@ export function PagedLeaves({ tale, fonts, position, onPosition, onCannotFit, to
   const [leaves, setLeaves] = useState<Leaf[] | null>(null);
   const [turn, setTurn] = useState<Turn | null>(null);
   const turns = useRef(0);
+  // A turn that is waiting for the next picture; further taps are ignored meanwhile.
+  const waiting = useRef<symbol | null>(null);
+  useEffect(() => () => void (waiting.current = null), [leaves, position]);
+
+  useEffect(() => {
+    if (back) preload(back);
+  }, []);
 
   useLayoutEffect(() => {
     const wrap = wrapRef.current;
@@ -125,14 +138,26 @@ export function PagedLeaves({ tale, fonts, position, onPosition, onCannotFit, to
 
   const go = useCallback(
     (step: 1 | -1) => {
-      if (!leaves) return;
+      if (!leaves || waiting.current) return;
       const to = index + step;
       if (to < 0 || to >= leaves.length) return;
-      setTurn(matches('(prefers-reduced-motion: reduce)') ? null : { from: index, to, key: ++turns.current });
-      announceTurn();
-      onPosition({ paragraph: leaves[to][0].paragraph, offset: leaves[to][0].start });
+      const show = () => {
+        setTurn(matches('(prefers-reduced-motion: reduce)') ? null : { from: index, to, key: ++turns.current });
+        announceTurn();
+        onPosition({ paragraph: leaves[to][0].paragraph, offset: leaves[to][0].start });
+      };
+      // the leaf lifts only once the picture beneath it can be drawn, so no blank page shows
+      const pending = waitForScene(sceneAt(tale.scenes, leaves[to][0].paragraph));
+      if (!pending) return show();
+      const ticket = Symbol();
+      waiting.current = ticket;
+      void pending.then(() => {
+        if (waiting.current !== ticket) return;
+        waiting.current = null;
+        show();
+      });
     },
-    [leaves, index, onPosition],
+    [leaves, index, onPosition, tale.scenes],
   );
 
   // A fallback for the end of the turn, in case the animation event never arrives (a hidden tab, for one).
@@ -218,7 +243,7 @@ export function PagedLeaves({ tale, fonts, position, onPosition, onCannotFit, to
                 {content(lifted)}
               </Sheet>
             </div>
-            <div className="pothi-face pothi-face--back" />
+            <div className="pothi-face pothi-face--back" style={backStyle} />
           </div>
         )}
       </div>
