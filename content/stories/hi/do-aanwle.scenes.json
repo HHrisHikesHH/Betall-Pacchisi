@@ -1,0 +1,209 @@
+{
+  "scenes": [
+    {
+      "at": "उस रात श्मशान",
+      "use": "night-walk"
+    },
+    {
+      "at": "\"ताम्रलिप्ती में,\"",
+      "id": "man-by-the-pillar",
+      "mood": "day",
+      "alt": "महल के भरे सिंहद्वार पर एक खंभे के पास चुपचाप खड़ा सत्त्वशील",
+      "prompt": "The busy lion gate of a seaport palace at Tamralipti, ships' masts beyond; ministers, merchants and petitioners stream past King Chandasimha's procession; by one pillar a plainly dressed attendant stands unnoticed, the only figure no one looks at.",
+      "characters": [
+        "sattvashil",
+        "chandasimha"
+      ],
+      "ambience": "court",
+      "music": "court-strings",
+      "accent": "none"
+    },
+    {
+      "at": "तभी पीछे पत्ते",
+      "id": "two-amlas",
+      "mood": "forest",
+      "alt": "जंगल में सोते के पास राजा को पत्ते पर दो आँवले देता सत्त्वशील",
+      "prompt": "A deep forest clearing by a small spring among rocks; an exhausted horse drinks; the breathless barefoot attendant kneels and sets two small green amla fruits on a leaf before the seated, thirsty king, who stares at them.",
+      "characters": [
+        "sattvashil",
+        "chandasimha"
+      ],
+      "ambience": "forest",
+      "music": "bansuri",
+      "accent": "none"
+    },
+    {
+      "at": "ख़ैर। साँझ तक",
+      "id": "reward-in-court",
+      "mood": "day",
+      "alt": "भरे दरबार में राजा के पास बिठाया गया सत्त्वशील, हैरान दरबारी",
+      "prompt": "A full court: the king seats the attendant, still in his plain undyed dhoti, close beside the throne, with gifts of gold and a horse brought in; courtiers glance at one another, trying to place his face.",
+      "characters": [
+        "sattvashil",
+        "chandasimha"
+      ],
+      "ambience": "court",
+      "music": "court-strings",
+      "accent": "none"
+    },
+    {
+      "at": "फिर एक दोपहर,",
+      "id": "golden-banner",
+      "mood": "day",
+      "alt": "खुले समंदर के बीच से उठता सोने का झंडा, जहाज़ पर ठिठके लोग",
+      "prompt": "Open sea with no shore in sight; from a boiling patch of stylised waves a tall golden pole rises higher than the ship's mast, bearing a dry golden banner that streams in the wind; on the sailing ship sailors and envoys point and stare.",
+      "characters": [
+        "sattvashil"
+      ],
+      "ambience": "sea",
+      "music": "damru",
+      "accent": "none"
+    },
+    {
+      "at": "सत्त्वशील ने झंडे को देखा।",
+      "id": "the-leap",
+      "mood": "dusk",
+      "alt": "तूफ़ान में डूबते जहाज़ से तलवार लेकर समंदर में कूदता सत्त्वशील",
+      "prompt": "A black storm sky; huge patterned waves drive a sinking ship toward the shining golden banner; sailors haul ropes, passengers cling together; at the rail the attendant leaps toward the banner's root, sword drawn, his body tense with fear. No drowned bodies.",
+      "characters": [
+        "sattvashil"
+      ],
+      "ambience": "sea",
+      "music": "damru",
+      "accent": "none"
+    },
+    {
+      "at": "पानी ने उसे",
+      "id": "city-under-sea",
+      "mood": "night",
+      "alt": "समुद्र के तल पर रत्नों का जगमगाता नगर और देवी का मंदिर",
+      "prompt": "Far beneath stylised blue-green water lines and fish, a glowing city of jewelled walls and clean streets; a tall temple with emerald and pearl pillars; the small wet figure of the attendant, sword in hand, stands at its steps in awe.",
+      "characters": [
+        "sattvashil"
+      ],
+      "ambience": "silence",
+      "music": "night-drone",
+      "accent": "none"
+    },
+    {
+      "at": "तभी देवी की",
+      "id": "door-of-light",
+      "mood": "dusk",
+      "alt": "देवी की मूर्ति के पास के उजाले से निकलती युवती और सखियाँ, पीछे सत्त्वशील",
+      "prompt": "Inside the undersea temple a soft trembling glow fills the shrine beside the goddess's image (no halo behind the image or any figure); the adult Daitya princess and a long line of attendants step out of the glow to worship; the awed attendant watches from behind a pillar.",
+      "characters": [
+        "daitya-princess",
+        "sattvashil"
+      ],
+      "ambience": "silence",
+      "music": "bansuri",
+      "accent": "none"
+    },
+    {
+      "at": "और दूसरी ओर",
+      "id": "second-city",
+      "mood": "dusk",
+      "alt": "रोशनी के बने दूसरे नगर में आसन पर बैठी राजकुमारी को निहारता सत्त्वशील",
+      "prompt": "A second undersea city brighter than the first: trees with bell-like leaves, latticed windows, a palace hall where the adult Daitya princess sits on a jewelled seat among attendants; the wet attendant stands at the doorway, lost in looking at her; a clear garden tank glints outside.",
+      "characters": [
+        "daitya-princess",
+        "sattvashil"
+      ],
+      "ambience": "silence",
+      "music": "bansuri",
+      "accent": "none"
+    },
+    {
+      "at": "और जब सिर",
+      "id": "garden-tank",
+      "mood": "day",
+      "alt": "महल के बाग़ के तालाब से निकलकर घास पर बैठा भीगा सत्त्वशील, हैरान माली",
+      "prompt": "The palace garden at Tamralipti: a mango tree, flower beds and a stone tank; the dripping attendant sits on the grass by the water, weeping; an old gardener with a hoe stares at him in astonishment.",
+      "characters": [
+        "sattvashil"
+      ],
+      "ambience": "forest",
+      "music": "grief-string",
+      "accent": "none"
+    },
+    {
+      "at": "वे उसी जगह",
+      "id": "the-king-leaps",
+      "mood": "day",
+      "alt": "सोने के झंडे के सामने जहाज़ की मुँडेर से कूदता राजा, पीछे सत्त्वशील",
+      "prompt": "Calm open sea; the golden banner has risen again beside the ship; King Chandasimha leaps from the rail into deep green water while the attendant follows; ministers and sailors stand silent along the rail, watching the king.",
+      "characters": [
+        "chandasimha",
+        "sattvashil"
+      ],
+      "ambience": "sea",
+      "music": "damru",
+      "accent": "none"
+    },
+    {
+      "at": "फिर उजाला काँपा,",
+      "id": "the-cool-refusal",
+      "mood": "dusk",
+      "alt": "राजा को निहारती दैत्य राजकुमारी, ठंडे चेहरे वाला राजा, और एक ओर चुप खड़ा सत्त्वशील",
+      "prompt": "In the jewelled undersea temple (no halo behind the goddess's image or any figure) the adult Daitya princess, with her attendants, stands before King Chandasimha, gazing at him and inviting him with an open hand; the king's face is composed and unmoved; a little apart the attendant watches in silence.",
+      "characters": [
+        "daitya-princess",
+        "chandasimha",
+        "sattvashil"
+      ],
+      "ambience": "silence",
+      "music": "bansuri",
+      "accent": "none"
+    },
+    {
+      "at": "दूसरे नगर में,",
+      "id": "you-are-my-father",
+      "mood": "dusk",
+      "alt": "दूसरे नगर के महल में राजा के सामने खड़ी राजकुमारी, सत्त्वशील को परखती हुई",
+      "prompt": "A palace hall of light in the second undersea city; the adult Daitya princess, grave and self-possessed, stands before King Chandasimha, who presents the attendant beside him; the princess looks at the attendant steadily, weighing her own answer.",
+      "characters": [
+        "daitya-princess",
+        "chandasimha",
+        "sattvashil"
+      ],
+      "ambience": "indoors",
+      "music": "court-strings",
+      "accent": "none"
+    },
+    {
+      "at": "विदा के समय",
+      "id": "sword-and-fruit",
+      "mood": "day",
+      "alt": "राजा को तलवार अपराजित और एक फल देती राजकुमारी, उसके साथ खड़ा सत्त्वशील",
+      "prompt": "At parting, the adult Daitya princess gives King Chandasimha a sheathed sword and a single golden fruit on a cloth; the attendant stands beside her, the two of them together before the shining undersea cities; a clear garden tank waits for the king.",
+      "characters": [
+        "daitya-princess",
+        "chandasimha",
+        "sattvashil"
+      ],
+      "ambience": "silence",
+      "music": "court-strings",
+      "accent": "none"
+    },
+    {
+      "at": "कहानी ख़त्म हुई,",
+      "use": "riddle"
+    },
+    {
+      "at": "विक्रम ने एक पल",
+      "use": "verdict"
+    },
+    {
+      "at": "\"बिना जाने!\"",
+      "use": "betal-argues"
+    },
+    {
+      "at": "कंधे से बोझ",
+      "use": "flight"
+    },
+    {
+      "at": "उसने मुर्दे को डाल से",
+      "use": "night-walk"
+    }
+  ]
+}
