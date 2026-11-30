@@ -48,16 +48,13 @@
       "id": "rot-and-jewels",
       "mood": "dusk",
       "alt": "दीये की रोशनी में सड़े फलों के बीच चमकते रत्नों का ढेर",
-      "prompt": "The long-locked storeroom, just opened, by lamplight: a deep heap of black rotted fruit with white mould, and gems glittering wherever the trembling lamp reaches. The treasurer holds the lamp high; King Vikram, in his day robes, stands still in the doorway.",
+      "prompt": "The long-locked storeroom, just opened, by lamplight: a deep heap of black rotted fruit with white mould and crawling with insects, and gems glittering wherever the trembling lamp reaches. The treasurer holds the lamp high; King Vikram, in his day robes, stands still in the doorway.",
       "characters": [
         "vikram"
       ],
       "ambience": "silence",
       "music": "night-drone",
-      "accent": "none",
-      "avoid": [
-        "insects or worms"
-      ]
+      "accent": "none"
     },
     {
       "at": "क्षान्तिशील ने फल",
@@ -94,7 +91,7 @@
       "id": "cremation-ground",
       "mood": "night",
       "alt": "आधी रात के श्मशान में तलवार की मूठ थामे अकेले राजा",
-      "prompt": "Midnight at the cremation ground: low smouldering pyres throw long shadows, jackals slink at the edge, an owl watches from the dead tree, ash lies underfoot. King Vikram, in his night clothes, walks in alone, his hand tight on his sword hilt.",
+      "prompt": "Midnight at the cremation ground: pyres smoulder and flare, shrouded bodies burning on some of them, flames throwing long shadows that stretch and shrink; skulls and bones lie in the ash, jackals slink at the edge, an owl watches from the dead tree. King Vikram, in his night clothes, walks in alone, his hand tight on his sword hilt.",
       "characters": [
         "vikram"
       ],
@@ -103,10 +100,6 @@
       "accent": "none",
       "places": [
         "cremation-ground"
-      ],
-      "avoid": [
-        "bodies on the pyres",
-        "skulls or bones"
       ]
     },
     {
@@ -124,10 +117,6 @@
       "accent": "none",
       "places": [
         "cremation-ground"
-      ],
-      "avoid": [
-        "skulls or bones",
-        "ritual objects"
       ]
     },
     {

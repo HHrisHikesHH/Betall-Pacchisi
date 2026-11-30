@@ -2,7 +2,7 @@
   "shinshapa-tree": {
     "mood": "night",
     "alt": "रात में शीशम का टेढ़ा पेड़, डाल से लटकी एक आकृति",
-    "prompt": "The twisted shinshapa tree in the moonless cremation ground. From its long low branch a shrouded pale figure hangs, seen at a distance, turning slowly in the wind. King Vikram, in his night clothes, stands below, looking up.",
+    "prompt": "The twisted shinshapa tree in the moonless cremation ground. From its long low branch the grey corpse of a hanged man hangs by a rope, turning slowly in the wind. King Vikram, in his night clothes, stands below, looking up.",
     "characters": [
       "vikram",
       "betal"
@@ -12,9 +12,6 @@
     "accent": "rope-creak",
     "places": [
       "cremation-ground"
-    ],
-    "avoid": [
-      "a close view of the hanging figure's face or neck"
     ]
   },
   "night-walk": {
