@@ -154,6 +154,14 @@
   height: 100%;
 }
 
+.pothi-lid--painted {
+  aspect-ratio: auto;
+}
+
+.pothi-lid--painted .pothi-board-art {
+  height: auto;
+}
+
 .pothi-board-words {
   position: absolute;
   inset: 16% 19%;
@@ -280,10 +288,10 @@
 .pothi .pothi-night .pothi-night-credit {
   position: absolute;
   top: auto;
-  right: auto;
+  right: max(10px, env(safe-area-inset-right));
   bottom: max(6px, env(safe-area-inset-bottom));
-  left: max(10px, env(safe-area-inset-left));
-  font-size: 12px;
+  left: auto;
+  font-size: 11px;
   color: #e8d6ae;
   text-shadow: 0 1px 3px rgb(0 0 0 / 0.9);
 }
@@ -386,6 +394,10 @@
   }
 }
 
+.pothi .pothi-hook {
+  margin-bottom: clamp(16px, 3.4vh, 34px);
+}
+
 .pothi-hook {
   display: flex;
   flex-direction: column;
@@ -406,24 +418,6 @@
   font-size: clamp(1rem, 1.55vw, 1.4rem);
   line-height: 1.6;
   color: #e9c98a;
-}
-
-.pothi-inside {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 4px 0;
-  margin: clamp(10px, 2.2vh, 22px) 0 clamp(14px, 3vh, 28px);
-  padding: 0;
-  list-style: none;
-  color: #d8c49a;
-  font-size: clamp(0.92rem, 1.15vw, 1.08rem);
-}
-
-.pothi-inside li + li::before {
-  content: '॰';
-  margin: 0 0.7em;
-  color: var(--gold);
 }
 
 .pothi-night .pothi-open {
@@ -448,7 +442,7 @@
 /* A sideways phone: little height, so every line is smaller. */
 @media (max-height: 520px) {
   .pothi-night {
-    --words: 200px;
+    --words: 180px;
   }
   .pothi-hook-large {
     font-size: 1.15rem;
@@ -457,10 +451,6 @@
   .pothi-hook-small {
     font-size: 0.92rem;
     line-height: 1.4;
-  }
-  .pothi-inside {
-    font-size: 0.82rem;
-    margin: 6px 0 10px;
   }
   .pothi-night .pothi-bundle {
     margin-bottom: 24px;
@@ -503,7 +493,8 @@
 }
 
 .pothi-leafwrap {
-  --frame: 3px;
+  /* the painted border: wide enough to be seen, narrow enough to spare a phone's height */
+  --frame: 11px;
   /* Measured on the painting: the carpet and right pillar end near 63.6% of its width;
      the roof tip reaches 70.4% in the top 7%, and the bracket under it 66% at 10% of the height. */
   --text-left: 66.2%;
@@ -519,6 +510,7 @@
 .pothi-leaf {
   position: relative;
   border: var(--frame) solid var(--edge);
+  border-image: url('./art/border.svg') 40 round;
   background: var(--paper);
   box-shadow: 0 8px 22px rgb(45 22 6 / 0.45);
   perspective: 2200px;
@@ -556,18 +548,12 @@
   user-select: none;
 }
 
-.pothi .pothi-credit,
 .pothi .pothi-seal {
   position: absolute;
   top: max(4px, 0.6cqw);
   font-size: max(11px, 1.05cqw);
   line-height: 1.55;
   white-space: nowrap;
-}
-
-.pothi .pothi-credit {
-  left: 71.4%; /* clear of the roof tip */
-  color: var(--muted);
 }
 
 .pothi .pothi-seal {
@@ -701,8 +687,7 @@
 }
 
 .pothi-face--back {
-  border: 1px solid var(--vermilion);
-  background: linear-gradient(#c7a46c, #e9d09f 45%, #d4b47c);
+  background: #8a2216 url('./art/leaf-back.svg') center / 100% 100% no-repeat;
   transform: rotateX(180deg);
 }
 
@@ -902,14 +887,13 @@
   }
 
   .pothi-leafwrap {
-    --frame: 5px;
+    --frame: 26px;
     --text-top: 7.2cqw;
     --text-bottom: 6%;
     width: min(100cqw, calc((100cqh - 190px) * 1860 / 845), 1480px);
     min-width: min(100cqw, 640px);
   }
 
-  .pothi .pothi-credit,
   .pothi .pothi-seal {
     top: 2.2cqw;
   }
@@ -1147,6 +1131,15 @@
   transition: background-color 0.9s, border-color 0.9s;
 }
 
+/* While a tale's pages are first fetched */
+.pothi .pothi-loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  color: var(--ink);
+}
+
 /* ---------- Scene pictures and their placeholders ---------- */
 .pothi-painting {
   object-fit: cover;
@@ -1167,14 +1160,6 @@
   box-shadow:
     0 0 0 4px var(--paper),
     0 0 0 5px var(--gold);
-}
-
-.pothi .pothi-sheet .pothi-credit {
-  top: auto;
-  bottom: 6px;
-  left: 45%;
-  padding: 0 8px;
-  background: var(--paper);
 }
 
 .pothi-review {
@@ -1242,18 +1227,6 @@
   inset: 0;
   width: 100%;
   height: 100%;
-}
-
-/* outranks the open leaf's label position, which would stretch the label over the cropped picture */
-.pothi .pothi-crop .pothi-credit {
-  position: absolute;
-  top: auto;
-  right: 6px;
-  bottom: 4px;
-  left: auto;
-  padding: 0 6px;
-  background: var(--paper);
-  font-size: 0.7rem;
 }
 
 .pothi-crop .pothi-review {
@@ -1894,7 +1867,6 @@
 }
 
 .pothi[data-theme='night'] .pothi-sheet .pothi-text,
-.pothi[data-theme='night'] .pothi-sheet .pothi-credit,
 .pothi[data-theme='night'] .pothi-sheet .pothi-seal {
   z-index: 2;
 }

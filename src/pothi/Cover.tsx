@@ -1,8 +1,10 @@
-import { coverUi, pothiUi } from '../i18n/hi';
+import { pothiUi } from '../i18n/hi';
 import { imageFor } from '../scene/images';
 
 /** The opening painting, when it exists: content/images/shared/cover.webp (1920 × 1080, figures on the left). */
 export const COVER_KEY = 'shared/cover';
+/** The painted top board, when it exists: content/images/pothi/front.webp (cropped to the board). It replaces the drawn one. */
+export const BOARD_KEY = 'pothi/front';
 
 const GOLD = '#d9b45c';
 const GOLD_PALE = '#f0d894';
@@ -88,17 +90,16 @@ interface CoverProps {
   subtitle: string;
   /** A large line, then a smaller one. */
   hook?: string[];
-  /** What the pothi holds. */
-  facts: string[];
   /** While opening, the cover is only a picture lifting away over the first leaf. */
   opening: boolean;
   onOpen: () => void;
   onOpened: () => void;
 }
 
-export function Cover({ title, subtitle, hook, facts, opening, onOpen, onOpened }: CoverProps) {
+export function Cover({ title, subtitle, hook, opening, onOpen, onOpened }: CoverProps) {
   const Title = opening ? 'div' : 'h1';
   const painting = imageFor(COVER_KEY);
+  const board = imageFor(BOARD_KEY);
   const [large, ...small] = hook ?? [];
   return (
     <div
@@ -112,16 +113,16 @@ export function Cover({ title, subtitle, hook, facts, opening, onOpen, onOpened 
       {painting ? (
         <>
           <img className="pothi-night-art" src={painting} alt="" draggable={false} />
-          <p className="pothi-credit pothi-night-credit">{pothiUi.aiCredit}</p>
         </>
       ) : (
         <div className="pothi-night-sky" aria-hidden="true" />
       )}
+      {(painting || board) && <p className="pothi-credit pothi-night-credit">{pothiUi.aiCredit}</p>}
       <div className="pothi-cover-column">
         <div className="pothi-bundle">
           <div className="pothi-under" />
-          <div className="pothi-lid">
-            <Board />
+          <div className={board ? 'pothi-lid pothi-lid--painted' : 'pothi-lid'}>
+            {board ? <img className="pothi-board-art" src={board} alt="" draggable={false} decoding="sync" /> : <Board />}
             <div className="pothi-board-words">
               <Title className="pothi-board-title">{title}</Title>
               <p className="pothi-board-subtitle">{subtitle}</p>
@@ -138,13 +139,6 @@ export function Cover({ title, subtitle, hook, facts, opening, onOpen, onOpened 
               </span>
             ))}
           </p>
-        )}
-        {facts.length > 0 && (
-          <ul className="pothi-inside" aria-label={coverUi.insideLabel}>
-            {facts.map((fact) => (
-              <li key={fact}>{fact}</li>
-            ))}
-          </ul>
         )}
         <button type="button" className="pothi-open" onClick={onOpen}>
           {pothiUi.open}

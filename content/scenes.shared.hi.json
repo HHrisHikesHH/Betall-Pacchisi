@@ -50,6 +50,7 @@
     "mood": "night",
     "alt": "रुके हुए क़दम; राजा के कान के पास बेताल का चेहरा",
     "prompt": "Close view: King Vikram, in his night clothes, has stopped mid-step, eyes narrowed in thought; Betal, over his shoulder, rests his face beside the king's ear, waiting. Everything around them has fallen into deep, still darkness. The night is truly frightening.",
+    "avoid": ["any rope or cord around anyone's neck"],
     "characters": [
       "vikram",
       "betal"
@@ -73,6 +74,7 @@
     "mood": "night",
     "alt": "चलते हुए फ़ैसला सुनाते राजा विक्रम",
     "prompt": "King Vikram, in his night clothes, walks and speaks with calm certainty, one hand raised as he reasons; Betal, over his shoulder, listens. A single pyre glows behind them. The night is truly frightening. No moon: the only light is low orange firelight in a near-black night, fading quickly into darkness; every figure's face and outline catch the firelight so they read clearly on a small phone screen.",
+    "avoid": ["any rope or cord around anyone's neck"],
     "characters": [
       "vikram",
       "betal"
@@ -99,6 +101,7 @@
     "mood": "night",
     "alt": "कंधे पर से बहस करता, हँसता बेताल",
     "prompt": "Close view: Betal leans forward from King Vikram's shoulder, arguing with lively, mocking hands and a laugh; the king, in his night clothes, looks straight ahead, listening. His hands are fully visible, clear of the king. The night is truly frightening.",
+    "avoid": ["any rope or cord around anyone's neck"],
     "characters": [
       "vikram",
       "betal"

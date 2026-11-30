@@ -58,5 +58,56 @@
       "name": "the royal court of Ujjain",
       "prompt": "Place reference with no people: the royal court hall of Ujjain in early morning light, rich enough to hold the eye. Slender carved pillars inlaid with flowers recede into a deep colonnade; long golden shafts of sunlight cross a polished marble floor with cool shadows between them. A painted ceiling with a great lotus dome. Right of centre, a gold throne with lion legs, a peacock-motif backrest and a fringed canopy on three steps, two tall feather fans and incense burners beside it. Silk hangings, brass lamps and marigold garlands at the arches; on the left a garden with a lotus pool, fountain, peacocks, flowering trees and a distant temple spire; on the right a dark treasury doorway with a heavy carved door. The open floor and patterned carpet before the throne stay clear. Write only the name \"Court of Ujjain\" in small plain letters at the top."
     }
+  },
+  "extras": {
+    "cover": {
+      "title": "Opening page: the painting behind the pothi",
+      "key": "shared/cover",
+      "characters": [
+        "vikram",
+        "betal"
+      ],
+      "places": [
+        "cremation-ground"
+      ],
+      "place": "cover",
+      "canvas": "Paint edge to edge on a wide landscape canvas of 1536 x 1024 pixels. It will be cropped to 16 : 9, so keep everything important away from the top and bottom tenth. No border, no frame, no blank paper margin.",
+      "prompt": "A grand, richly detailed night scene that opens a book of ghost stories. All figures, trees and fires stay in the left half. King Vikram, in his night clothes, stands in the lower left with one hand on his sword hilt, looking up without fear. Above him the spirit Betal hangs upside down by his bent knees from the one long low branch of a great twisted shinshapa tree, arms folded, long hair streaming down, looking straight at the viewer with a thin knowing smile. Nothing is around Betal's neck. Behind them stretches the cremation ground: burning pyres, smoke curling up in ornamental scrolls, an owl, jackals' glowing eyes, and far off the lamplit domes of Ujjain across the river. Dense Indian miniature detail: patterned leaves, flowering creepers, gold-touched stars. The right half is a calm deep indigo sky with only faint smoke and a few tiny stars, darkening toward the right edge, left empty for words and a book to be placed over it.",
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "figures or bright objects in the right half"
+      ]
+    },
+    "pothi-front": {
+      "title": "The closed pothi: its painted top board",
+      "key": "pothi/front",
+      "characters": [],
+      "places": [],
+      "place": "front",
+      "canvas": "A landscape canvas of 1536 x 1024 pixels. Centred on it, one wide rectangular wooden book board, a little more than twice as wide as it is tall, seen exactly from the front with perfectly straight edges and no perspective. Around the board is only a flat, plain pure white background.",
+      "prompt": "The hand-painted wooden top cover of an ancient Indian pothi manuscript, in deep red lacquer with real gold leaf, maximalist Indian ornament: a broad outer border of lotus petals and flowering creepers with small peacocks and parrots, a second inner border of gold beads and jewel-like flowers, an ornate lotus medallion near each short end with a thick saffron binding cord passing from top to bottom through it. The centre is one large, plain, dark red panel framed by a cusped arch outline, completely empty, taking up the middle half of the width and the middle half of the height, where a title will be added later. Worn edges, fine cracks in the lacquer, soft warm lamplight from the lower left, so it looks like a real old object.",
+      "allow": ["borders or frames"],
+      "avoid": [
+        "any figure of a person or deity",
+        "anything inside the central panel",
+        "a drop shadow outside the board",
+        "a table or other surface"
+      ]
+    },
+    "pothi-back": {
+      "title": "The back of a pothi leaf, seen as pages turn",
+      "key": "pothi/back",
+      "characters": [],
+      "places": [],
+      "place": "back",
+      "canvas": "Paint edge to edge on a landscape canvas of 1536 x 1024 pixels. It will be cropped to a wide strip a little more than twice as wide as tall, so keep the outer border and the whole design inside the middle two thirds of the height; above and below that strip, continue plain deep red.",
+      "prompt": "The decorated back of a leaf from an Indian manuscript, flat and seen exactly from the front, maximalist Indian ornament: a broad border of lotus petals, vines and gold beads, a large many-petalled lotus mandala in the exact centre, a smaller medallion on each side, and between them a dense repeating pattern of small flowering motifs with two peacocks facing the centre. Deep red ground with gold, saffron, indigo and green. Perfectly symmetrical.",
+      "allow": ["borders or frames"],
+      "avoid": [
+        "any figure of a person or deity",
+        "perspective",
+        "a background around the leaf"
+      ]
+    }
   }
 }

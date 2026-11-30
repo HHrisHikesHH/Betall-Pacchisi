@@ -1,4 +1,4 @@
-import { buildMovePrompt, buildRefPrompt } from './prompts';
+import { buildMovePrompt, buildRefPrompt, buildScenePrompt } from './prompts';
 import type { ArtNotes } from './scenes';
 import type { Scene } from './types';
 
@@ -7,6 +7,8 @@ import type { Scene } from './types';
  * Generated: node scripts/prompt-pack.mjs --write
  */
 export const PACK_STORIES = ['katha-ka-aarambh'];
+/** Shared scenes the frame does not use, still to be painted. */
+export const PACK_SHARED = ['shared/riddle', 'shared/verdict', 'shared/betal-argues'];
 
 const HOW = 'New ChatGPT chat, GitHub app off. Attach the images the prompt lists, then copy the whole block (copy button, top right) and paste it.';
 
@@ -23,18 +25,24 @@ function page(title: string, saveAs: string, prompt: string, moves: string[] = [
   ].join('\n\n') + '\n';
 }
 
-/** File name → content. Reference sheets, then the scenes of PACK_STORIES (shared scenes once). */
+/** File name → content. Reference sheets, the scenes of PACK_STORIES and PACK_SHARED, then the extras. */
 export function buildPack(art: ArtNotes, scenes: Record<string, Scene[]>): Record<string, string> {
   const files: Record<string, string> = {};
   for (const id of Object.keys(art.refs)) {
     files[`ref-${id}.md`] = page(`Reference sheet: ${id}`, `${id}.png`, buildRefPrompt(art, id));
   }
-  for (const slug of PACK_STORIES) {
-    for (const scene of scenes[slug] ?? []) {
-      const name = scene.key.replace('/', '--');
-      const moves = scene.moves.map(buildMovePrompt).filter((m): m is string => Boolean(m));
-      files[`${name}.md`] = page(`Scene: ${scene.key}`, `${scene.key.split('/')[1]}.png`, scene.fullPrompt, moves);
-    }
+  const all = Object.values(scenes).flat();
+  const wanted = [
+    ...PACK_STORIES.flatMap((slug) => scenes[slug] ?? []),
+    ...PACK_SHARED.flatMap((key) => all.find((scene) => scene.key === key) ?? []),
+  ];
+  for (const scene of wanted) {
+    const name = scene.key.replace('/', '--');
+    const moves = scene.moves.map(buildMovePrompt).filter((m): m is string => Boolean(m));
+    files[`${name}.md`] = page(`Scene: ${scene.key}`, `${scene.key.split('/')[1]}.png`, scene.fullPrompt, moves);
+  }
+  for (const [id, extra] of Object.entries(art.extras ?? {})) {
+    files[`${id}.md`] = page(extra.title, `${id}.png`, buildScenePrompt(art, extra));
   }
   return files;
 }

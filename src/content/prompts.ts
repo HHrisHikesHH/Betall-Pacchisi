@@ -11,6 +11,10 @@ export interface PromptParts {
   places: string[];
   prompt: string;
   avoid: string[];
+  /** Replaces the story pictures' canvas rule. */
+  canvas?: string;
+  /** Items of the general exclusions that this picture is meant to have. */
+  allow?: string[];
 }
 
 const ATTACH = 'Attach these images to the chat, in this order:';
@@ -46,11 +50,11 @@ export function buildScenePrompt(art: ArtNotes, parts: PromptParts): string {
   return [
     images.length ? [ATTACH, ...images].join('\n') : '',
     art.style,
-    art.canvas,
+    parts.canvas ?? art.canvas,
     ...unsheeted,
     `Scene: ${parts.prompt}`,
     art.dress,
-    doNotInclude([...art.exclude, art.noText, ...parts.avoid]),
+    doNotInclude([...art.exclude.filter((item) => !parts.allow?.includes(item)), art.noText, ...parts.avoid]),
   ]
     .filter(Boolean)
     .join('\n\n');

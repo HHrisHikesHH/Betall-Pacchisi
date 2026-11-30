@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import type { Scene } from '../content';
-import { pothiUi } from '../i18n/hi';
 import { AnimatedPainting } from './AnimatedPainting';
 import { imageFor } from './images';
 
@@ -14,7 +13,6 @@ export function SceneArt({ scene, review, decorative = false }: { scene?: Scene;
     return (
       <>
         <AnimatedPainting sceneKey={scene.key} src={src} alt={decorative ? '' : scene.alt} still={decorative} />
-        <p className="pothi-credit">{pothiUi.aiCredit}</p>
         {review && !decorative && <Notes scene={scene} overImage />}
       </>
     );

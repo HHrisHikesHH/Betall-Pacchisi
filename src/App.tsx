@@ -5,6 +5,7 @@ import { ui } from './i18n/hi';
 import { CollectionPage } from './pages/CollectionPage';
 import { HomePage } from './pages/HomePage';
 import { NotFoundPage } from './pages/NotFoundPage';
+import { Shell } from './pothi/Shell';
 import { ReadingProvider } from './reader/ReadingContext';
 
 const StoryPage = lazy(() => import('./pages/StoryPage'));
@@ -18,12 +19,20 @@ export function App({ collection = defaultCollection, stories = defaultStories }
   return (
     <ReadingProvider>
       <Routes>
-        <Route index element={<HomePage collection={collection} stories={stories} />} />
+        <Route index element={<HomePage collection={collection} />} />
         <Route path="kathaen" element={<CollectionPage collection={collection} stories={stories} />} />
         <Route
           path="kathaen/:slug"
           element={
-            <Suspense fallback={<p role="status">{ui.loading}</p>}>
+            <Suspense
+              fallback={
+                <Shell>
+                  <p className="pothi-loading" role="status">
+                    {ui.loading}
+                  </p>
+                </Shell>
+              }
+            >
               <StoryPage stories={stories} collectionTitle={collection.title} />
             </Suspense>
           }
