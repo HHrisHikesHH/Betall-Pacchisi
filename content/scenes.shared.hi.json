@@ -2,7 +2,7 @@
   "shinshapa-tree": {
     "mood": "night",
     "alt": "रात में शीशम का टेढ़ा पेड़, डाल से लटकी एक आकृति",
-    "prompt": "The twisted shinshapa tree in the moonless cremation ground. From its long low branch the grey corpse of a hanged man hangs by a rope, turning slowly in the wind, fully visible against the dark sky, with the rope and feet clear of the leaves. King Vikram, in his night clothes, stands below, looking up. The night is truly frightening.",
+    "prompt": "The twisted shinshapa tree in the moonless cremation ground. From its long low branch the grey corpse of a hanged man hangs by a rope, turning slowly in the wind, fully visible against the dark sky, with the rope and feet clear of the leaves. King Vikram, in his night clothes, stands below, looking up. The night is truly frightening. No moon: the only light is low orange firelight in a near-black night, fading quickly into darkness; every figure's face and outline catch the firelight so they read clearly on a small phone screen.",
     "characters": [
       "vikram",
       "betal"
@@ -33,7 +33,7 @@
   "night-walk": {
     "mood": "night",
     "alt": "कंधे पर बेताल को लादे श्मशान से गुज़रते राजा विक्रम",
-    "prompt": "King Vikram, in his night clothes, walks through the cremation ground carrying Betal over his right shoulder, Betal's head close to the king's ear. Small fires burn far off under a dark swirling sky. The night is truly frightening.",
+    "prompt": "King Vikram, in his night clothes, walks through the cremation ground carrying Betal over his right shoulder, Betal's head close to the king's ear. Small fires burn far off under a dark swirling sky. The night is truly frightening. No moon: the only light is low orange firelight in a near-black night, fading quickly into darkness; every figure's face and outline catch the firelight so they read clearly on a small phone screen.",
     "characters": [
       "vikram",
       "betal"
@@ -87,7 +87,7 @@
   "verdict": {
     "mood": "night",
     "alt": "चलते हुए फ़ैसला सुनाते राजा विक्रम",
-    "prompt": "King Vikram, in his night clothes, walks and speaks with calm certainty, one hand raised as he reasons; Betal, over his shoulder, listens. A single pyre glows behind them. The night is truly frightening.",
+    "prompt": "King Vikram, in his night clothes, walks and speaks with calm certainty, one hand raised as he reasons; Betal, over his shoulder, listens. A single pyre glows behind them. The night is truly frightening. No moon: the only light is low orange firelight in a near-black night, fading quickly into darkness; every figure's face and outline catch the firelight so they read clearly on a small phone screen.",
     "characters": [
       "vikram",
       "betal"
@@ -137,7 +137,7 @@
   "flight": {
     "mood": "night",
     "alt": "हवा में उड़कर शीशम की ओर लौटता बेताल",
-    "prompt": "Betal flies back through the night sky toward the distant shinshapa tree, laughing, his pale cloth streaming. Below, King Vikram, in his night clothes, turns, his shoulder suddenly empty. The night is truly frightening.",
+    "prompt": "Betal flies back through the night sky toward the distant shinshapa tree, laughing, his pale cloth streaming. Below, King Vikram, in his night clothes, turns, his shoulder suddenly empty. The night is truly frightening. No moon: the only light is low orange firelight in a near-black night, fading quickly into darkness; every figure's face and outline catch the firelight so they read clearly on a small phone screen.",
     "characters": [
       "vikram",
       "betal"

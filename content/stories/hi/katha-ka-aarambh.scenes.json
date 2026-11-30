@@ -134,7 +134,7 @@
       "id": "cremation-ground",
       "mood": "night",
       "alt": "आधी रात के श्मशान में तलवार की मूठ थामे अकेले राजा",
-      "prompt": "Midnight at the cremation ground: pyres smoulder and flare, shrouded bodies burning on some of them, flames throwing long shadows that stretch and shrink; skulls and bones lie in the ash, jackals slink at the edge, an owl perches on the dead tree, clear against the sky. King Vikram, in his night clothes, walks in alone, his hand tight on his sword hilt. The night is truly frightening.",
+      "prompt": "Midnight at the cremation ground: pyres smoulder and flare, shrouded bodies burning on some of them, flames throwing long shadows that stretch and shrink; skulls and bones lie in the ash, jackals slink at the edge, an owl perches on the dead tree, clear against the sky. King Vikram, in his night clothes, walks in alone, his hand tight on his sword hilt. The night is truly frightening. No moon: the only light is low orange firelight in a near-black night, fading quickly into darkness; every figure's face and outline catch the firelight so they read clearly on a small phone screen.",
       "characters": [
         "vikram"
       ],
@@ -165,7 +165,7 @@
       "id": "banyan-circle",
       "mood": "fire",
       "alt": "बरगद के नीचे आग की रोशनी में घेरे बनाता क्षान्तिशील",
-      "prompt": "Under the immense banyan at the edge of the cremation ground, by a small fire, Kshantishil crouches and draws exact lines and circles on the ground with a stick, not looking up. King Vikram, in his night clothes, arrives out of the darkness. The night is truly frightening.",
+      "prompt": "Under the immense banyan at the edge of the cremation ground, by a small fire, Kshantishil crouches and draws exact lines and circles on the ground with a stick, not looking up. King Vikram, in his night clothes, arrives out of the darkness. The night is truly frightening. No moon: the only light is low orange firelight in a near-black night, fading quickly into darkness; every figure's face and outline catch the firelight so they read clearly on a small phone screen.",
       "characters": [
         "vikram",
         "kshantishil"

@@ -51,7 +51,7 @@
     "cremation-ground": {
       "kind": "place",
       "name": "the cremation ground of Ujjain",
-      "prompt": "Place reference with no people: a vast cremation ground outside Ujjain on a moonless night. On the left a twisted shinshapa tree with one long low branch; on the right an immense banyan with hanging roots; between them low stone pyre platforms, some still burning with shrouded bodies on them, skulls and bones in the scattered ash, a dead tree with an owl, a far line of dark trees under a swirling night sky. The place is truly frightening. Write only the name \"Cremation ground\" in small plain letters at the top."
+      "prompt": "Place reference with no people: a vast cremation ground outside Ujjain on a moonless night. On the left a twisted shinshapa tree with one long low branch; on the right an immense banyan with hanging roots; between them low stone pyre platforms, some still burning with shrouded bodies on them, skulls and bones in the scattered ash, a dead tree with an owl, a far line of dark trees under a swirling night sky. There is no moon: the only light is the low orange glow of the pyres, fading quickly into near-black, with long shadows. The banyan is a near-black mass with faint firelit edges, the shinshapa tree is almost bare with claw-like branches, jackal eyes glint at the treeline and the owl's eyes glow. The place is truly frightening. Write only the name \"Cremation ground\" in small plain letters at the top."
     },
     "ujjain-court": {
       "kind": "place",

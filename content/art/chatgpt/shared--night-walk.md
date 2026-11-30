@@ -17,7 +17,7 @@ Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink
 
 Paint edge to edge on a landscape canvas of about 1.4 : 1 (for example 1400 x 1000 pixels). The painting fills the whole canvas: no border, no frame, no blank paper margin. Keep faces and the main action inside the central 90 percent. The picture will be animated in parts, so keep each thing that will move (heads, hands, hanging figures, flames, cloth) drawn clearly and kept apart from the figures around it, not overlapping them.
 
-Scene: King Vikram, in his night clothes, walks through the cremation ground carrying Betal over his right shoulder, Betal's head close to the king's ear. Small fires burn far off under a dark swirling sky. The night is truly frightening.
+Scene: King Vikram, in his night clothes, walks through the cremation ground carrying Betal over his right shoulder, Betal's head close to the king's ear. Small fires burn far off under a dark swirling sky. The night is truly frightening. No moon: the only light is low orange firelight in a near-black night, fading quickly into darkness; every figure's face and outline catch the firelight so they read clearly on a small phone screen.
 
 Everyone is fully clothed in opaque period cloth. Women's saris, odhnis and skirts cover the chest, shoulders and midriff. A man may be bare-shouldered in a dhoti, with a plain chest and nothing across it. All adults look clearly adult.
 
