@@ -207,6 +207,9 @@ The user's request in chat, 2026-11-25 17:08 IST: "i think we need to fix the st
 | D-096 | **The pothi reader replaces the old design** at the home page for all stories, so shortcomings show before launch; the old design is removed. *The user's answer:* asked 2026-11-28 00:18 IST; "go" 00:29 IST. | APPROVED |
 | D-097 | **Stories highlight what the reader must notice** (user, chat 2026-11-28 08:52 IST: highlight important characters, places, Betal's speech and twists; "even fonts must have character"; marking may be done by a smaller model; applies to the next stories too). Inline marks in the story body: `{b|…}` Betal's voice (own face and ink), `{k|…}` first mention of a key character, place or object (at most 6 per tale), `{t|…}` a turning sentence (2–4 per tale). *Coordinator's choices, open to change:* the mark syntax, the limits, and the styles (Kalam in indigo for Betal, the title face in vermilion for names, a saffron wash for turns). Marks never change a letter of the text: a mechanical check compares the text without marks with the approved text. | APPROVED |
 | D-098 | **Sudden scares are allowed** (user, chat 2026-11-30 17:54 IST). A scene may startle the reader, for example the corpse's eyes snapping open, as well as use slow, creeping motion. *The user's answer:* "1) scares yes" (to "Sudden scares, or slow creepy motion only?"). | APPROVED |
+| D-099 | **One AI notice, not one per picture** (user, chat 2026-12-01 02:43 IST: announcing it on every image distracts; where the pothi is shown, say it in small type at the bottom right corner). The opening page carries the notice; story pages carry none. *Coordinator's reading, open to change:* "where the pothi is shown" is the opening page with the closed pothi. | APPROVED |
+| D-100 | **A noticeable, richly ornamented pothi border and leaf back** (user, chat 2026-12-01 02:43 IST: the border is very subtle; make it noticeable, in the spirit of Indian maximalism; the back of the pothi also gets Indian design, possibly generated). Changes D-066's "thin border"; the rest of D-066 stands. *Coordinator's choices, open to change:* which border (the open leaf), its drawing and widths; a painted board and leaf back replace the drawn ones when their files exist. | APPROVED |
+| D-101 | **The opening page no longer counts what the pothi holds** (user, chat 2026-12-01 02:43 IST: remove the line "कथामुख और ३ कथाएँ हर कथा १८–१९ मिनट"). | APPROVED |
 
 ## Recorded user preferences
 
@@ -263,6 +266,7 @@ None yet.
 | PREF-001, text on the left with one or two illustrations on the right (a recorded preference, not a decision) | D-066 (2026-11-25) | Displaced on all screens (the user's choice A). The preference is kept as a record. |
 | D-008, D-074 (occasional direct address; grandpa idea parked) | D-078 (2026-11-27) | The narrator is now Voice A. D-007 is amended, not superseded. |
 | D-019, D-042, D-046; hash parts of D-047 and D-052 | D-080, D-083 (2026-11-27) | Lean workflow; `approved` is the user's approval, recorded by date and commit. |
+| D-066 (thin border only) | D-100 (2026-12-01) | The border is ornamented and clearly visible. |
 | D-088 | D-092 (2026-11-28) | Pictures and sound are planned now; final assets are still made last. |
 
 ## Register corrections
