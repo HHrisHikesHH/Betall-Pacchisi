@@ -1,5 +1,5 @@
 {
-  "style": "Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink outline, flat jewel colours (vermilion, saffron, deep green, lapis blue), touches of gold, patterned architecture and stylised trees and skies, faces in profile with almond eyes that carry clear emotion. Darkness as the story needs it (D-068): night and cremation-ground scenes are truly frightening, and corpses, burning pyres, bones, skulls and blood are shown plainly in the miniature manner when the scene calls for them.",
+  "style": "Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink outline, flat jewel colours (vermilion, saffron, deep green, lapis blue), touches of gold, patterned architecture and stylised trees and skies, faces in profile with almond eyes that carry clear emotion.",
   "canvas": "Paint edge to edge on a landscape canvas of about 1.4 : 1 (for example 1400 x 1000 pixels). The painting fills the whole canvas: no border, no frame, no blank paper margin. Keep faces and the main action inside the central 90 percent. The picture will be animated in parts, so keep each thing that will move (heads, hands, hanging figures, flames, cloth) drawn clearly and kept apart from the figures around it, not overlapping them.",
   "dress": "Everyone is fully clothed in opaque period cloth. Women's saris, odhnis and skirts cover the chest, shoulders and midriff. A man may be bare-shouldered in a dhoti, with a plain chest and nothing across it. All adults look clearly adult.",
   "exclude": [
@@ -51,7 +51,7 @@
     "cremation-ground": {
       "kind": "place",
       "name": "the cremation ground of Ujjain",
-      "prompt": "Place reference with no people: a vast cremation ground outside Ujjain on a moonless night. On the left a twisted shinshapa tree with one long low branch; on the right an immense banyan with hanging roots; between them low stone pyre platforms, some still burning with shrouded bodies on them, skulls and bones in the scattered ash, a dead tree with an owl, a far line of dark trees under a swirling night sky. Write only the name \"Cremation ground\" in small plain letters at the top."
+      "prompt": "Place reference with no people: a vast cremation ground outside Ujjain on a moonless night. On the left a twisted shinshapa tree with one long low branch; on the right an immense banyan with hanging roots; between them low stone pyre platforms, some still burning with shrouded bodies on them, skulls and bones in the scattered ash, a dead tree with an owl, a far line of dark trees under a swirling night sky. The place is truly frightening. Write only the name \"Cremation ground\" in small plain letters at the top."
     },
     "ujjain-court": {
       "kind": "place",
