@@ -5,7 +5,7 @@
 // Also lists each scene's planned motion with its ChatGPT edit prompts (src/content/prompts.ts buildMovePrompt).
 // Usage: node scripts/prompt-pack.mjs <story slug | shared> [--refs] > pack.md   ("shared": every shared scene)
 //   --refs  also print every reference sheet prompt (make those first: style, then the others)
-//        node scripts/prompt-pack.mjs --write   regenerates content/art/chatgpt/ (files ChatGPT reads from the repo)
+//        node scripts/prompt-pack.mjs --write   regenerates content/art/chatgpt/ (one copy-and-paste file per picture)
 import { existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { createServer } from 'vite';
 
