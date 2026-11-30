@@ -112,7 +112,8 @@
       "id": "waning-moon",
       "mood": "night",
       "alt": "घटते चाँद के नीचे छत पर अकेले टहलते राजा",
-      "prompt": "Night on a palace terrace in Ujjain under a thin waning crescent moon. King Vikram, in his night clothes, walks alone along the parapet, restless; the sleeping city lies below.",
+      "prompt": "Late night on a high palace terrace in Ujjain under a thin waning crescent moon. A low carved parapet runs straight across the terrace. King Vikram, in his plain indigo night clothes and indigo turban (the first three figures on his sheet; no crown, no red robes), a few grey hairs at his temple, walks alone on the terrace floor just behind the parapet, never on top of it, shown full length in profile, restless, one hand behind his back, looking up at the moon. The moon hangs in open sky in front of his face. Far below and beyond the parapet the sleeping city lies small and dark: flat roofs, domes and trees, with only two or three tiny lamps. Behind him stands a deep, richly carved palace pavilion, its inside lit warmly by one hanging oil lamp. The night is dark, deep and uneasy, lit only by that lamp, the tiny city lamps and the thin moon; the king is the one clear focal point.",
+      "avoid": ["full moon or half moon", "daylight or sunset sky", "other people", "electric light"],
       "characters": [
         "vikram"
       ],
