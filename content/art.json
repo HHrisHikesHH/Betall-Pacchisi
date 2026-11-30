@@ -67,6 +67,21 @@
       "kind": "place",
       "name": "the royal court of Ujjain",
       "prompt": "Place reference with no people: the royal court hall of Ujjain in early morning light, rich enough to hold the eye. Slender carved pillars inlaid with flowers recede into a deep colonnade; long golden shafts of sunlight cross a polished marble floor with cool shadows between them. A painted ceiling with a great lotus dome. Right of centre, a gold throne with lion legs, a peacock-motif backrest and a fringed canopy on three steps, two tall feather fans and incense burners beside it. Silk hangings, brass lamps and marigold garlands at the arches; on the left a garden with a lotus pool, fountain, peacocks, flowering trees and a distant temple spire; on the right a dark treasury doorway with a heavy carved door. The open floor and patterned carpet before the throne stay clear. Write only the name \"Court of Ujjain\" in small plain letters at the top."
+    },
+    "prince": {
+      "kind": "character",
+      "name": "Prince Vajramukut",
+      "prompt": "Character reference sheet on plain aged paper, four full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view, (4) front view disguised as an ascetic's disciple: a plain undyed shoulder cloth and lower cloth, bare feet, no turban, hair tied in a simple knot. Above them a head-and-shoulders close-up in profile. Write only the name \"Vajramukut\" in small plain letters at the top."
+    },
+    "friend": {
+      "kind": "character",
+      "name": "Buddhisharir",
+      "prompt": "Character reference sheet on plain aged paper, four full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) seated cross-legged, (4) front view disguised as an ascetic: a faded ochre cloth wrapped over both shoulders and as a long lower cloth, no turban, hair in a topknot, a false grey beard, a rosary held in one hand. Above them a head-and-shoulders close-up in profile. Write only the name \"Buddhisharir\" in small plain letters at the top."
+    },
+    "padmavati": {
+      "kind": "character",
+      "name": "Padmavati",
+      "prompt": "Character reference sheet on plain aged paper, four full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view, (4) seated, one hand over her heart. Above them a head-and-shoulders close-up in profile. Write only the name \"Padmavati\" in small plain letters at the top."
     }
   },
   "extras": {

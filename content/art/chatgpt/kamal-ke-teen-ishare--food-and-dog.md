@@ -1,0 +1,24 @@
+# Scene: kamal-ke-teen-ishare/food-and-dog
+
+Save the kept picture as `food-and-dog.png`.
+
+New ChatGPT chat, GitHub app off. Attach the images the prompt lists, then copy the whole block (copy button, top right) and paste it.
+
+## Prompt
+
+```text
+Attach these images to the chat, in this order:
+Image 1: style.webp, style reference only. Copy its painting style, line, palette and paper; ignore its people, setting and layout.
+Image 2: prince.webp, character sheet for Prince Vajramukut. Keep the face, build, skin tone and clothes exactly as on the sheet; ignore its layout and name label.
+Image 3: friend.webp, character sheet for Buddhisharir. Keep the face, build, skin tone and clothes exactly as on the sheet; ignore its layout and name label.
+
+Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink outline, flat jewel colours (vermilion, saffron, deep green, lapis blue), touches of gold, patterned architecture and stylised trees and skies, faces in profile with almond eyes that carry clear emotion.
+
+Paint edge to edge on a landscape canvas of about 1.4 : 1 (for example 1400 x 1000 pixels). The painting fills the whole canvas: no border, no frame, no blank paper margin. Keep faces and the main action inside the central 90 percent. The picture will be animated in parts, so keep each thing that will move (heads, hands, hanging figures, flames, cloth) drawn clearly and kept apart from the figures around it, not overlapping them.
+
+Scene: Morning in the small mud-plastered courtyard of the old woman's house. On a cloth lies a brass tray heaped with sweets and folded betel leaves. Buddhisharir crouches beside it, holding one sweet out toward a thin stray dog, his face cold and measuring; Prince Vajramukut stands behind him, uneasy, one hand half raised. The dog is alive and sniffing at the sweet.
+
+Everyone is fully clothed in opaque period cloth. Women's saris, odhnis and skirts cover the chest, shoulders and midriff. A man may be bare-shouldered in a dhoti, with a plain chest and nothing across it. All adults look clearly adult.
+
+Do not include: nudity, see-through, sheer or wet-clinging cloth, cleavage, any thread, cord or sash across a bare chest, forehead marks, caste or sect symbols, halos, borders or frames, modern objects, photorealism or 3D rendering, text, lettering, numbers or signatures, a dead or suffering animal.
+```
