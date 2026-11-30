@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+"""Fits the pictures that are not story pages.
+
+Usage:  python3 scripts/place-art.py <painting file> cover|front|back
+  cover  content/images/shared/cover.webp, 1920 x 1080 (cropped evenly)
+  front  content/images/pothi/front.webp: the flat margin around the board is trimmed off, 1650 px wide
+  back   content/images/pothi/back.webp, 1860 x 845 (cropped evenly)
+Needs Pillow.
+"""
+import sys
+from pathlib import Path
+
+from PIL import Image, ImageChops
+
+ROOT = Path(__file__).resolve().parent.parent
+TARGETS = {'cover': ('shared/cover', (1920, 1080)), 'front': ('pothi/front', None), 'back': ('pothi/back', (1860, 845))}
+
+
+def cover(image, size):
+    scale = max(size[0] / image.width, size[1] / image.height)
+    image = image.resize((round(image.width * scale), round(image.height * scale)), Image.LANCZOS)
+    left = (image.width - size[0]) // 2
+    top = (image.height - size[1]) // 2
+    return image.crop((left, top, left + size[0], top + size[1]))
+
+
+def trim(image, tolerance=24):
+    """Cuts away the margin that matches the top-left pixel."""
+    flat = Image.new('RGB', image.size, image.getpixel((0, 0)))
+    differs = ImageChops.difference(image, flat).convert('L').point(lambda v: 255 if v > tolerance else 0)
+    box = differs.getbbox()
+    if not box:
+        sys.exit('The picture is one flat colour.')
+    return image.crop(box)
+
+
+def main():
+    if len(sys.argv) != 3 or sys.argv[2] not in TARGETS:
+        sys.exit(__doc__)
+    source, kind = Path(sys.argv[1]).expanduser(), sys.argv[2]
+    key, size = TARGETS[kind]
+    image = Image.open(source).convert('RGB')
+    if size:
+        image = cover(image, size)
+    else:
+        image = trim(image)
+        image = image.resize((1650, round(image.height * 1650 / image.width)), Image.LANCZOS)
+        ratio = image.width / image.height
+        if not 1.8 <= ratio <= 2.6:
+            print(f'Warning: the board is {ratio:.2f} : 1; the design expects about 2.2 : 1. Check the trim.')
+    target = ROOT / 'content' / 'images' / f'{key}.webp'
+    target.parent.mkdir(parents=True, exist_ok=True)
+    image.save(target, 'WEBP', quality=86)
+    print(f'{target.relative_to(ROOT)}  {image.size}  ({target.stat().st_size // 1024} KB)')
+
+
+if __name__ == '__main__':
+    main()

@@ -31,3 +31,11 @@ Check the picture (faces and clothes match the sheets, everyone opaquely clothed
 | 15 | `shared--shinshapa-tree.md` | style, vikram, betal, cremation-ground |
 | 16 | `shared--night-walk.md` | style, vikram, betal, cremation-ground |
 | 17 | `shared--flight.md` | style, vikram, betal, cremation-ground |
+| 18 | `shared--riddle.md` | style, vikram, betal |
+| 19 | `shared--verdict.md` | style, vikram, betal, cremation-ground |
+| 20 | `shared--betal-argues.md` | style, vikram, betal |
+| 21 | `cover.md` | style, vikram, betal, cremation-ground |
+| 22 | `pothi-front.md` | style |
+| 23 | `pothi-back.md` | style |
+
+Rows 21 to 23 are wanted first: they change the opening page and the page turn. Row 22 is placed by trimming the white around the board, so keep that background plain.
