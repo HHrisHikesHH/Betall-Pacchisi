@@ -2,6 +2,7 @@
 // Prints the ChatGPT prompts for one story (and any reference sheets it still needs) as Markdown, built by the
 // same code as the in-app "Copy full prompt" (src/content/prompts.ts). One new ChatGPT chat per picture.
 //
+// Also lists each scene's planned motion with its ChatGPT edit prompts (src/content/prompts.ts buildMovePrompt).
 // Usage: node scripts/prompt-pack.mjs <story slug | shared> [--refs] > pack.md   ("shared": every shared scene)
 //   --refs  also print every reference sheet prompt (make those first: style, then the others)
 import { existsSync } from 'node:fs';
@@ -15,7 +16,7 @@ if (!slug) {
 const server = await createServer({ server: { middlewareMode: true }, appType: 'custom', logLevel: 'error' });
 try {
   const { scenes } = await server.ssrLoadModule('/src/content/index.ts');
-  const { buildRefPrompt } = await server.ssrLoadModule('/src/content/prompts.ts');
+  const { buildRefPrompt, buildMovePrompt } = await server.ssrLoadModule('/src/content/prompts.ts');
   const art = (await server.ssrLoadModule('/content/art.json')).default;
   const list = slug === 'shared' ? Object.values(scenes).flat().filter((s) => s.key.startsWith('shared/')) : scenes[slug];
   if (!list) throw new Error(`No scenes for "${slug}"`);
@@ -35,6 +36,15 @@ try {
     seen.add(scene.key);
     const done = has(`content/images/${scene.key}`) ? ' (has a picture)' : '';
     out.push(`### ${scene.key}${done}`, '', `Hindi alt: ${scene.alt}`, '', '```text', scene.fullPrompt, '```', '');
+    if (scene.moves.length) {
+      out.push('**Motion plan** (after the base image is kept):', '');
+      for (const move of scene.moves) {
+        const edit = buildMovePrompt(move);
+        out.push(`- ${move.how}: ${move.what}`);
+        if (edit) out.push('', '  ```text', `  ${edit}`, '  ```', '');
+      }
+      out.push('');
+    }
   }
   process.stdout.write(out.join('\n'));
 } finally {
