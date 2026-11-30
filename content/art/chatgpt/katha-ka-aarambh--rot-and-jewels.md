@@ -15,7 +15,7 @@ Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink
 
 Paint edge to edge on a landscape canvas of about 1.4 : 1 (for example 1400 x 1000 pixels). The painting fills the whole canvas: no border, no frame, no blank paper margin. Keep faces and the main action inside the central 90 percent. The picture will be animated in parts, so keep each thing that will move (heads, hands, hanging figures, flames, cloth) drawn clearly and kept apart from the figures around it, not overlapping them.
 
-Scene: The long-locked storeroom, just opened, by lamplight: a deep heap of black rotted fruit with white mould and crawling with insects, and gems glittering wherever the trembling lamp reaches. The treasurer holds the lamp high; King Vikram, in his day robes, stands still in the doorway.
+Scene: The long-locked storeroom, just opened, by lamplight: a deep heap of black rotted fruit with white mould and crawling with insects, and gems glittering wherever the trembling lamp reaches. The treasurer holds the lamp high; King Vikram, in his day court robes (the fourth figure on his sheet: vermilion-and-gold robes, pearl strings and gold crown; not the indigo night clothes), stands still in the doorway.
 
 Everyone is fully clothed in opaque period cloth. Women's saris, odhnis and skirts cover the chest, shoulders and midriff. A man may be bare-shouldered in a dhoti, with a plain chest and nothing across it. All adults look clearly adult.
 
