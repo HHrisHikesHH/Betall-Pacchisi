@@ -9,7 +9,7 @@
       "id": "roof-in-moonlight",
       "mood": "night",
       "alt": "वाराणसी में चाँदनी छत पर सोए हरिस्वामी और लावण्यवती, नीचे गंगा पर चाँद की लकीर",
-      "prompt": "A flat whitewashed rooftop in Varanasi on a bright moonlit night, a low parapet with patterned brickwork; beyond it temple spires, ghats and the Ganga with a long trembling streak of moonlight. On two separate mats a young husband and wife sleep peacefully, fully clothed, a little apart. Harisvami: a slender young brahmin man of about twenty-five with a short dark beard, hair tied back, a plain white dhoti and a pale saffron shawl; no forehead mark and no thread. Lavanyavati: an adult young woman of great beauty, long black braid, a deep blue sari with a gold border that covers her fully. A large full moon high in a deep blue sky with gold-touched stars.",
+      "prompt": "A flat whitewashed rooftop in Varanasi on a bright moonlit night, a low parapet of patterned brickwork; beyond it temple spires, ghats and the Ganga with a long trembling streak of moonlight. On two separate mats Harisvami, as at home on his sheet, and Lavanyavati sleep peacefully, fully clothed, a little apart. A large full moon in a deep blue sky with gold-touched stars.",
       "ambience": "river",
       "music": "bansuri",
       "accent": "none",
@@ -19,7 +19,10 @@
           "what": "the moonlight streak on the river shimmering"
         }
       ],
-      "characters": [],
+      "characters": [
+        "harisvami",
+        "lavanyavati"
+      ],
       "avoid": [
         "any rope or cord around anyone's neck"
       ]
@@ -29,7 +32,7 @@
       "id": "carried-off",
       "mood": "night",
       "alt": "सोई हुई लावण्यवती को उठाकर चाँदनी आसमान में उड़ता विद्याधर मदनवेग",
-      "prompt": "The same moonlit Varanasi rooftop seen from above and to the side: the sky prince rises into the night air holding the sleeping young woman in his arms, her eyes closed, her sari fully covering her and its end trailing; below, on the roof, the husband sleeps on alone beside an empty mat. Madanavega: a young Vidyadhara prince of the sky, adult, slim and fine-featured, a jewelled crown, a long fluttering pale-green scarf and a white-flower garland, flying without wings. Lavanyavati: an adult young woman of great beauty, long black braid, a deep blue sari with a gold border that covers her fully. Harisvami: a slender young brahmin man of about twenty-five with a short dark beard, hair tied back, a plain white dhoti and a pale saffron shawl; no forehead mark and no thread. Silent and uncanny, nothing violent shown.",
+      "prompt": "The last attached image is the kept roof-in-moonlight painting: take from it only the rooftop, the city, the river and the sky; do not copy its pose or layout. Seen from above and to the side: Madanavega, a young adult prince of the sky, slim and fine-featured, with a jewelled crown, a fully covering gold tunic, a long fluttering pale-green scarf and a white flower garland, flying without wings, rises into the night holding the sleeping Lavanyavati in his arms, her eyes closed, her sari covering her fully and its end trailing. On the roof below Harisvami, as at home on his sheet, sleeps on beside an empty mat. Silent and uncanny.",
       "ambience": "silence",
       "music": "damru",
       "accent": "none",
@@ -41,9 +44,14 @@
           "change": "the scarf and the sari end"
         }
       ],
-      "characters": [],
+      "characters": [
+        "harisvami",
+        "lavanyavati"
+      ],
       "avoid": [
-        "any rope or cord around anyone's neck"
+        "any rope or cord around anyone's neck",
+        "struggle or violence",
+        "wings"
       ]
     },
     {
@@ -51,14 +59,17 @@
       "id": "empty-mat",
       "mood": "night",
       "alt": "चाँदनी में ख़ाली चटाई के पास अकेला खड़ा, चारों ओर देखता हरिस्वामी",
-      "prompt": "The moonlit rooftop: the young husband stands alone in the middle of the roof beside the empty mat, well away from the parapet, turning to look around him at the top of the stair, one hand raised as if calling a name; the sky above is empty and very wide. Harisvami: a slender young brahmin man of about twenty-five with a short dark beard, hair tied back, a plain white dhoti and a pale saffron shawl; no forehead mark and no thread.",
+      "prompt": "The last attached image is the kept roof-in-moonlight painting: take from it only the rooftop, the city, the river and the sky; do not copy its pose or layout. Harisvami, as at home on his sheet, stands alone in the middle of the roof beside the empty mat, well away from the parapet, turning toward the head of the stair, one hand raised as if calling a name. The sky above is empty and very wide.",
       "ambience": "night",
       "music": "grief-string",
       "accent": "none",
-      "characters": [],
+      "characters": [
+        "harisvami"
+      ],
       "avoid": [
         "any rope or cord around anyone's neck",
-        "anyone near, leaning over or standing on the parapet"
+        "anyone near, leaning over or standing on the parapet",
+        "Lavanyavati"
       ]
     },
     {
@@ -66,14 +77,18 @@
       "id": "pilgrim-in-the-heat",
       "mood": "day",
       "alt": "तपती दोपहर में सूखी, फटी धरती पर अकेला चलता धूल-भरा हरिस्वामी",
-      "prompt": "A blazing hot-season noon on a cracked, dry plain: a lone dusty wanderer walks toward a distant village with a few leafless trees, his short shadow huddled under his feet; heat shimmer, a pale white-gold sky, a dry well. Harisvami, now a gaunt wanderer of about twenty-six: sunken cheeks, an untrimmed dark beard, dusty hair, a torn faded white dhoti and a ragged shawl, bare dusty feet, his back still held straight; no forehead mark and no thread.",
+      "prompt": "A blazing hot-season noon on a cracked, dry plain. Harisvami, as the wanderer on his sheet, walks alone toward a distant village with a few leafless trees, his short shadow huddled under his feet; heat shimmer, a pale white-gold sky, a dry well.",
       "ambience": "silence",
       "music": "none",
       "accent": "none",
       "transition": "whoosh-slow",
-      "characters": [],
+      "characters": [
+        "harisvami"
+      ],
       "avoid": [
-        "any rope or cord around anyone's neck"
+        "any rope or cord around anyone's neck",
+        "other people",
+        "water"
       ]
     },
     {
@@ -81,13 +96,17 @@
       "id": "silent-at-the-door",
       "mood": "day",
       "alt": "ब्राह्मण-भोज वाले घर के द्वार पर धूप में चुपचाप खड़ा हरिस्वामी",
-      "prompt": "A village brahmin's house on a feast day: inside the open courtyard rows of seated guests eat from leaf plates; at the doorway outside, in hard sunlight, the gaunt wanderer stands silent with empty hands, not asking. Harisvami, now a gaunt wanderer of about twenty-six: sunken cheeks, an untrimmed dark beard, dusty hair, a torn faded white dhoti and a ragged shawl, bare dusty feet, his back still held straight; no forehead mark and no thread.",
+      "prompt": "A village house on a feast day: in the open courtyard rows of seated guests, each with a shawl over both shoulders, eat from leaf plates. At the doorway outside, in hard sunlight, Harisvami, as the wanderer on his sheet, stands silent with empty hands, not asking.",
       "ambience": "city",
       "music": "none",
       "accent": "none",
-      "characters": [],
+      "characters": [
+        "harisvami"
+      ],
       "avoid": [
-        "any rope or cord around anyone's neck"
+        "any rope or cord around anyone's neck",
+        "begging gestures",
+        "anyone noticing him"
       ]
     },
     {
@@ -95,13 +114,18 @@
       "id": "the-bowl-given",
       "mood": "day",
       "alt": "द्वार पर हरिस्वामी को खीर का कटोरा देती सुनंदा, सामने तालाब की ओर इशारा",
-      "prompt": "The same doorway: the host's wife holds out a brass bowl of rice cooked in milk, glistening with ghee, to the gaunt wanderer, her other hand pointing toward a pond and a great banyan tree across the lane; her face full of pity. Sunanda, the host's wife: a warm-faced woman of about thirty-five, a plain turmeric-yellow sari with a red border covering her fully, its end drawn over her head, glass bangles, a kitchen cloth at her waist. Harisvami, now a gaunt wanderer of about twenty-six: sunken cheeks, an untrimmed dark beard, dusty hair, a torn faded white dhoti and a ragged shawl, bare dusty feet, his back still held straight; no forehead mark and no thread.",
+      "prompt": "The last attached image is the kept silent-at-the-door painting: take from it only the house and its doorway; do not copy its pose or layout. At the door Sunanda holds out a brass bowl of rice cooked in milk, glistening with ghee, to Harisvami, as the wanderer on his sheet, who receives it in both hands. Her other hand points across the lane to a pond and a great banyan tree. Her face is full of pity.",
       "ambience": "city",
       "music": "bansuri",
       "accent": "none",
-      "characters": [],
+      "characters": [
+        "sunanda",
+        "harisvami"
+      ],
       "avoid": [
-        "any rope or cord around anyone's neck"
+        "any rope or cord around anyone's neck",
+        "touching hands",
+        "a lid on the bowl"
       ]
     },
     {
@@ -109,13 +133,18 @@
       "id": "bowl-under-the-banyan",
       "mood": "day",
       "alt": "बरगद की जड़ों के बीच छाँव में रखा खुला कटोरा, तालाब में हाथ-पाँव धोता हरिस्वामी",
-      "prompt": "An ancient banyan beside a village pond, its aerial roots dropping back into the earth; in the deep shade between two roots sits the open brass bowl of sweet milk-rice; a few steps away the wanderer has stepped into the pond to wash his hands and feet, his back to the tree. Harisvami, now a gaunt wanderer of about twenty-six: sunken cheeks, an untrimmed dark beard, dusty hair, a torn faded white dhoti and a ragged shawl, bare dusty feet, his back still held straight; no forehead mark and no thread.",
+      "prompt": "An ancient banyan beside a village pond, its aerial roots dropping back into the earth. In the deep shade between two roots the open brass bowl of milk-rice sits alone. A few steps away Harisvami, as the wanderer on his sheet, stands ankle-deep in the pond washing his hands and feet, his back to the tree.",
       "ambience": "forest",
       "music": "none",
       "accent": "none",
-      "characters": [],
+      "characters": [
+        "harisvami"
+      ],
       "avoid": [
-        "any rope or cord around anyone's neck"
+        "any rope or cord around anyone's neck",
+        "a snake",
+        "a bird",
+        "a cover on the bowl"
       ]
     },
     {
@@ -123,7 +152,7 @@
       "id": "hawk-and-snake",
       "mood": "day",
       "alt": "बरगद की ऊँची डाल पर मरा हुआ काला साँप लिए बाज़, नीचे खुला कटोरा",
-      "prompt": "The banyan seen from below in dappled shade: on a high branch a hawk perches, a limp dead black snake hanging from its claws and beak, the snake's head slack and its mouth open; far below, between the roots, the open brass bowl of milk-rice. A single tiny dark drop falls through the air between them. No blood, no gore.",
+      "prompt": "The last attached image is the kept bowl-under-the-banyan painting: take from it only the banyan, its roots and the brass bowl; do not copy its pose or layout. Seen from below in dappled shade: on a high branch a hawk perches, a limp dead black snake hanging from its talons and beak, the snake's head slack and its mouth open. Far below, between the roots, sits the open bowl of milk-rice. One tiny dark drop falls through the air between them.",
       "ambience": "silence",
       "music": "damru",
       "accent": "child-silence",
@@ -141,7 +170,9 @@
       ],
       "characters": [],
       "avoid": [
-        "any rope or cord around anyone's neck"
+        "any rope or cord around anyone's neck",
+        "people",
+        "blood or gore"
       ]
     },
     {
@@ -149,14 +180,19 @@
       "id": "at-the-threshold",
       "mood": "day",
       "alt": "घर की देहरी पर घुटनों के बल गिरता हरिस्वामी, द्वार में सन्न खड़ी सुनंदा, पीछे पद्मनाभ",
-      "prompt": "The doorway of the feast house in harsh afternoon light: the wanderer has sunk to his knees on the threshold, one hand pressed to his stomach, the other pointing up at the host's wife; she stands frozen in the door, both hands raised to her mouth in shock; just behind her in the doorway, her husband has come out at the noise. Nothing graphic. Harisvami, now a gaunt wanderer of about twenty-six: sunken cheeks, an untrimmed dark beard, dusty hair, a torn faded white dhoti and a ragged shawl, bare dusty feet, his back still held straight; no forehead mark and no thread. Sunanda, the host's wife: a warm-faced woman of about thirty-five, a plain turmeric-yellow sari with a red border covering her fully, its end drawn over her head, glass bangles, a kitchen cloth at her waist. Padmanabha, the host: a stout brahmin householder of about forty-five with a greying beard, a white dhoti and a white shawl; no forehead mark and no thread.",
+      "prompt": "The last attached image is the kept silent-at-the-door painting: take from it only the house and its doorway; do not copy its pose or layout. Harsh afternoon light. Harisvami, as the wanderer on his sheet, has sunk to his knees on the threshold, one hand pressed to his stomach, the other pointing up at Sunanda. She stands frozen in the doorway, both hands at her mouth. Padmanabha comes out behind her at the noise.",
       "ambience": "silence",
       "music": "grief-string",
       "accent": "none",
-      "characters": [],
+      "characters": [
+        "harisvami",
+        "sunanda",
+        "padmanabha"
+      ],
       "avoid": [
         "any rope or cord around anyone's neck",
-        "any bowl at the threshold"
+        "any bowl at the threshold",
+        "vomit, foam or blood"
       ]
     },
     {
@@ -164,13 +200,19 @@
       "id": "sent-away",
       "mood": "dusk",
       "alt": "शोक और ग़ुस्से में घर के द्वार से पत्नी को बाहर का रास्ता दिखाता पद्मनाभ",
-      "prompt": "Dusk at the feast house: the host stands in his doorway, grief and anger on his face, one arm stretched out pointing down the road; his wife stands outside the threshold with a small cloth bundle, looking at her own empty open hands; behind her the road leads away toward a distant temple spire. Nobody touches anyone. Padmanabha, the host: a stout brahmin householder of about forty-five with a greying beard, a white dhoti and a white shawl; no forehead mark and no thread. Sunanda, the host's wife: a warm-faced woman of about thirty-five, a plain turmeric-yellow sari with a red border covering her fully, its end drawn over her head, glass bangles, a kitchen cloth at her waist.",
+      "prompt": "The last attached image is the kept silent-at-the-door painting: take from it only the house and its doorway; do not copy its pose or layout. Dusk. Padmanabha stands in his doorway, grief and anger on his face, one arm stretched out pointing down the road. Sunanda stands outside the threshold with a small cloth bundle, looking at her own empty open hand. The road behind her leads away toward a distant temple spire.",
       "ambience": "city",
       "music": "grief-string",
       "accent": "none",
-      "characters": [],
+      "characters": [
+        "padmanabha",
+        "sunanda"
+      ],
       "avoid": [
-        "any rope or cord around anyone's neck"
+        "any rope or cord around anyone's neck",
+        "touching",
+        "a blow",
+        "Harisvami"
       ]
     },
     {
@@ -178,13 +220,14 @@
       "id": "empty-roof",
       "mood": "night",
       "alt": "वाराणसी की सूनी, चाँदनी छत पर अकेली पड़ी एक चटाई",
-      "prompt": "The Varanasi rooftop again on a moonlit night, now completely empty: a single rolled-up mat by the parapet, the Ganga below with its streak of moonlight, and a vast empty sky with gold-touched stars. No figures anywhere.",
+      "prompt": "The last attached image is the kept roof-in-moonlight painting: take from it only the rooftop, the city, the river and the sky; do not copy its pose or layout. A moonlit night and the roof completely empty: a single rolled-up mat by the parapet, the Ganga below with its streak of moonlight, and a vast empty sky with gold-touched stars.",
       "ambience": "river",
       "music": "none",
       "accent": "none",
       "characters": [],
       "avoid": [
-        "any rope or cord around anyone's neck"
+        "any rope or cord around anyone's neck",
+        "any person or figure"
       ]
     },
     {
@@ -192,14 +235,16 @@
       "id": "court-of-dharmaraja",
       "mood": "neutral",
       "alt": "धर्मराज की सभा में हरिस्वामी की मौत पर बहस करते सभासद",
-      "prompt": "A vast dim hall beyond the world with dark pillars and patterned floor: Dharmaraja, the stern god of death and justice, dark-skinned and crowned, sits on a high throne, chin on his hand, undecided; courtiers in two rows argue with raised hands. In the empty space before the throne, small as if in a vision, float a hawk, a limp black snake, an empty brass bowl and a closed house door. No halos.",
+      "prompt": "A vast dim hall beyond the world with dark pillars and a patterned floor. Dharmaraja, the stern god of death and justice, an adult man with dark blue-green skin, a tall crown and deep red robes covering him fully, sits on a high throne, chin on his hand, undecided. Courtiers in two rows, fully clothed, argue with raised hands. In the empty space before the throne, small as in a vision, float a hawk, a limp black snake, an empty brass bowl and a closed house door.",
       "ambience": "court",
       "music": "night-drone",
       "accent": "none",
       "transition": "whoosh-slow",
       "characters": [],
       "avoid": [
-        "any rope or cord around anyone's neck"
+        "any rope or cord around anyone's neck",
+        "a noose in anyone's hand",
+        "halos"
       ]
     },
     {
