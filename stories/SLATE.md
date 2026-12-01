@@ -1,6 +1,6 @@
 # First-release slate
 
-The 19 first-release tales and the frame (D-038). The long-term goal is 25 (D-001, D-035). This table is the **only** status record: there are no per-story status files. Status values and steps: [STORY_WORKFLOW.md](../docs/STORY_WORKFLOW.md#status-values-slatemd). Rows are in reading order (D-089; provisional until the collection grows to 25).
+The 19 first-release tales and the frame (D-038). The long-term goal is 25 (D-001, D-035). This table is the **only** status record: there are no per-story status files. Status values and steps: [STORY_WORKFLOW.md](../docs/STORY_WORKFLOW.md#status-values-slatemd). Rows are in reading order (D-089; provisional until the collection grows to 25). New tales wait until the published ones have their pictures (D-107).
 
 | # | ID | Working title | Audit | Evidence confidence | Status | Approved (date, commit) | Note |
 |---|---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ The 19 first-release tales and the frame (D-038). The long-term goal is 25 (D-00
 | 4 | TC-007 | The king who married his dependant to a Nereid (Sattvaśīla) | ADAPT | High | `published-draft` | — | Published as a labelled draft (`do-aanwle`), awaiting the user's review. |
 | 5 | TC-006 | The woman who switched her husband's and brother's heads | ADAPT | High | `published-draft` | — | Published as a labelled draft (`badle-hue-sir`), awaiting the user's review. |
 | 6 | TC-010 | Madanasenā and her rash promise (the "promise tale") | ADAPT | High | `published-draft` | — |  |
-| 7 | TC-003 | The king and the two wise birds: are men or women worse? | MAJOR REWRITE | Moderate | `brief` | — | Brief look done (D-091): test comparison (a), else reject. |
+| 7 | TC-003 | The king and the two wise birds: are men or women worse? | MAJOR REWRITE | Moderate | `parked` | — | Rejected (D-106). Replacement candidates to be presented (D-049). |
 | 8 | TC-013 | Harisvāmin, who died of poisoned food | ADAPT | High | `published-draft` | — | Published as a labelled draft (`khula-katora`), awaiting the user's review. |
 | 9 | TC-015 | The magic pill (Manaḥsvāmin as a woman) | MAJOR REWRITE | Moderate | `brief` | — | D-091: Ś's deceit reasoning; shown with the draft. |
 | 10 | TC-016 | The sacrifice of Jīmūtavāhana | ADAPT | High | `brief` | — |  |

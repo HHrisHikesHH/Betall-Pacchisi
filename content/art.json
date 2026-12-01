@@ -22,8 +22,8 @@
     "prince": "Prince Vajramukut: a slender young man, thin moustache, saffron coat and a turban with one feather.",
     "friend": "Buddhisharir, the minister's son: a young man with watchful eyes, deep green coat, plain turban.",
     "padmavati": "Padmavati: an adult young woman, composed and intelligent, vermilion skirt, green odhni, lotus-gold jewellery.",
-    "mandaravati": "Mandaravati: an adult young woman with a long plait, simple yellow and river-blue clothes, a clay water pot.",
-    "three-suitors": "Three young scholars from Kanyakubja in plain white lower cloths and shawls: one reserved and upright, one soft-faced with a singer's open mouth, one with ink-stained fingers.",
+    "mandaravati": "Mandaravati: an adult young woman of about twenty, wheat complexion, a calm, observant face, one long black plait; a turmeric-yellow blouse that covers her to the waist, a full river-blue ankle-length skirt and a yellow odhni drawn across her chest and over her head, plain glass bangles, no forehead mark; she often carries a round clay water pot.",
+    "three-suitors": "Three adult scholars from Kanyakubja, each about twenty-five, each in a white lower cloth with a plain shawl wrapped over both shoulders and chest, no thread or forehead mark. The first: tall, reserved and upright, short black beard, indigo shawl. The second: soft round face, clean-shaven, a singer's expressive mouth, saffron shawl. The third: lean and watchful, thin moustache, leaf-green shawl, ink-stained fingers.",
     "three-brothers": "Three well-groomed adult brothers in fine pale clothes: the eldest stout with a cloth held near his nose, the middle one preening, the youngest soft and delicate.",
     "prasenajit": "King Prasenajit: an older king with a grey beard, curious amused eyes, deep green and gold robes.",
     "sattvashil": "Sattvashil: a lean adult man of about thirty, bare shoulders, plain undyed dhoti with a knotted end at the waist, no ornament and no sect or caste marks; he carries a sword only in the sea scenes.",
@@ -38,7 +38,8 @@
     "thief": "The thief: a wiry adult man of about thirty-five, unshaven, a dark rough cloth wrapped close and a cloth tied over his hair, bare feet, empty hands; hard watchful eyes, never glamorous; no sect or caste marks.",
     "vishnuswami": "Vishnuswami: a prosperous village householder of about fifty-five who keeps a sacrificial fire, short grey beard, grey hair in a knot, patient tired eyes, a plain white dhoti and a thick ochre shawl wrapped over both shoulders; no thread, forehead mark or sect ornament.",
     "ganika": "The courtesan of Vitankpur: an accomplished adult woman of about thirty, quick intelligent eyes and an easy confident smile, a plum-purple silk sari with a gold border covering her fully, a saffron odhni, gold earrings, necklace and bangles; poised and dignified, never sensual; no forehead mark.",
-    "farmer": "The farmer: an old rice farmer with bent shoulders, white stubble, sun-darkened wrinkled skin, cracked hands with earth under the nails, a plain pale knee-length dhoti, a faded brown shawl over both shoulders and a simple headcloth; quiet dignity; no thread, forehead mark or sect ornament."
+    "farmer": "The farmer: an old rice farmer with bent shoulders, white stubble, sun-darkened wrinkled skin, cracked hands with earth under the nails, a plain pale knee-length dhoti, a faded brown shawl over both shoulders and a simple headcloth; quiet dignity; no thread, forehead mark or sect ornament.",
+    "agniswami": "Agniswami: a learned village householder of about fifty, grey beard, grey hair in a knot, mild tired eyes, a white dhoti and a thick ochre-brown shawl wrapped over both shoulders and chest; no thread or forehead mark."
   },
   "refs": {
     "style": {
@@ -86,10 +87,41 @@
       "name": "Padmavati",
       "prompt": "Character reference sheet on plain aged paper, four full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view, (4) seated, one hand over her heart. Above them a head-and-shoulders close-up in profile. Write only the name \"Padmavati\" in small plain letters at the top."
     },
-    "three-brothers": {"kind": "character", "name": "Three brothers", "prompt": "Character reference sheet on plain aged paper showing three brothers: a top row with the three standing full length, front view, left to right eldest, middle, youngest, and a bottom row with the same three in left profile in the same order, evenly lit, same scale. Keep them clearly different at a glance: the eldest stout with a saffron shawl, the middle one slim with a leaf-green shawl and carefully dressed hair, the youngest slight and soft-faced with a rose shawl. Write only the word \"Brothers\" in small plain letters at the top."},
-    "prasenajit": {"kind": "character", "name": "King Prasenajit", "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Prasenajit\" in small plain letters at the top."},
-    "ganika": {"kind": "character", "name": "The courtesan of Vitankpur", "prompt": "Character reference sheet on plain aged paper, three full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Ganika\" in small plain letters at the top."},
-    "vishnuswami": {"kind": "character", "name": "Vishnuswami", "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Vishnuswami\" in small plain letters at the top."}
+    "three-brothers": {
+      "kind": "character",
+      "name": "Three brothers",
+      "prompt": "Character reference sheet on plain aged paper showing three brothers: a top row with the three standing full length, front view, left to right eldest, middle, youngest, and a bottom row with the same three in left profile in the same order, evenly lit, same scale. Keep them clearly different at a glance: the eldest stout with a saffron shawl, the middle one slim with a leaf-green shawl and carefully dressed hair, the youngest slight and soft-faced with a rose shawl. Write only the word \"Brothers\" in small plain letters at the top."
+    },
+    "prasenajit": {
+      "kind": "character",
+      "name": "King Prasenajit",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Prasenajit\" in small plain letters at the top."
+    },
+    "ganika": {
+      "kind": "character",
+      "name": "The courtesan of Vitankpur",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Ganika\" in small plain letters at the top."
+    },
+    "vishnuswami": {
+      "kind": "character",
+      "name": "Vishnuswami",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Vishnuswami\" in small plain letters at the top."
+    },
+    "mandaravati": {
+      "kind": "character",
+      "name": "Mandaravati",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same woman side by side, evenly lit, same scale: (1) front view holding her water pot, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Mandaravati\" in small plain letters at the top."
+    },
+    "three-suitors": {
+      "kind": "character",
+      "name": "Three suitors",
+      "prompt": "Character reference sheet on plain aged paper showing three young men: a top row with the three standing full length, front view, left to right first, second, third, as they first arrive, neat and well groomed; a bottom row with the same three in the same order years later: the first with long matted hair, an untrimmed beard and grey ash on his skin and clothes; the second bearded and road-dusty, his shawl faded; the third bearded, gaunt, a wanderer with a cloth bag on his shoulder. Faces and shawl colours stay recognisably the same in both rows. Write only the word \"Suitors\" in small plain letters at the top."
+    },
+    "agniswami": {
+      "kind": "character",
+      "name": "Agniswami",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Agniswami\" in small plain letters at the top."
+    }
   },
   "extras": {
     "cover": {
@@ -118,7 +150,9 @@
       "place": "front",
       "canvas": "A landscape canvas of 1536 x 1024 pixels. Centred on it, one wide rectangular wooden book board, a little more than twice as wide as it is tall, seen exactly from the front with perfectly straight edges and no perspective. Around the board is only a flat, plain pure white background.",
       "prompt": "The hand-painted wooden top cover of an ancient Indian pothi manuscript, in deep red lacquer with real gold leaf, maximalist Indian ornament: a broad outer border of lotus petals and flowering creepers with small peacocks and parrots, a second inner border of gold beads and jewel-like flowers, an ornate lotus medallion near each short end with a thick saffron binding cord passing from top to bottom through it. The centre is one large, plain, dark red panel framed by a cusped arch outline, completely empty, taking up the middle half of the width and the middle half of the height, where a title will be added later. Worn edges, fine cracks in the lacquer, soft warm lamplight from the lower left, so it looks like a real old object.",
-      "allow": ["borders or frames"],
+      "allow": [
+        "borders or frames"
+      ],
       "avoid": [
         "any figure of a person or deity",
         "anything inside the central panel",
@@ -134,7 +168,9 @@
       "place": "back",
       "canvas": "Paint edge to edge on a landscape canvas of 1536 x 1024 pixels. It will be cropped to a wide strip a little more than twice as wide as tall, so keep the outer border and the whole design inside the middle two thirds of the height; above and below that strip, continue plain deep red.",
       "prompt": "The decorated back of a leaf from an Indian manuscript, flat and seen exactly from the front, maximalist Indian ornament: a broad border of lotus petals, vines and gold beads, a large many-petalled lotus mandala in the exact centre, a smaller medallion on each side, and between them a dense repeating pattern of small flowering motifs with two peacocks facing the centre. Deep red ground with gold, saffron, indigo and green. Perfectly symmetrical.",
-      "allow": ["borders or frames"],
+      "allow": [
+        "borders or frames"
+      ],
       "avoid": [
         "any figure of a person or deity",
         "perspective",
