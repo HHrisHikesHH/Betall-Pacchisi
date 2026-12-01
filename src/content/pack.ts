@@ -6,7 +6,7 @@ import type { Scene } from './types';
  * One file per picture in content/art/chatgpt/, each prompt in a block the user copies from GitHub into ChatGPT.
  * Generated: node scripts/prompt-pack.mjs --write
  */
-export const PACK_STORIES = ['katha-ka-aarambh', 'kamal-ke-teen-ishare'];
+export const PACK_STORIES = ['katha-ka-aarambh', 'kamal-ke-teen-ishare', 'teen-nazuk-mizaj-bhai'];
 /** Shared scenes the frame does not use, still to be painted. */
 export const PACK_SHARED = ['shared/riddle', 'shared/verdict', 'shared/betal-argues'];
 
