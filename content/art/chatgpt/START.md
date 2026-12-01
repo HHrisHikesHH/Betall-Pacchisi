@@ -49,4 +49,4 @@ Check the picture (faces and clothes match the sheets, everyone opaquely clothed
 | 33 | `shared--shinshapa-tree-2.md` | style, vikram, betal, cremation-ground |
 | 34 | `shared--shinshapa-tree-3.md` | style, vikram, betal, cremation-ground |
 
-Make these next, in this order: rows 22 and 23 (the pothi), 18 to 20, then 24 to 34 (other views of the carry, flight and tree pictures; each joins the app as soon as it is placed). Rows 1 to 17 and 21 are done. Row 22 is placed by trimming the white around the board, so keep that background plain.
+Make these next: rows 24 to 34 (other views of the carry, flight and tree pictures; each joins the app as soon as it is placed). Rows 1 to 23 are done. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
