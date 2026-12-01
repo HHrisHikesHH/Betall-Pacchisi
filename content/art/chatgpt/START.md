@@ -12,6 +12,8 @@ Check the picture (faces and clothes match the sheets, everyone opaquely clothed
 
 ## Order
 
+Rows 1 to 34 are done; make any later rows next, in order. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
+
 | # | File | Attach |
 |---|---|---|
 | 1 | `ref-style.md` | nothing |
@@ -61,8 +63,6 @@ Check the picture (faces and clothes match the sheets, everyone opaquely clothed
 | 45 | `kamal-ke-teen-ishare--false-ascetic.md` | style, friend, prince |
 | 46 | `kamal-ke-teen-ishare--king-and-necklace.md` | style |
 | 47 | `kamal-ke-teen-ishare--city-gate.md` | style, padmavati, kept ivory-house painting |
-
-Rows 1 to 34 are done; make any later rows next, in order. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
 | 48 | `ref-three-brothers.md` | style |
 | 49 | `ref-prasenajit.md` | style |
 | 50 | `ref-ganika.md` | style |
@@ -78,3 +78,20 @@ Rows 1 to 34 are done; make any later rows next, in order. The kept pothi front 
 | 60 | `teen-nazuk-mizaj-bhai--seven-mattresses.md` | style, three-brothers |
 | 61 | `teen-nazuk-mizaj-bhai--one-hair.md` | style, three-brothers, prasenajit, kept seven-mattresses painting |
 | 62 | `teen-nazuk-mizaj-bhai--father-waits.md` | style, vishnuswami, kept waiting-sacrifice painting |
+| 63 | `ref-mandaravati.md` | style |
+| 64 | `ref-agniswami.md` | style |
+| 65 | `ref-three-suitors.md` | style |
+| 66 | `raakh-ka-rakhwala--yamuna-ghat.md` | style, mandaravati, agniswami |
+| 67 | `raakh-ka-rakhwala--three-requests.md` | style, agniswami, three-suitors |
+| 68 | `raakh-ka-rakhwala--three-shadows.md` | style, mandaravati, three-suitors |
+| 69 | `raakh-ka-rakhwala--funeral-by-river.md` | style, three-suitors |
+| 70 | `raakh-ka-rakhwala--ashes-and-journeys.md` | style, three-suitors |
+| 71 | `raakh-ka-rakhwala--guest-at-vakrolaka.md` | style, three-suitors |
+| 72 | `raakh-ka-rakhwala--book-and-ashes.md` | style, three-suitors, kept guest-at-vakrolaka painting |
+| 73 | `raakh-ka-rakhwala--the-theft.md` | style, three-suitors, kept guest-at-vakrolaka painting |
+| 74 | `raakh-ka-rakhwala--reunion-at-ashes.md` | style, three-suitors |
+| 75 | `raakh-ka-rakhwala--awakening.md` | style, mandaravati, three-suitors |
+| 76 | `raakh-ka-rakhwala--quarrel-over-her.md` | style, mandaravati, three-suitors, kept awakening painting |
+| 77 | `raakh-ka-rakhwala--silent-leaving.md` | style, vikram, cremation-ground |
+
+Row 66 repaints `yamuna-ghat`: the old picture predates the dress rules.

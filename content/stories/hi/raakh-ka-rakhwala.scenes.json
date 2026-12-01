@@ -9,146 +9,191 @@
       "id": "yamuna-ghat",
       "mood": "day",
       "alt": "यमुना के घाट पर घड़ा लिए मन्दारवती",
-      "prompt": "A brahmin settlement on the Yamuna in morning light: steps to the river, students reciting on a verandah; Mandaravati comes down the ghat with her water pot.",
+      "prompt": "Bright morning in a brahmin village on the Yamuna. Wide stone steps lead down to a deep blue river with lotuses and a far bank with trees. On a pillared verandah at the left Agniswami sits with eyes closed and one finger raised, correcting three boy students who sit before him with palm-leaf books, each boy wearing a shawl over both shoulders. In the centre Mandaravati comes down the steps, her water pot on her hip, her eyes on the water.",
       "characters": [
-        "mandaravati"
+        "mandaravati",
+        "agniswami"
       ],
       "ambience": "river",
       "music": "bansuri",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "the three suitors"
+      ]
     },
     {
       "at": "कुछ ही दिनों",
       "id": "three-requests",
       "mood": "day",
       "alt": "पिता के सामने अलग-अलग हाथ माँगते तीन युवक",
-      "prompt": "On the verandah the father sits troubled while three young men, one after another, press their request; the third clasps ink-stained fingers.",
+      "prompt": "Afternoon on the same kind of pillared verandah with the river beyond. Agniswami sits on a low seat, troubled, one hand at his beard. Before him the three suitors, as in the top row of their sheet, stand apart from one another: the first speaks calmly with an open hand, the second has tears in his eyes and a hand on his chest, the third says nothing loud and clasps his ink-stained fingers tightly together.",
       "characters": [
+        "agniswami",
         "three-suitors"
       ],
       "ambience": "city",
       "music": "court-strings",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "Mandaravati",
+        "anyone laughing"
+      ]
     },
     {
       "at": "ख़ैर। तो मन्दारवती",
       "id": "three-shadows",
       "mood": "dusk",
       "alt": "धुँधले घाट पर अकेली लड़की और सीढ़ियों के ऊपर तीन परछाइयाँ",
-      "prompt": "Misty river steps before dawn: Mandaravati alone with her pot, her back half turned; at the top of the steps three watching shadowed figures.",
+      "prompt": "Cool misty dawn on the river steps, pale grey-blue light. Mandaravati stands alone near the water with her pot, her back half turned. At the top of the steps, small against the sky and half veiled in mist, the three suitors stand apart from one another, silently watching her. Nobody speaks or approaches.",
       "characters": [
         "mandaravati",
         "three-suitors"
       ],
       "ambience": "river",
       "music": "night-drone",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "anyone near or touching her"
+      ]
     },
     {
       "at": "फिर एक गर्मी",
       "id": "funeral-by-river",
       "mood": "dusk",
       "alt": "यमुना किनारे चिता के पास शोक में खड़े तीन युवक",
-      "prompt": "A funeral pyre beside the Yamuna at dusk, seen from a distance with no body visible; three young men stand silent, equal in grief.",
+      "prompt": "Dusk at a cremation place on the bank of the Yamuna, the sky deep orange and violet, the river broad and dark. A single tall wood pyre burns with bright flames and rising smoke; no body is visible within it. The three suitors stand in a row a little apart from it, equal in grief, heads bowed, none speaking.",
       "characters": [
         "three-suitors"
       ],
       "ambience": "pyre",
       "music": "grief-string",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "a visible body or face in the fire"
+      ]
     },
     {
       "at": "पहले ने उसी",
       "id": "ashes-and-journeys",
       "mood": "night",
       "alt": "राख के पास झोंपड़ी, गंगा को जाता एक युवक, भटकता दूसरा",
-      "prompt": "Three paths in one painting: one man lies guarding a bed of ashes beside a small hut; one walks away toward a wide river with a cloth bundle; one leaves as a wandering ascetic with a bag.",
+      "prompt": "One painting showing three paths at once, in the way miniature painting joins moments. Foreground left: the first suitor, hair now matted, lies on his side on a low bed of grey ash beside a small thatched hut, one arm laid protectively over the ash. Middle right: the second walks away along a road toward a wide pale river, a small knotted white cloth bundle held to his chest. Far background: the third, a small figure with a cloth bag, walks off toward distant hills.",
       "characters": [
         "three-suitors"
       ],
       "ambience": "night",
       "music": "grief-string",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "bones visible",
+        "any figure shown twice"
+      ]
     },
     {
       "at": "बरसों भटकने के",
       "id": "guest-at-vakrolaka",
       "mood": "dusk",
       "alt": "गृहस्थ के घर भोजन के आसन पर बैठा थका तपस्वी और रसोई का चूल्हा",
-      "prompt": "A humble house at evening: the weary wandering scholar seated before a food plate, a hearth glowing, a mother holding a crying infant safely in her arms, the host nearby. No harm shown.",
+      "prompt": "Evening inside a humble village house with a warm glowing clay hearth. Only the third suitor, the wanderer as in the bottom row of the sheet, sits cross-legged on a mat before a leaf plate of food, dusty feet, his cloth bag beside him. The host: a calm village householder of about forty-five, black beard touched with grey, a white dhoti and a rust-red shawl over both shoulders. His wife: a woman of about thirty, a dark green sari with a red border covering her fully, its end over her head, her face drawn and tired. The wife holds her crying infant safely in her arms, standing well away from the hearth; the husband stands near the guest, welcoming him. A peaceful domestic room; no harm of any kind is shown.",
       "characters": [
         "three-suitors"
       ],
       "ambience": "indoors",
       "music": "night-drone",
-      "accent": "child-silence"
+      "accent": "child-silence",
+      "avoid": [
+        "the other two suitors",
+        "a child near the fire",
+        "anyone in distress except the crying infant"
+      ]
     },
     {
       "at": "वह भीतर गया,",
       "id": "book-and-ashes",
       "mood": "fire",
       "alt": "चूल्हे के पास पोथी पढ़ता गृहस्थ और राख से उठकर बैठा बच्चा",
-      "prompt": "The host reads from an old thread-bound book and sprinkles dust over hearth ash; from a soft glow a small child sits up whole; the guest stares, the mother's hand stops midway.",
+      "prompt": "The last attached image is the kept guest-at-vakrolaka painting: take from it only the room, the hearth and the faces and clothes of the husband and wife; do not copy its pose or layout. The host: a calm village householder of about forty-five, black beard touched with grey, a white dhoti and a rust-red shawl over both shoulders. His wife: a woman of about thirty, a dark green sari with a red border covering her fully, its end over her head, her face drawn and tired. The husband kneels reading from an old worn book of loose leaves tied with thread and lets a pinch of dust fall over the hearth, now cold. From a soft golden glow just in front of the hearth a small child sits up, whole and unhurt, clothed, mouth open to cry. The wife's outstretched hand has stopped midway. Only the third suitor, as in the bottom row of the sheet, stands behind them, rigid with astonishment, staring at the book.",
       "characters": [
         "three-suitors"
       ],
       "ambience": "silence",
       "music": "bansuri",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "the other two suitors",
+        "open flames touching the child",
+        "burns or wounds"
+      ]
     },
     {
       "at": "रात हुई। घर",
       "id": "the-theft",
       "mood": "night",
       "alt": "सोते घर में आले से पोथी उठाता तपस्वी",
-      "prompt": "Night inside the sleeping house: the scholar lifts the wrapped book from a wall niche and hesitates at the door.",
+      "prompt": "The last attached image is the kept guest-at-vakrolaka painting: take from it only the room, the walls and the hearth; do not copy its pose or layout. Deep night, blue shadow and one small oil lamp. The household sleeps under covers at the far side. Only the third suitor, as in the bottom row of the sheet, is awake: he stands between the wall niche and the open door, a cloth-wrapped book held to his chest, pausing to look back at the sleepers.",
       "characters": [
         "three-suitors"
       ],
       "ambience": "indoors",
       "music": "night-drone",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "the other two suitors",
+        "a weapon"
+      ]
     },
     {
       "at": "ख़ैर। वह कई",
       "id": "reunion-at-ashes",
       "mood": "night",
       "alt": "श्मशान की राख के पास बरसों बाद मिले तीनों",
-      "prompt": "At the riverside cremation ground the three meet again: matted-haired ash keeper on his ash bed, the traveller with an empty dusty cloth, the third opening his bag with the book.",
+      "prompt": "Evening at the riverside cremation place, long shadows, the small thatched hut and the grey ash bed. All three suitors as years later (the bottom row of their sheet): the first, matted and ash-covered, sits on the ash bed looking up; the second, just returned, stands holding an empty dusty white cloth loose in his hands; the third kneels, drawing the cloth-wrapped book out of his bag. Their eyes meet.",
       "characters": [
         "three-suitors"
       ],
       "ambience": "night",
       "music": "night-drone",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "Mandaravati"
+      ]
     },
     {
       "at": "पहले अँधेरा था,",
       "id": "awakening",
       "mood": "night",
       "alt": "दीये के घेरे में आँखें खोलती मन्दारवती, ऊपर झुके तीन चेहरे",
-      "prompt": "Seen from just above: Mandaravati opens her eyes on the ground by the river, lifting a golden-lit hand; a lamp, and three bearded ash-smeared faces bent over her.",
+      "prompt": "Night by the river, seen from slightly above. Mandaravati lies on a bed of soft grey ash, fully clothed, just opening her eyes and lifting one hand that glows golden in the light of a single oil lamp. The three suitors as years later (the bottom row of their sheet) bend over her from three sides, bearded and ash-smeared faces lit from below, an old book beside the lamp. Stars above and the dim river behind. Tender and strange, not frightening.",
       "characters": [
         "mandaravati",
         "three-suitors"
       ],
       "ambience": "river",
       "music": "bansuri",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "smoke or flames on her",
+        "wounds",
+        "a skeleton"
+      ]
     },
     {
       "at": "\"यह मेरी है,\"",
       "id": "quarrel-over-her",
       "mood": "fire",
       "alt": "झगड़ते तीन आदमी और बीच में चुप बैठी मन्दारवती",
-      "prompt": "Three men shout and gesture around the small lamp; Mandaravati sits silent at the centre, looking toward the river; jackals watch from the dark.",
+      "prompt": "The last attached image is the kept awakening painting: take from it only the riverside, the lamp and the book; do not copy its pose or layout. The three suitors as years later (the bottom row of their sheet) are on their feet around the small lamp, shouting and gesturing: the third clutches the book to his chest, the second holds up the empty cloth, the first points at the ash. Mandaravati sits upright and silent in the middle, looking away past them toward the river. Pairs of jackal eyes glint in the dark.",
       "characters": [
         "mandaravati",
         "three-suitors"
       ],
       "ambience": "night",
       "music": "damru",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "blows or weapons",
+        "anyone pulling or touching her"
+      ]
     },
     {
       "at": "फिर बेताल की",
@@ -163,13 +208,21 @@
       "id": "silent-leaving",
       "mood": "night",
       "alt": "सूने कंधे के साथ अँधेरे की ओर मुड़कर देखते राजा विक्रम",
-      "prompt": "King Vikram alone in the cremation ground at night, his shoulder empty, standing steady and looking back into the darkness toward a distant twisted tree; soft grey ash underfoot, low smouldering pyres. No flying figure, no laughter.",
+      "prompt": "Night at the cremation ground. King Vikram stands alone, his shoulder empty, perfectly steady, turned to look back into the darkness toward the distant twisted shinshapa tree. Soft grey ash underfoot, low smouldering pyre platforms, a wide dark sky.",
       "characters": [
         "vikram"
       ],
       "ambience": "silence",
       "music": "none",
-      "accent": "none"
+      "accent": "none",
+      "places": [
+        "cremation-ground"
+      ],
+      "avoid": [
+        "any second figure",
+        "Betal",
+        "a flying figure"
+      ]
     },
     {
       "at": "शीशम आई",
