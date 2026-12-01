@@ -12,7 +12,7 @@ Check the picture (faces and clothes match the sheets, everyone opaquely clothed
 
 ## Order
 
-Rows 1 to 71 and 74 to 77 are done. Repaint rows 72 and 73 (wrong suitor shown), then make rows 78 onward, in order. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
+Rows 1 to 72 and 74 to 77 are done. Make row 73 (the first try showed the wrong suitor), then make rows 78 onward, in order. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
 
 | # | File | Attach |
 |---|---|---|
