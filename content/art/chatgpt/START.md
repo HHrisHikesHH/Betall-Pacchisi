@@ -63,3 +63,18 @@ Check the picture (faces and clothes match the sheets, everyone opaquely clothed
 | 47 | `kamal-ke-teen-ishare--city-gate.md` | style, padmavati, kept ivory-house painting |
 
 Rows 1 to 34 are done; make any later rows next, in order. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
+| 48 | `ref-three-brothers.md` | style |
+| 49 | `ref-prasenajit.md` | style |
+| 50 | `ref-ganika.md` | style |
+| 51 | `ref-vishnuswami.md` | style |
+| 52 | `teen-nazuk-mizaj-bhai--waiting-sacrifice.md` | style, vishnuswami, three-brothers |
+| 53 | `teen-nazuk-mizaj-bhai--turtle-on-shore.md` | style, three-brothers |
+| 54 | `teen-nazuk-mizaj-bhai--quarrel-on-sand.md` | style, three-brothers, kept turtle-on-shore painting |
+| 55 | `teen-nazuk-mizaj-bhai--before-prasenajit.md` | style, three-brothers, prasenajit |
+| 56 | `teen-nazuk-mizaj-bhai--golden-plate.md` | style, three-brothers, prasenajit |
+| 57 | `teen-nazuk-mizaj-bhai--farmer-in-court.md` | style, three-brothers, prasenajit, kept before-prasenajit painting |
+| 58 | `teen-nazuk-mizaj-bhai--the-second-test.md` | style, three-brothers, ganika |
+| 59 | `teen-nazuk-mizaj-bhai--goat-story.md` | style, three-brothers, prasenajit, ganika, kept before-prasenajit painting |
+| 60 | `teen-nazuk-mizaj-bhai--seven-mattresses.md` | style, three-brothers |
+| 61 | `teen-nazuk-mizaj-bhai--one-hair.md` | style, three-brothers, prasenajit, kept seven-mattresses painting |
+| 62 | `teen-nazuk-mizaj-bhai--father-waits.md` | style, vishnuswami, kept waiting-sacrifice painting |

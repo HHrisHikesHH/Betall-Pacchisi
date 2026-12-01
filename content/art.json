@@ -35,7 +35,10 @@
     "madanasena": "Madanasena: an adult young woman of about twenty, a merchant's daughter, composed and watchful eyes; by day a pale rose skirt and turquoise odhni, as a bride a red sari with a gold necklace, earrings and gold bangles; no forehead mark or sect ornament.",
     "dharmadatta": "Dharmadatta: a young merchant of about twenty-five, clean-shaven, eager restless eyes, a pale yellow coat and a plain turban; no sect or caste marks.",
     "samudradatta": "Samudradatta: a merchant of about twenty-eight, a thin moustache and a gentle, serious face, a deep blue wedding coat with a gold sash and a plain turban; no sect or caste marks.",
-    "thief": "The thief: a wiry adult man of about thirty-five, unshaven, a dark rough cloth wrapped close and a cloth tied over his hair, bare feet, empty hands; hard watchful eyes, never glamorous; no sect or caste marks."
+    "thief": "The thief: a wiry adult man of about thirty-five, unshaven, a dark rough cloth wrapped close and a cloth tied over his hair, bare feet, empty hands; hard watchful eyes, never glamorous; no sect or caste marks.",
+    "vishnuswami": "Vishnuswami: a prosperous village householder of about fifty-five who keeps a sacrificial fire, short grey beard, grey hair in a knot, patient tired eyes, a plain white dhoti and a thick ochre shawl wrapped over both shoulders; no thread, forehead mark or sect ornament.",
+    "ganika": "The courtesan of Vitankpur: an accomplished adult woman of about thirty, quick intelligent eyes and an easy confident smile, a plum-purple silk sari with a gold border covering her fully, a saffron odhni, gold earrings, necklace and bangles; poised and dignified, never sensual; no forehead mark.",
+    "farmer": "The farmer: an old rice farmer with bent shoulders, white stubble, sun-darkened wrinkled skin, cracked hands with earth under the nails, a plain pale knee-length dhoti, a faded brown shawl over both shoulders and a simple headcloth; quiet dignity; no thread, forehead mark or sect ornament."
   },
   "refs": {
     "style": {
@@ -82,7 +85,11 @@
       "kind": "character",
       "name": "Padmavati",
       "prompt": "Character reference sheet on plain aged paper, four full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view, (4) seated, one hand over her heart. Above them a head-and-shoulders close-up in profile. Write only the name \"Padmavati\" in small plain letters at the top."
-    }
+    },
+    "three-brothers": {"kind": "character", "name": "Three brothers", "prompt": "Character reference sheet on plain aged paper showing three brothers: a top row with the three standing full length, front view, left to right eldest, middle, youngest, and a bottom row with the same three in left profile in the same order, evenly lit, same scale. Keep them clearly different at a glance: the eldest stout with a saffron shawl, the middle one slim with a leaf-green shawl and carefully dressed hair, the youngest slight and soft-faced with a rose shawl. Write only the word \"Brothers\" in small plain letters at the top."},
+    "prasenajit": {"kind": "character", "name": "King Prasenajit", "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Prasenajit\" in small plain letters at the top."},
+    "ganika": {"kind": "character", "name": "The courtesan of Vitankpur", "prompt": "Character reference sheet on plain aged paper, three full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Ganika\" in small plain letters at the top."},
+    "vishnuswami": {"kind": "character", "name": "Vishnuswami", "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Vishnuswami\" in small plain letters at the top."}
   },
   "extras": {
     "cover": {

@@ -9,8 +9,12 @@
       "id": "waiting-sacrifice",
       "mood": "day",
       "alt": "यज्ञ की आग के पास तीन बेटों को भेजता पिता",
-      "prompt": "A village courtyard with a lit sacrificial fire, neighbours carrying wood, ghee and water; the householder sends his three sons toward the road.",
+      "prompt": "Bright morning in a village courtyard of whitewashed walls, thatch and a broad leafy tree. Left of centre, a square brick altar holds a lively sacrificial fire; Vishnuswami kneels beside it, one hand still holding a stick of wood, the other pointing out through the open gate. On the right the three brothers have just turned toward the gate and the sandy road beyond, with a thin line of grey sea far off. Around the fire a few neighbours work: one carries a bundle of wood, one strains ghee into a pot, one brings water from the well.",
+      "avoid": [
+        "a turtle anywhere in the picture"
+      ],
       "characters": [
+        "vishnuswami",
         "three-brothers"
       ],
       "ambience": "city",
@@ -22,7 +26,11 @@
       "id": "turtle-on-shore",
       "mood": "day",
       "alt": "समंदर किनारे धीरे सरकता कछुआ और ठिठके खड़े तीन भाई",
-      "prompt": "A grey restless sea; a large moss-backed turtle crawls on wet sand leaving a smooth trail; the three brothers stand around it, none touching it.",
+      "prompt": "Bright, windy day on an empty shore. A grey, restless sea with curling foam-edged waves in the patterned miniature manner, wet sand in the foreground. One large moss-backed turtle, its wrinkled neck stretched out, crawls calmly across the sand and leaves a smooth trail behind it. The three brothers stand in a loose half circle a few steps away, none touching it: the eldest holds a cloth to his nose, the middle one has stepped back with both hands raised, the youngest hugs himself and shudders.",
+      "avoid": [
+        "anyone touching or holding the turtle",
+        "a second turtle"
+      ],
       "characters": [
         "three-brothers"
       ],
@@ -35,7 +43,11 @@
       "id": "quarrel-on-sand",
       "mood": "day",
       "alt": "झगड़ते तीन भाई, पीछे पानी की ओर जाता कछुआ",
-      "prompt": "The brothers argue with raised voices and pointing hands on the beach; behind their backs the turtle slides toward the water.",
+      "prompt": "The last attached image is the kept turtle-on-shore painting: take from it only the shore, the sea and the turtle; do not copy its pose or layout. The same bright shore. In the foreground the three brothers face each other in a heated quarrel, mouths open, fingers pointing, each pressing a hand to his own chest or nose to prove his claim; all three have their backs to the water. Behind them, unnoticed and clearly visible, the turtle has reached the foam and is sliding into the sea, its smooth trail running back across the sand.",
+      "avoid": [
+        "anyone looking at the turtle",
+        "blows or weapons"
+      ],
       "characters": [
         "three-brothers"
       ],
@@ -48,7 +60,10 @@
       "id": "before-prasenajit",
       "mood": "day",
       "alt": "दरबार में अपना अजीब झगड़ा सुनाते तीन भाई",
-      "prompt": "A full court; the three brothers present their dispute; the king rests his chin on his hand, studying them like odd gemstones; courtiers hide smiles.",
+      "prompt": "Daytime in the court of Vitankpur, a rose-and-turquoise pillared hall with a patterned carpet, awnings and a garden beyond the arches (a different court from Ujjain: lighter and airier). On the right King Prasenajit sits on a low cushioned throne, chin resting on his hand, studying the three men with amused curiosity. Left of centre the three brothers stand together presenting their dispute, the eldest speaking with a raised hand. A few courtiers behind them hide smiles with their hands.",
+      "avoid": [
+        "a turtle anywhere in the picture"
+      ],
       "characters": [
         "three-brothers",
         "prasenajit"
@@ -62,7 +77,11 @@
       "id": "golden-plate",
       "mood": "day",
       "alt": "सोने की थाली में भात, जिसे दो उँगलियों से दूर सरकाता बड़ा भाई",
-      "prompt": "A feast: a golden plate with a mound of fine white rice; the eldest brother pushes it away with two fingers, pale; a proud cook gapes.",
+      "prompt": "Midday feast in a shaded palace dining hall. The eldest brother sits on a low seat facing the king, pale, pushing a large golden plate away with two fingers and turning his head aside; the plate holds a high mound of fine white rice ringed by small bowls of dishes. King Prasenajit leans forward from his own seat, watching closely. A plump, proud cook holding a serving ladle stands between them, mouth fallen open.",
+      "avoid": [
+        "smoke rising from the food",
+        "the other two brothers"
+      ],
       "characters": [
         "three-brothers",
         "prasenajit"
@@ -76,10 +95,15 @@
       "id": "farmer-in-court",
       "mood": "dusk",
       "alt": "दरबार में धान की बालियाँ लिए खड़ा बूढ़ा किसान, मुँह फेरता बड़ा भाई",
-      "prompt": "An old farmer with cracked hands and bent shoulders holds ears of paddy with dignity in the glittering court; the eldest brother turns his face away, cloth to nose; silence.",
+      "prompt": "The last attached image is the kept before-prasenajit painting: take from it only the hall, its pillars, carpet and throne; do not copy its pose or layout. Late afternoon light turning amber in the court of Vitankpur. In the centre the old farmer stands upright and dignified on the bright carpet, holding a few heavy ears of paddy carefully in both cracked hands and looking down at them. On the right King Prasenajit listens gravely. On the left the eldest brother sits holding a cloth over his nose, his face turned away from the farmer. The courtiers are still and silent; no one laughs.",
+      "avoid": [
+        "mockery of the farmer",
+        "the farmer kneeling or grovelling"
+      ],
       "characters": [
         "three-brothers",
-        "prasenajit"
+        "prasenajit",
+        "farmer"
       ],
       "ambience": "court",
       "music": "grief-string",
@@ -90,9 +114,16 @@
       "id": "the-second-test",
       "mood": "night",
       "alt": "दीयों और मालाओं वाले कमरे में पीछे हटता मँझला भाई और हँसती गणिका",
-      "prompt": "A room with lamps and flower garlands; a celebrated courtesan, an elegant adult woman in silk, laughs openly with her head back, holding a water cup; the middle brother cowers at the far side, hand on nose. Dignified, not sensual.",
+      "prompt": "Night in a palace chamber lit by many brass lamps and hung with flower garlands. On the right the courtesan stands self-possessed beside a low table with a water jug, a cup of water in her hand, laughing freely with her head tipped back. On the far left, well apart from her, the middle brother stumbles out through the doorway, one hand clamped over his nose and the other feeling for the wall, while a palace guard holds him up. Comic and dignified, with nothing sensual. Warm lamplight and deep blue shadow, every face reading clearly on a small phone screen.",
+      "avoid": [
+        "the two touching",
+        "anyone lying or sitting on a bed",
+        "a goat",
+        "the eldest and youngest brothers"
+      ],
       "characters": [
-        "three-brothers"
+        "three-brothers",
+        "ganika"
       ],
       "ambience": "indoors",
       "music": "playful",
@@ -103,10 +134,15 @@
       "id": "goat-story",
       "mood": "day",
       "alt": "दरबार में सिर ऊँचा कर अपने बचपन की बकरी की बात बताती गणिका",
-      "prompt": "In the morning court the courtesan stands self-possessed, telling her story; a small painted inset shows an infant beside a gentle she-goat; the middle brother's ears red.",
+      "prompt": "The last attached image is the kept before-prasenajit painting: take from it only the hall, its pillars, carpet and throne; do not copy its pose or layout. Fresh morning in the court of Vitankpur. In the centre the courtesan stands self-possessed and smiling, one hand adjusting the end of her odhni, telling the king her story. King Prasenajit leans back laughing, and courtiers laugh openly. At the far left the middle brother stands alone by a pillar, ears flushed red, giving his elder a bright hopeful look. In the upper left, inside a small round painted inset like a memory, a baby fully wrapped in cloth sleeps in a basket while a gentle brown she-goat stands guard beside it.",
+      "avoid": [
+        "an unclothed or suckling infant",
+        "the youngest brother"
+      ],
       "characters": [
         "three-brothers",
-        "prasenajit"
+        "prasenajit",
+        "ganika"
       ],
       "ambience": "court",
       "music": "bansuri",
@@ -117,7 +153,12 @@
       "id": "seven-mattresses",
       "mood": "night",
       "alt": "सात गद्दों वाले ऊँचे पलंग पर पसली पकड़कर रोता छोटा भाई",
-      "prompt": "A towering bed of seven plump mattresses with a footstool; the youngest brother sits up weeping, hand at his ribs; guards rush in with a lamp.",
+      "prompt": "Night in a quiet palace bedchamber. A comically tall wooden bed carries exactly seven thick cotton mattresses, each a different patterned colour and easy to count, under a fine white sheet, with a footstool below. On top the youngest brother, fully dressed in a soft pale tunic, sits up weeping real tears, one hand pressed to his side over his ribs. Two guards hurry in through the door on the right, one holding up a lamp, and exchange a baffled look. Warm lamplight and deep blue shadow, every face reading clearly on a small phone screen.",
+      "avoid": [
+        "more or fewer than seven mattresses",
+        "the other two brothers",
+        "blood or an open wound"
+      ],
       "characters": [
         "three-brothers"
       ],
@@ -130,7 +171,12 @@
       "id": "one-hair",
       "mood": "night",
       "alt": "दीये के पास दो उँगलियों में एक बाल उठाए राजा",
-      "prompt": "King Prasenajit holds one thin curved hair up to a lamp; seven mattresses piled on the floor; a faint red line on the youngest brother's side.",
+      "prompt": "The last attached image is the kept seven-mattresses painting: take from it only the bedchamber, the bed frame and the seven mattresses; do not copy its pose or layout. The same night. The seven mattresses lie piled on the floor and the bare wooden bed frame stands empty. In the centre King Prasenajit holds a single long, slightly curved black hair between thumb and finger up against the glow of an oil lamp, drawn clearly against the bright flame, his face astonished and thoughtful. Beside him the youngest brother holds the side of his tunic raised a little, showing one thin curved red line on his ribs that matches the curve of the hair. A guard holds the lamp.",
+      "avoid": [
+        "more than one hair",
+        "blood or an open wound",
+        "the other two brothers"
+      ],
       "characters": [
         "three-brothers",
         "prasenajit"
@@ -144,7 +190,14 @@
       "id": "father-waits",
       "mood": "dusk",
       "alt": "बुझती साँझ में यज्ञ की आग के पास रास्ता ताकता पिता",
-      "prompt": "An old father at his courtyard door at dusk looks down the empty sea road; behind him the sacrificial fire he keeps alive.",
+      "prompt": "The last attached image is the kept waiting-sacrifice painting: take from it only the courtyard, the gate, the tree and the fire altar; do not copy its pose or layout. Fading dusk in the same courtyard, now empty of neighbours. Vishnuswami, tired and alone, stands at the open gate with one hand on the post, looking far down the empty road toward a dim sea. Behind him the small sacrificial fire he keeps alive glows on its altar, a fresh stick of wood laid on it. Orange sky turning indigo.",
+      "avoid": [
+        "the three sons or anyone on the road",
+        "a turtle anywhere in the picture"
+      ],
+      "characters": [
+        "vishnuswami"
+      ],
       "ambience": "city",
       "music": "grief-string",
       "accent": "none"
