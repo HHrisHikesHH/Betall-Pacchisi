@@ -1,3 +1,234 @@
 {
-  "assets": []
+  "assets": [
+    {
+      "layer": "ambience",
+      "id": "night",
+      "file": "amb-night.m4a",
+      "title": "Crickets chirping at night (Lisa Redfern)",
+      "source": "Blanket app (rafaelmardojai/blanket, data/resources/sounds/summer-night.ogg), from https://soundbible.com/2083-Crickets-Chirping-At-Night.html",
+      "licence": "Public domain",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "ambience",
+      "id": "pyre",
+      "file": "amb-pyre.m4a",
+      "title": "Fireplace (ezwa)",
+      "source": "Blanket app (rafaelmardojai/blanket, data/resources/sounds/fireplace.ogg), from https://soundbible.com/1543-Fireplace.html",
+      "licence": "Public domain",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "ambience",
+      "id": "river",
+      "file": "amb-river.m4a",
+      "title": "Stream (gluckose)",
+      "source": "Blanket app (rafaelmardojai/blanket, data/resources/sounds/stream.ogg), from https://freesound.org/people/gluckose/sounds/333987/",
+      "licence": "CC0 1.0",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "ambience",
+      "id": "forest",
+      "file": "amb-forest.m4a",
+      "title": "Birds (kvgarlic)",
+      "source": "Blanket app (rafaelmardojai/blanket, data/resources/sounds/birds.ogg), from https://freesound.org/people/kvgarlic/sounds/156826/",
+      "licence": "CC0 1.0",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "ambience",
+      "id": "court",
+      "file": "amb-court.m4a",
+      "title": "Crowd",
+      "source": "Moodist app (remvze/moodist, public/sounds/urban/crowd.mp3); the app lists its sounds as CC0 or Pixabay Content License without saying which",
+      "licence": "CC0 or Pixabay Content License (unconfirmed per file)",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "ambience",
+      "id": "city",
+      "file": "amb-city.m4a",
+      "title": "Night village",
+      "source": "Moodist app (remvze/moodist, public/sounds/places/night-village.mp3); the app lists its sounds as CC0 or Pixabay Content License without saying which",
+      "licence": "CC0 or Pixabay Content License (unconfirmed per file)",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "ambience",
+      "id": "sea",
+      "file": "amb-sea.m4a",
+      "title": "Waves",
+      "source": "Moodist app (remvze/moodist, public/sounds/nature/waves.mp3); the app lists its sounds as CC0 or Pixabay Content License without saying which",
+      "licence": "CC0 or Pixabay Content License (unconfirmed per file)",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "ambience",
+      "id": "temple",
+      "file": "amb-temple.m4a",
+      "title": "Temple",
+      "source": "Moodist app (remvze/moodist, public/sounds/places/temple.mp3); the app lists its sounds as CC0 or Pixabay Content License without saying which",
+      "licence": "CC0 or Pixabay Content License (unconfirmed per file)",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "transition",
+      "id": "page",
+      "file": "tr-page.m4a",
+      "title": "Book page",
+      "source": "AtomCut library (novincode/atomcut-library, packs/opengameart-fantasy-sound-effects-tinysized-sfx/audio/book-page-01.m4a), from OpenGameArt",
+      "licence": "CC0 1.0",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "transition",
+      "id": "page-flip",
+      "file": "tr-page-flip.m4a",
+      "title": "Book flip",
+      "source": "AtomCut library (novincode/atomcut-library, packs/opengameart-book-flip-sounds/audio/book-flip3.m4a), from OpenGameArt",
+      "licence": "CC0 1.0",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "transition",
+      "id": "paper",
+      "file": "tr-paper.m4a",
+      "title": "Paper",
+      "source": "Moodist app (remvze/moodist, public/sounds/things/paper.mp3); the app lists its sounds as CC0 or Pixabay Content License without saying which",
+      "licence": "CC0 or Pixabay Content License (unconfirmed per file)",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "transition",
+      "id": "whoosh-slow",
+      "file": "tr-whoosh-slow.m4a",
+      "title": "Whoosh, slow pass",
+      "source": "AtomCut library (novincode/atomcut-library, packs/motion-essentials/audio/whoosh-pass-slow.wav), CC0 pack",
+      "licence": "CC0 1.0",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "transition",
+      "id": "whoosh-low",
+      "file": "tr-whoosh-low.m4a",
+      "title": "Whoosh, low",
+      "source": "AtomCut library (novincode/atomcut-library, packs/impacts-risers/audio/whoosh-low.wav), CC0 pack",
+      "licence": "CC0 1.0",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "transition",
+      "id": "swell",
+      "file": "tr-swell.m4a",
+      "title": "Swell",
+      "source": "AtomCut library (novincode/atomcut-library, packs/impacts-risers/audio/swell.wav), CC0 pack",
+      "licence": "CC0 1.0",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "transition",
+      "id": "reveal",
+      "file": "tr-reveal.m4a",
+      "title": "Soft reveal",
+      "source": "AtomCut library (novincode/atomcut-library, packs/motion-essentials/audio/reveal-soft.wav), CC0 pack",
+      "licence": "CC0 1.0",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "transition",
+      "id": "riser",
+      "file": "tr-riser.m4a",
+      "title": "Tension riser",
+      "source": "AtomCut library (novincode/atomcut-library, packs/motion-essentials/audio/riser-tension.wav), CC0 pack",
+      "licence": "CC0 1.0",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "transition",
+      "id": "impact",
+      "file": "tr-impact.m4a",
+      "title": "Deep impact",
+      "source": "AtomCut library (novincode/atomcut-library, packs/impacts-risers/audio/impact-deep.wav), CC0 pack",
+      "licence": "CC0 1.0",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "transition",
+      "id": "drop",
+      "file": "tr-drop.m4a",
+      "title": "Sub drop",
+      "source": "AtomCut library (novincode/atomcut-library, packs/impacts-risers/audio/sub-drop.wav), CC0 pack",
+      "licence": "CC0 1.0",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "transition",
+      "id": "tabla",
+      "file": "tr-tabla.m4a",
+      "title": "Tabla loop",
+      "source": "Sonic Pi (sonic-pi-net/sonic-pi, etc/samples/loop_tabla.flac), from freesound.org",
+      "licence": "CC0 1.0",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "transition",
+      "id": "bell",
+      "file": "tr-bell.m4a",
+      "title": "Bell",
+      "source": "Sonic Pi (sonic-pi-net/sonic-pi, etc/samples/perc_bell.flac), from freesound.org",
+      "licence": "CC0 1.0",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "transition",
+      "id": "bell-2",
+      "file": "tr-bell-2.m4a",
+      "title": "Bell 2",
+      "source": "Sonic Pi (sonic-pi-net/sonic-pi, etc/samples/perc_bell2.flac), from freesound.org",
+      "licence": "CC0 1.0",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "transition",
+      "id": "chimes",
+      "file": "tr-chimes.m4a",
+      "title": "Wind chimes",
+      "source": "Moodist app (remvze/moodist, public/sounds/things/wind-chimes.mp3); the app lists its sounds as CC0 or Pixabay Content License without saying which",
+      "licence": "CC0 or Pixabay Content License (unconfirmed per file)",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "layer": "transition",
+      "id": "bowl",
+      "file": "tr-bowl.m4a",
+      "title": "Singing bowl",
+      "source": "Moodist app (remvze/moodist, public/sounds/things/singing-bowl.mp3); the app lists its sounds as CC0 or Pixabay Content License without saying which",
+      "licence": "CC0 or Pixabay Content License (unconfirmed per file)",
+      "credit": "",
+      "checkedOn": "2026-12-01"
+    }
+  ]
 }
