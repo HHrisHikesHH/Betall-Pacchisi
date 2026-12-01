@@ -49,4 +49,4 @@ Check the picture (faces and clothes match the sheets, everyone opaquely clothed
 | 33 | `shared--shinshapa-tree-2.md` | style, vikram, betal, cremation-ground |
 | 34 | `shared--shinshapa-tree-3.md` | style, vikram, betal, cremation-ground |
 
-Still to make from this table: row 33 (the king climbing the tree); until it is placed, the other two tree views take turns. Rows 1 to 32 and 34 are done. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
+Rows 1 to 34 are done; make any later rows next, in order. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.

@@ -1,0 +1,17 @@
+{
+  "cycle": 12,
+  "effects": [
+    {"type": "glow", "x": 46.3, "y": 75.0, "r": 10, "window": [0, 40]},
+    {"type": "glow", "x": 46.5, "y": 72.5, "r": 7, "window": [30, 68]},
+    {"type": "glow", "x": 46.0, "y": 76.0, "r": 9, "window": [62, 100]},
+    {"type": "glow", "x": 34.7, "y": 75.0, "r": 4, "window": [15, 55]},
+    {"type": "glow", "x": 29.9, "y": 74.2, "r": 3, "window": [45, 85]},
+    {"type": "glow", "x": 53.2, "y": 72.8, "r": 4, "window": [5, 45]},
+    {"type": "motes", "box": [42, 59, 10, 17], "count": 9, "window": [0, 100]},
+    {"type": "glint", "x": 31.0, "y": 42.8, "r": 0.7, "window": [8, 20]},
+    {"type": "glint", "x": 31.4, "y": 45.3, "r": 0.7, "window": [8, 20]},
+    {"type": "glint", "x": 56.6, "y": 44.2, "r": 0.7, "window": [58, 70]},
+    {"type": "glint", "x": 57.1, "y": 44.2, "r": 0.7, "window": [58, 70]}
+  ],
+  "layers": []
+}
