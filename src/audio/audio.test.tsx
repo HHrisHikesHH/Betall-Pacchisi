@@ -4,9 +4,10 @@ import { SceneContext, type SceneCue } from '../scene/SceneContext';
 import palette from '../../content/sound.json';
 import { ASSETS } from './assets';
 import { TURN_SOUND, transitionFor } from './cues';
+import { captureSoundFlag, soundEnabled } from './flag';
 import { createEngine, ENTER_DELAY_MS, MASTER_CAP, MUSIC_MAX_S, TURN_DELAY_MS } from './engine';
 import { loadPrefs, savePrefs } from './prefs';
-import { SoundControl } from './SoundControl';
+import { SoundControl, VOLUME_SHOWN_MS } from './SoundControl';
 
 // ---- a minimal Web Audio double -------------------------------------------------------------------------------
 class FakeParam {
@@ -85,6 +86,7 @@ const asAudio = () => new FakeContext() as unknown as AudioContext;
 beforeEach(() => {
   contexts.length = 0;
   window.localStorage.clear();
+  captureSoundFlag('?sound=1'); // the control tests below need the flag; its own tests clear it
 });
 afterEach(() => {
   vi.useRealTimers();
@@ -131,14 +133,14 @@ describe('transitionFor', () => {
 });
 
 describe('prefs', () => {
-  it('defaults to off, volume 2', () => {
-    expect(loadPrefs()).toEqual({ on: false, volume: 2 });
+  it('defaults to off, volume 3', () => {
+    expect(loadPrefs()).toEqual({ on: false, volume: 3 });
   });
   it('round-trips and clamps', () => {
-    savePrefs({ on: true, volume: 3 });
-    expect(loadPrefs()).toEqual({ on: true, volume: 3 });
+    savePrefs({ on: true, volume: 5 });
+    expect(loadPrefs()).toEqual({ on: true, volume: 5 });
     window.localStorage.setItem('betal-pachisi:sound', JSON.stringify({ on: 'yes', volume: 99 }));
-    expect(loadPrefs()).toEqual({ on: false, volume: 3 });
+    expect(loadPrefs()).toEqual({ on: false, volume: 5 });
   });
 });
 
@@ -291,14 +293,15 @@ describe('SoundControl', () => {
     expect(button).toHaveAttribute('data-sound-ambience', 'silence');
     rerender(withScene());
     expect(button).toHaveAttribute('data-sound-ambience', 'silence');
-    fireEvent.change(screen.getByRole('slider'), { target: { value: '3' } });
-    expect(loadPrefs().volume).toBe(3);
+    expect(screen.getByRole('slider')).toHaveAttribute('max', '5');
+    fireEvent.change(screen.getByRole('slider'), { target: { value: '5' } });
+    expect(loadPrefs().volume).toBe(5);
     unmount();
     expect(contexts[0].close).toHaveBeenCalled();
   });
 
   it('does not start sound at load even if "on" was saved', () => {
-    savePrefs({ on: true, volume: 3 });
+    savePrefs({ on: true, volume: 5 });
     const ctor = vi.fn();
     vi.stubGlobal('AudioContext', ctor);
     render(withScene('court'));
@@ -314,5 +317,49 @@ describe('SoundControl', () => {
       fireEvent.click(button);
     });
     expect(button).toHaveAttribute('aria-pressed', 'false');
+  });
+});
+
+describe('sound flag', () => {
+  it('is off unless asked for, is kept once asked, and can be taken away', () => {
+    window.localStorage.clear();
+    expect(soundEnabled('')).toBe(false);
+    captureSoundFlag('?sound=1');
+    expect(soundEnabled('')).toBe(true); // a later page has no query
+    expect(soundEnabled('?sound=0')).toBe(false);
+    captureSoundFlag('?sound=0');
+    expect(soundEnabled('')).toBe(false);
+    expect(soundEnabled('?sound=1')).toBe(true); // still works while it is in the address
+  });
+  it('draws nothing and loads nothing without the flag', () => {
+    window.localStorage.clear();
+    const ctor = vi.fn();
+    vi.stubGlobal('AudioContext', ctor);
+    const { container } = render(withScene('court'));
+    expect(container).toBeEmptyDOMElement();
+    expect(screen.queryByRole('button')).toBeNull();
+    expect(ctor).not.toHaveBeenCalled();
+  });
+  it('shows the volume slider briefly: on turning on, on a click of the volume button, after each move', async () => {
+    vi.stubGlobal('AudioContext', function () {
+      return new FakeContext();
+    });
+    vi.stubGlobal('fetch', vi.fn(async () => ({ ok: true, arrayBuffer: async () => new ArrayBuffer(8) })));
+    render(withScene('court'));
+    vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] });
+    await act(async () => {
+      fireEvent.click(screen.getByRole('button', { name: 'ध्वनि: बंद' }));
+    });
+    expect(screen.getByRole('slider')).toBeInTheDocument();
+    act(() => void vi.advanceTimersByTime(VOLUME_SHOWN_MS - 100));
+    fireEvent.change(screen.getByRole('slider'), { target: { value: '4' } });
+    act(() => void vi.advanceTimersByTime(VOLUME_SHOWN_MS - 100));
+    expect(screen.getByRole('slider')).toBeInTheDocument(); // the move gave it a fresh timer
+    act(() => void vi.advanceTimersByTime(200));
+    expect(screen.queryByRole('slider')).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'आवाज़' }));
+    expect(screen.getByRole('slider')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'आवाज़' }));
+    expect(screen.queryByRole('slider')).toBeNull();
   });
 });

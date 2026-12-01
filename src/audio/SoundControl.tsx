@@ -6,7 +6,8 @@ import { Icon } from '../pothi/Icons';
 import { soundUrl } from './assets';
 import { TURN_SOUND, transitionFor } from './cues';
 import type { SoundEngine } from './engine';
-import { clampVolume, loadPrefs, savePrefs } from './prefs';
+import { soundEnabled } from './flag';
+import { clampVolume, loadPrefs, savePrefs, VOLUME_LEVELS } from './prefs';
 import { TURN_EVENT } from './turn';
 
 type EngineModule = typeof import('./engine');
@@ -20,8 +21,17 @@ export function ambienceUrl(cue: SceneCue | undefined): string | undefined {
  * The reader's sound switch. Off by default; the engine is not even downloaded until the first tap (D-028).
  * Sound follows the scene (D-026): its cues choose the ambience, the sound of the change and the music that enters.
  */
+/** How long the volume slider stays after it was opened or moved. */
+export const VOLUME_SHOWN_MS = 2500;
+
+/** Sound is a trial feature (src/audio/flag.ts): without the flag nothing is drawn and nothing is loaded. */
 export function SoundControl({ slot }: { slot?: Element | null }) {
+  return soundEnabled() ? <Sound slot={slot} /> : null;
+}
+
+function Sound({ slot }: { slot?: Element | null }) {
   const scene = useScene();
+  const [showVolume, setShowVolume] = useState(false);
   const [prefs, setPrefs] = useState(loadPrefs);
   // A saved "on" is not obeyed at load: browsers need a tap before any sound, so the reader taps again.
   const [on, setOn] = useState(false);
@@ -30,6 +40,7 @@ export function SoundControl({ slot }: { slot?: Element | null }) {
   const sceneRef = useRef(scene);
   const volumeRef = useRef(prefs.volume);
   const entered = useRef<SceneCue | undefined>(undefined);
+  const hideTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   sceneRef.current = scene;
   volumeRef.current = prefs.volume;
   const ambience = ambienceUrl(scene.cue);
@@ -61,8 +72,16 @@ export function SoundControl({ slot }: { slot?: Element | null }) {
     return () => window.removeEventListener(TURN_EVENT, rustle);
   }, [on]);
 
+  /** Shows the slider, and hides it again a moment after the reader stops using it. */
+  function peekVolume() {
+    setShowVolume(true);
+    if (hideTimer.current) clearTimeout(hideTimer.current);
+    hideTimer.current = setTimeout(() => setShowVolume(false), VOLUME_SHOWN_MS);
+  }
+
   useEffect(
     () => () => {
+      if (hideTimer.current) clearTimeout(hideTimer.current);
       engineRef.current?.dispose();
       engineRef.current = null;
       loading.current = null;
@@ -83,13 +102,14 @@ export function SoundControl({ slot }: { slot?: Element | null }) {
   async function toggle() {
     if (on) {
       setOn(false);
+      setShowVolume(false);
       savePrefs({ ...prefs, on: false });
       await engineRef.current?.stop();
       return;
     }
     try {
       const engine = await getEngine();
-      engine.setVolume(volumeRef.current / 3);
+      engine.setVolume(volumeRef.current / VOLUME_LEVELS);
       const now = sceneRef.current.cue;
       engine.setAmbience(ambienceUrl(now));
       await engine.start();
@@ -97,6 +117,7 @@ export function SoundControl({ slot }: { slot?: Element | null }) {
       entered.current = now;
       if (now) engine.enter({ music: now.music, musicUrl: soundUrl('music', now.music) });
       setOn(true);
+      peekVolume();
       setPrefs((p) => ({ ...p, on: true }));
       savePrefs({ ...prefs, on: true });
     } catch {
@@ -108,7 +129,8 @@ export function SoundControl({ slot }: { slot?: Element | null }) {
     const volume = clampVolume(value);
     setPrefs((p) => ({ ...p, volume }));
     savePrefs({ ...prefs, on, volume });
-    engineRef.current?.setVolume(volume / 3);
+    engineRef.current?.setVolume(volume / VOLUME_LEVELS);
+    peekVolume();
   }
 
   // Drawn into the reader's own toolbar when it offers a place, so it covers neither the picture nor the title.
@@ -127,12 +149,22 @@ export function SoundControl({ slot }: { slot?: Element | null }) {
         <span className="pothi-hidden">{ui.sound(on)}</span>
       </button>
       {on && (
+        <button
+          type="button"
+          className="pothi-button pothi-button--word"
+          aria-expanded={showVolume}
+          onClick={() => (showVolume ? setShowVolume(false) : peekVolume())}
+        >
+          {ui.soundVolume}
+        </button>
+      )}
+      {on && showVolume && (
         <label className="sound-volume">
           <span>{ui.soundVolume}</span>
           <input
             type="range"
             min={1}
-            max={3}
+            max={VOLUME_LEVELS}
             step={1}
             value={prefs.volume}
             aria-valuetext={ui.soundVolumeLevels[prefs.volume - 1]}

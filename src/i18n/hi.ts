@@ -13,7 +13,7 @@ export const ui = {
   backToCollection: 'सभी कथाओं पर लौटें',
   sound: (on: boolean) => (on ? 'ध्वनि: चालू' : 'ध्वनि: बंद'),
   soundVolume: 'आवाज़',
-  soundVolumeLevels: ['धीमी', 'मध्यम', 'ऊँची'],
+  soundVolumeLevels: ['बहुत धीमी', 'धीमी', 'मध्यम', 'ऊँची', 'बहुत ऊँची'],
   continueReading: 'पढ़ना जारी रखें',
   readingTime: (minutes: number) => `लगभग ${minutes.toLocaleString('hi-IN-u-nu-deva')} मिनट`,
   stateNew: 'नई',

@@ -10,6 +10,9 @@ import '@fontsource/yatra-one/400.css';
 import './styles.css';
 import './pothi/pothi.css';
 import { App } from './App';
+import { captureSoundFlag } from './audio/flag';
+
+captureSoundFlag();
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

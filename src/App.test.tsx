@@ -128,7 +128,13 @@ describe('reader', () => {
     expect(screen.getByText('मसौदा')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'अगली कथा: तीसरी' })).toHaveAttribute('href', '/kathaen/teesri');
     expect(screen.getByRole('main')).toHaveFocus();
-    expect(screen.getByRole('button', { name: 'ध्वनि: बंद' })).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /ध्वनि/ })).toBeNull(); // sound is a trial feature, off by default
+  });
+
+  it('offers the sound switch only to a browser given ?sound=1', async () => {
+    window.localStorage.setItem('betal-pachisi:sound-enabled', '1');
+    renderAt('/kathaen/doosri');
+    expect(await screen.findByRole('button', { name: 'ध्वनि: बंद' })).toBeInTheDocument();
   });
 
   it('gives approved text no label, ends on the contents, and closes to them', async () => {

@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
+import { soundEnabled } from '../audio/flag';
 import { SoundControl } from '../audio/SoundControl';
 import { useDocumentTitle } from '../components/useDocumentTitle';
 import { findNeighbours, findStory, sceneAt, scenes as defaultScenes, type Scene, type Story } from '../content';
@@ -180,7 +181,7 @@ function Reader({ story, next, collectionTitle, scenes }: ReaderProps) {
               onPosition={onPosition}
               onShow={setShown}
               onClose={close}
-              soundSlot={<span className="pothi-sound-slot" ref={setSoundSlot} />}
+              soundSlot={soundEnabled() ? <span className="pothi-sound-slot" ref={setSoundSlot} /> : null}
             />
           )}
         </TaleEndSeen.Provider>
