@@ -112,7 +112,7 @@
       "id": "book-and-ashes",
       "mood": "fire",
       "alt": "चूल्हे के पास पोथी पढ़ता गृहस्थ और राख से उठकर बैठा बच्चा",
-      "prompt": "The last attached image is the kept guest-at-vakrolaka painting: take from it only the room, the hearth and the faces and clothes of the husband and wife; do not copy its pose or layout. The host: a calm village householder of about forty-five, black beard touched with grey, a white dhoti and a rust-red shawl over both shoulders. His wife: a woman of about thirty, a dark green sari with a red border covering her fully, its end over her head, her face drawn and tired. The husband kneels reading from an old worn book of loose leaves tied with thread and lets a pinch of dust fall over the hearth, now cold. From a soft golden glow just in front of the hearth a small child sits up, whole and unhurt, clothed, mouth open to cry. The wife's outstretched hand has stopped midway. Only the third suitor, as in the bottom row of the sheet, stands behind them, rigid with astonishment, staring at the book.",
+      "prompt": "The last attached image is the kept guest-at-vakrolaka painting: take from it only the room, the hearth and the faces and clothes of the husband and wife; do not copy its pose or layout. The host: a calm village householder of about forty-five, black beard touched with grey, a white dhoti and a rust-red shawl over both shoulders. His wife: a woman of about thirty, a dark green sari with a red border covering her fully, its end over her head, her face drawn and tired. The husband kneels reading from an old worn book of loose leaves tied with thread and lets a pinch of dust fall over the hearth, now cold. From a soft golden glow just in front of the hearth a small child sits up, whole and unhurt, clothed, mouth open to cry. The wife's outstretched hand has stopped midway. Only the third suitor (right-hand man in the bottom row of the sheet: DEEP GREEN torn shawl, short curly hair, short beard, ink-stained fingers; not the man in orange and not the long-haired man in blue) stands behind them, rigid with astonishment, staring at the book.",
       "characters": [
         "three-suitors"
       ],
@@ -130,7 +130,7 @@
       "id": "the-theft",
       "mood": "night",
       "alt": "सोते घर में आले से पोथी उठाता तपस्वी",
-      "prompt": "The last attached image is the kept guest-at-vakrolaka painting: take from it only the room, the walls and the hearth; do not copy its pose or layout. Deep night, blue shadow and one small oil lamp. The household sleeps under covers at the far side. Only the third suitor, as in the bottom row of the sheet, is awake: he stands between the wall niche and the open door, a cloth-wrapped book held to his chest, pausing to look back at the sleepers.",
+      "prompt": "The last attached image is the kept guest-at-vakrolaka painting: take from it only the room, the walls and the hearth; do not copy its pose or layout. Deep night, blue shadow and one small oil lamp. The household sleeps under covers at the far side. Only the third suitor (right-hand man in the bottom row of the sheet: DEEP GREEN torn shawl, short curly hair, short beard, ink-stained fingers; not the man in orange and not the long-haired man in blue) is awake: he stands between the wall niche and the open door, a cloth-wrapped book held to his chest, pausing to look back at the sleepers.",
       "characters": [
         "three-suitors"
       ],
