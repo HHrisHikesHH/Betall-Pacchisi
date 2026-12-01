@@ -150,7 +150,7 @@
   },
   "night-walk-2": {
     "variantOf": "night-walk",
-    "alt": "सामने से आते राजा विक्रम, कंधे पर से सीधे पाठक को देखता बेताल",
+    "alt": "राजा विक्रम के कंधे पर से सीधे पाठक को देखता बेताल",
     "prompt": "Seen from ahead: King Vikram, in his night clothes, carries Betal on his back, bent under a heavy dead weight; Betal's arms hang over the king's shoulders and his legs trail behind, feet clear of the ground, the king holding him under the thighs. Nothing is around Betal's neck. The king walks toward the viewer, body turned three-quarters, his face in profile, jaw set. Over his other shoulder Betal's head rises clear of the king's, turned to look straight out at the viewer with a thin knowing smile. One small pyre burns low at the lower right and is the main light; two tiny pyres far behind. The night is truly frightening and almost black. The pyre light is short-ranged: figures and ground are lit in hard orange only on the sides facing a fire, and every side facing away falls into deep shadow. No moon, front light, fill light or even light.",
     "avoid": [
       "any rope or cord around anyone's neck"
@@ -178,7 +178,7 @@
   },
   "night-walk-4": {
     "variantOf": "night-walk",
-    "alt": "ऊपर से: चिताओं के बीच राख पर चलते विक्रम और बेताल",
+    "alt": "राख पर पैरों के निशान छोड़ते, चिताओं के बीच चलते विक्रम और बेताल",
     "prompt": "Seen from high above, as an owl would see it: King Vikram, in his night clothes, carries Betal on his back, bent under a heavy dead weight; Betal's arms hang over the king's shoulders and his legs trail behind, feet clear of the ground, the king holding him under the thighs. Nothing is around Betal's neck. The two figures are small but clear, crossing a wide grey field of ash that winds between several low pyre platforms; their long shadows stretch across the ground and a trail of footprints follows them. The bare branches of one dead tree cross a corner of the picture. The night is truly frightening and almost black. The pyre light is short-ranged: figures and ground are lit in hard orange only on the sides facing a fire, and every side facing away falls into deep shadow. No moon, front light, fill light or even light.",
     "avoid": [
       "any rope or cord around anyone's neck"
@@ -192,7 +192,7 @@
   },
   "night-walk-5": {
     "variantOf": "night-walk",
-    "alt": "जलती चिता के पास से, आसमान के आगे ऊँचे दिखते विक्रम और बेताल",
+    "alt": "धधकती आग के पास, घुप अँधेरे में चलते विक्रम और बेताल",
     "prompt": "Seen from ground level: King Vikram, in his night clothes, carries Betal on his back, bent under a heavy dead weight; Betal's arms hang over the king's shoulders and his legs trail behind, feet clear of the ground, the king holding him under the thighs. Nothing is around Betal's neck. The viewer looks up from beside a low burning pyre in the foreground at the lower left; the king's bare ankles and slippers press into the ash and the two figures loom tall against a swirling black sky, Betal's hair hanging down past the king's chest, his face beside the king's ear, grinning. A skull and bones lie close in the foreground. The night is truly frightening and almost black. The pyre light is short-ranged: figures and ground are lit in hard orange only on the sides facing a fire, and every side facing away falls into deep shadow. No moon, front light, fill light or even light.",
     "avoid": [
       "any rope or cord around anyone's neck"
@@ -206,7 +206,7 @@
   },
   "night-walk-6": {
     "variantOf": "night-walk",
-    "alt": "धधकती चिता के आगे, काली छाया-से विक्रम और बेताल",
+    "alt": "बड़ी चिता और सियारों के बीच से गुज़रते विक्रम और बेताल",
     "prompt": "A wide view in silhouette: King Vikram, in his night clothes, carries Betal on his back, bent under a heavy dead weight; Betal's arms hang over the king's shoulders and his legs trail behind, feet clear of the ground, the king holding him under the thighs. Nothing is around Betal's neck. The king walks toward the left in profile, passing in front of one great blazing pyre far behind him, so that both figures stand out as dark shapes rimmed in thin orange, with only the whites of their eyes and the king's sword hilt catching light. Jackals watch from the black foreground; smoke curls upward in ornamental scrolls. The night is truly frightening and almost black. The pyre light is short-ranged: figures and ground are lit in hard orange only on the sides facing a fire, and every side facing away falls into deep shadow. No moon, front light, fill light or even light.",
     "avoid": [
       "any rope or cord around anyone's neck"
