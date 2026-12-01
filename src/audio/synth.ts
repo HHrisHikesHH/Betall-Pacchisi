@@ -16,7 +16,7 @@ type Rng = () => number;
 const noiseCache = new WeakMap<BaseAudioContext, AudioBuffer>();
 
 /** Four seconds of pink-ish noise (Kellet filter), scaled to a peak of about 0.5. Looped, so it has no seam. */
-function noiseBuffer(ctx: BaseAudioContext): AudioBuffer {
+export function noiseBuffer(ctx: BaseAudioContext): AudioBuffer {
   const cached = noiseCache.get(ctx);
   if (cached) return cached;
   const length = Math.floor(ctx.sampleRate * 4);
@@ -265,7 +265,43 @@ function forest(b: Builder): Bed {
   });
 }
 
-const BUILDERS: Record<BedName, (b: Builder) => Bed> = { day, dusk, night, fire, forest };
+/** Many people at a distance: two voice-high bands of noise, swelling unevenly. No words (D-104). */
+function crowd(b: Builder): Bed {
+  addWind(b, 330, 0.32, 1.6);
+  addWind(b, 620, 0.2, 2.2);
+  addRumble(b, 220, 0.2, 0.21);
+  return b.finish(() => {});
+}
+
+/** A quiet room at night: a low hush and one far cricket. */
+function room(b: Builder): Bed {
+  addRumble(b, 140, 0.25, 0.08);
+  const cricket = addCricket(b, 4450, 0.005, 6, 18);
+  return b.finish(cricket);
+}
+
+/** Chisels tapping on ivory in uneven runs. */
+function workshop(b: Builder): Bed {
+  addRumble(b, 260, 0.2, 0.1);
+  let next = b.ctx.currentTime + 0.5;
+  return b.finish((until) => {
+    while (next < until) {
+      const f = b.between(1700, 2600);
+      note(b, next, f, f * 0.96, 0.05, 0.035, 0.003);
+      next += b.rng() < 0.75 ? b.between(0.25, 0.5) : b.between(1.5, 4);
+    }
+  });
+}
+
+/** Slow waves and sea wind. */
+function sea(b: Builder): Bed {
+  addRumble(b, 420, 0.5, 0.09);
+  addRumble(b, 1300, 0.14, 0.12);
+  addWind(b, 300, 0.25, 0.6);
+  return b.finish(() => {});
+}
+
+const BUILDERS: Record<BedName, (b: Builder) => Bed> = { day, dusk, night, fire, forest, crowd, room, workshop, sea };
 
 export function buildBed(ctx: BaseAudioContext, name: BedName, rng: Rng = Math.random): Bed {
   return BUILDERS[name](new Builder(ctx, rng));

@@ -135,9 +135,17 @@ function Reader({ story, next, collectionTitle, scenes }: ReaderProps) {
   // The paragraph on show: its scene sets the mood of the room and its sound.
   const [shown, setShown] = useState(0);
   usePreloadScenes(scenes, position.paragraph);
-  const mood = sceneAt(scenes, shown)?.mood ?? 'neutral';
-  const silent = sceneAt(scenes, shown)?.ambience === 'silence';
-  const sound: SceneState = useMemo(() => ({ mood, ...(silent ? { sound: 'silence' as const } : {}) }), [mood, silent]);
+  const scene = sceneAt(scenes, shown);
+  const mood = scene?.mood ?? 'neutral';
+  const sound: SceneState = useMemo(
+    () => ({
+      mood,
+      ...(scene
+        ? { cue: { key: `${scene.key}@${scene.start}`, ambience: scene.ambience, music: scene.music, accent: scene.accent } }
+        : {}),
+    }),
+    [mood, scene],
+  );
 
   const [soundSlot, setSoundSlot] = useState<HTMLElement | null>(null);
   const portrait = useMedia('(orientation: portrait)');

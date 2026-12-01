@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { ui } from '../i18n/hi';
-import { useScene } from '../scene/SceneContext';
-import { bedFor } from './beds';
+import { useScene, type SceneCue } from '../scene/SceneContext';
+import { soundUrl } from './assets';
+import { bedFor, type BedName } from './beds';
 import type { SoundEngine } from './engine';
 import { Icon } from '../pothi/Icons';
 import { clampVolume, loadPrefs, savePrefs } from './prefs';
@@ -10,9 +11,25 @@ import { TURN_EVENT } from './turn';
 
 type EngineModule = typeof import('./engine');
 
+function applyAmbience(engine: SoundEngine, bed: BedName | null, cue?: SceneCue) {
+  engine.setBed(bed, cue && soundUrl('ambience', cue.ambience));
+}
+
+/** `withAccent` is false when sound is switched on mid-scene: the moment the accent marks has passed. */
+function enterScene(engine: SoundEngine, cue: SceneCue, withAccent = true) {
+  const accent = withAccent ? cue.accent : 'none';
+  engine.enter({
+    music: cue.music,
+    musicUrl: soundUrl('music', cue.music),
+    accent,
+    accentUrl: soundUrl('accent', accent),
+  });
+}
+
 /**
  * The reader's sound switch. Off by default; the engine is not even downloaded until the first tap (D-028).
- * Sound follows the scene (D-026): the bed comes from the mood, and "silence" cues and neutral scenes are quiet (D-027).
+ * Sound follows the scene (D-026): its cues choose the ambience, the music that enters and the accent, and a
+ * "silence" cue or a neutral page is quiet (D-027).
  */
 export function SoundControl({ slot }: { slot?: Element | null }) {
   const scene = useScene();
@@ -22,14 +39,27 @@ export function SoundControl({ slot }: { slot?: Element | null }) {
   const [on, setOn] = useState(false);
   const engineRef = useRef<SoundEngine | null>(null);
   const loading = useRef<Promise<SoundEngine> | null>(null);
-  const bedRef = useRef(bed);
+  const sceneRef = useRef(scene);
   const volumeRef = useRef(prefs.volume);
-  bedRef.current = bed;
+  const entered = useRef<string | undefined>(undefined);
+  sceneRef.current = scene;
   volumeRef.current = prefs.volume;
 
+  const ambience = scene.cue?.ambience;
   useEffect(() => {
-    engineRef.current?.setBed(on ? bed : null);
-  }, [bed, on]);
+    const engine = engineRef.current;
+    if (!engine) return;
+    if (on) applyAmbience(engine, bed, sceneRef.current.cue);
+    else engine.setBed(null);
+  }, [bed, ambience, on]);
+
+  const key = scene.cue?.key;
+  useEffect(() => {
+    const cue = sceneRef.current.cue;
+    if (!on || !cue || !engineRef.current || entered.current === cue.key) return;
+    entered.current = cue.key;
+    enterScene(engineRef.current, cue);
+  }, [key, on]);
 
   // a soft rustle with each turned leaf, only while sound is on
   useEffect(() => {
@@ -68,8 +98,11 @@ export function SoundControl({ slot }: { slot?: Element | null }) {
     try {
       const engine = await getEngine();
       engine.setVolume(volumeRef.current / 3);
-      engine.setBed(bedRef.current);
+      const now = sceneRef.current;
+      applyAmbience(engine, bedFor(now), now.cue);
       await engine.start();
+      entered.current = now.cue?.key;
+      if (now.cue) enterScene(engine, now.cue, false);
       setOn(true);
       setPrefs((p) => ({ ...p, on: true }));
       savePrefs({ ...prefs, on: true });

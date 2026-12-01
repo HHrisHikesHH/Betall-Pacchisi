@@ -2,8 +2,10 @@ import { act, fireEvent, render, screen, waitFor } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { MOODS } from '../scene/moods';
 import { SceneContext } from '../scene/SceneContext';
-import { BED_NAMES, bedFor } from './beds';
-import { createEngine, MASTER_CAP } from './engine';
+import palette from '../../content/sound.json';
+import { ACCENTS } from './accents';
+import { AMBIENCE_BED, BED_NAMES, bedFor } from './beds';
+import { BREATH, createEngine, ENTER_DELAY_MS, MASTER_CAP, MUSIC_MAX_S } from './engine';
 import { loadPrefs, savePrefs } from './prefs';
 import { SoundControl } from './SoundControl';
 
@@ -62,6 +64,7 @@ class FakeContext {
   createBiquadFilter = () => this.node();
   createBufferSource = () => this.node();
   createDynamicsCompressor = () => this.node();
+  decodeAudioData = vi.fn(async () => ({ duration: 90 }));
   createBuffer(_c: number, length: number) {
     return { getChannelData: () => new Float32Array(length) };
   }
@@ -96,10 +99,14 @@ describe('bedFor', () => {
     expect(bedFor({ mood: 'forest' })).toBe('forest');
     expect(bedFor({ mood: 'neutral' })).toBeNull();
     expect(MOODS.filter((m) => bedFor({ mood: m }) === null)).toEqual(['neutral']);
-    expect(new Set(BED_NAMES).size).toBe(5);
+    expect(new Set(BED_NAMES).size).toBe(BED_NAMES.length);
   });
-  it('lets "silence" beat any mood', () => {
-    for (const mood of MOODS) expect(bedFor({ mood, sound: 'silence' })).toBeNull();
+  it('lets the ambience cue beat the mood, silence included', () => {
+    for (const mood of MOODS) expect(bedFor({ mood, cue: { ambience: 'silence' } })).toBeNull();
+    expect(bedFor({ mood: 'night', cue: { ambience: 'sea' } })).toBe('sea');
+  });
+  it('has a bed or a chosen silence for every ambience in the palette', () => {
+    expect(Object.keys(AMBIENCE_BED).sort()).toEqual(Object.keys(palette.ambience).sort());
   });
 });
 
@@ -234,9 +241,83 @@ describe('engine', () => {
 });
 
 // ---- the control ------------------------------------------------------------------------------------------------
+// ---- doorways ---------------------------------------------------------------------------------------------------
+describe('entering a scene', () => {
+  const started = async () => {
+    vi.useFakeTimers();
+    const load = vi.fn(async () => new ArrayBuffer(8));
+    const engine = createEngine({ createContext: asAudio, random: () => 0.5, load });
+    const starting = engine.start();
+    await starting;
+    return { engine, load, ctx: contexts[0] };
+  };
+  const wait = () => vi.advanceTimersByTimeAsync(ENTER_DELAY_MS + 50);
+
+  it('plays music once when the cue changes, and cuts it at the doorway length', async () => {
+    const { engine, load, ctx } = await started();
+    engine.enter({ music: 'bansuri', musicUrl: '/b.m4a', accent: 'none' });
+    await wait();
+    expect(load).toHaveBeenCalledTimes(1);
+    const source = ctx.nodes.at(-2)!; // source, then its gain
+    expect(source.loop).toBe(false);
+    expect(source.gain.linearRampToValueAtTime).not.toHaveBeenCalled();
+    expect(ctx.nodes.at(-1)!.gain.linearRampToValueAtTime.mock.calls.at(-1)).toEqual([0, MUSIC_MAX_S]);
+    const nodes = ctx.nodes.length;
+    engine.enter({ music: 'bansuri', musicUrl: '/b.m4a', accent: 'none' });
+    await wait();
+    expect(ctx.nodes.length).toBe(nodes); // the same cue does not start again
+    engine.enter({ music: 'none', accent: 'none' });
+    expect(source.stopped).toBeGreaterThan(1);
+    engine.dispose();
+  });
+
+  it('stays quiet for a scene turned past', async () => {
+    const { engine, load } = await started();
+    engine.enter({ music: 'damru', musicUrl: '/d.m4a', accent: 'gem-fall' });
+    await vi.advanceTimersByTimeAsync(ENTER_DELAY_MS / 2);
+    engine.enter({ music: 'none', accent: 'none' });
+    await wait();
+    expect(load).not.toHaveBeenCalled();
+    engine.dispose();
+  });
+
+  it('still plays music whose first scene was turned past', async () => {
+    const { engine, load } = await started();
+    engine.enter({ music: 'bansuri', musicUrl: '/b.m4a', accent: 'none' });
+    engine.enter({ music: 'bansuri', musicUrl: '/b.m4a', accent: 'none' });
+    await wait();
+    expect(load).toHaveBeenCalledTimes(1);
+    engine.dispose();
+  });
+
+  it('generates its accents, and a breath drops the ambience', async () => {
+    const { engine, ctx } = await started();
+    for (const accent of Object.keys(ACCENTS)) {
+      const before = ctx.nodes.length;
+      engine.enter({ music: 'none', accent });
+      await wait();
+      expect(ctx.nodes.length, accent).toBeGreaterThan(before);
+    }
+    const bus = ctx.nodes[2];
+    engine.enter({ music: 'none', accent: BREATH });
+    await wait();
+    expect(bus.gain.linearRampToValueAtTime.mock.calls.map((c) => c[0])).toEqual([0, 1]);
+    engine.dispose();
+  });
+
+  it('falls back to the generated bed when a recording cannot be loaded', async () => {
+    const engine = createEngine({ createContext: asAudio, load: async () => Promise.reject(new Error('offline')) });
+    engine.setBed('night', '/n.m4a');
+    await engine.start();
+    await new Promise((resolve) => setTimeout(resolve, 0));
+    expect(contexts[0].nodes.length).toBeGreaterThan(10);
+    engine.dispose();
+  });
+});
+
 function withScene(mood: 'day' | 'neutral' | 'fire', sound?: 'silence') {
   return (
-    <SceneContext.Provider value={{ mood, sound }}>
+    <SceneContext.Provider value={{ mood, cue: sound && { key: 'q', ambience: sound, music: 'none', accent: 'none' } }}>
       <SoundControl />
     </SceneContext.Provider>
   );
