@@ -9,7 +9,8 @@
     "city": "Town street, distant voices",
     "indoors": "Quiet house at night, lamp flicker",
     "workshop": "Fine chisels tapping",
-    "sea": "Waves and sea wind"
+    "sea": "Waves and sea wind",
+    "temple": "Temple courtyard: bells far off, quiet voices"
   },
   "music": {
     "none": "No music",
@@ -29,5 +30,24 @@
     "gem-fall": "A gem ringing on marble",
     "conch": "A single conch",
     "child-silence": "Everything stops for one breath"
+  },
+  "transition": {
+    "auto": "The player chooses from the scene's feeling (src/audio/cues.ts)",
+    "none": "No sound at this change",
+    "page": "A page turned",
+    "page-flip": "Pages riffled",
+    "paper": "Paper handled",
+    "whoosh-slow": "Soft whoosh: to a new place",
+    "whoosh-low": "Low whoosh: Betal's flight",
+    "swell": "A swell: danger, a sudden turn",
+    "reveal": "A soft reveal: love, wonder",
+    "riser": "Tension riser: a scare (rare)",
+    "impact": "Deep hit: a scare (rare)",
+    "drop": "Sub drop: a scare (rare)",
+    "tabla": "A tabla phrase: court, comedy",
+    "bell": "A temple bell",
+    "bell-2": "A second bell: grief, weight",
+    "chimes": "Wind chimes",
+    "bowl": "A singing bowl (temple scenes only; never for Kshantishil, D-055)"
   }
 }

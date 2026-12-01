@@ -3,15 +3,16 @@ const KEY = 'betal-pachisi:sound';
 
 export interface SoundPrefs {
   on: boolean;
-  /** 1 to 3 */
+  /** 1 to 5 */
   volume: number;
 }
 
-export const DEFAULT_PREFS: SoundPrefs = { on: false, volume: 2 };
+export const VOLUME_LEVELS = 5;
+export const DEFAULT_PREFS: SoundPrefs = { on: false, volume: 3 };
 
 export function clampVolume(value: unknown): number {
   const n = Math.round(Number(value));
-  return Number.isFinite(n) ? Math.min(3, Math.max(1, n)) : DEFAULT_PREFS.volume;
+  return Number.isFinite(n) ? Math.min(VOLUME_LEVELS, Math.max(1, n)) : DEFAULT_PREFS.volume;
 }
 
 export function loadPrefs(): SoundPrefs {
