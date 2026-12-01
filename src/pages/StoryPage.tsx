@@ -141,7 +141,7 @@ function Reader({ story, next, collectionTitle, scenes }: ReaderProps) {
     () => ({
       mood,
       ...(scene
-        ? { cue: { key: `${scene.key}@${scene.start}`, ambience: scene.ambience, music: scene.music, accent: scene.accent } }
+        ? { cue: { key: `${scene.key}@${scene.start}`, ambience: scene.ambience, music: scene.music, accent: scene.accent, transition: scene.transition } }
         : {}),
     }),
     [mood, scene],

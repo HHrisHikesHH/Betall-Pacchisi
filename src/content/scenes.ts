@@ -43,7 +43,7 @@ export interface ArtExtra {
 }
 
 /** The named sounds a scene may ask for; also the list of audio still to be made. */
-export type SoundPalette = Record<'ambience' | 'music' | 'accent', Record<string, string>>;
+export type SoundPalette = Record<'ambience' | 'music' | 'accent' | 'transition', Record<string, string>>;
 
 export interface SceneLibrary {
   art: ArtNotes;
@@ -53,7 +53,7 @@ export interface SceneLibrary {
 }
 
 const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const OVERRIDABLE = ['mood', 'ambience', 'music', 'accent', 'alt', 'moves'];
+const OVERRIDABLE = ['mood', 'ambience', 'music', 'accent', 'transition', 'alt', 'moves'];
 
 type Raw = Record<string, unknown>;
 const isObject = (value: unknown): value is Raw => typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -162,6 +162,7 @@ export function parseSceneFile(
     const mood = text('mood');
     if (!(MOODS as readonly string[]).includes(mood)) fail(`${key}: "mood" must be one of ${MOODS.join(', ')}`);
     const sound = (field: keyof SoundPalette): string => {
+      if (field === 'transition' && (raw.transition === undefined || raw.transition === 'auto')) return 'auto';
       const value = text(field);
       if (!Object.hasOwn(library.sound[field], value)) fail(`${key}: unknown ${field} "${value}" (add it to content/sound.json)`);
       return value;
@@ -208,6 +209,7 @@ export function parseSceneFile(
       ambience: sound('ambience'),
       music: sound('music'),
       accent: sound('accent'),
+      transition: sound('transition'),
     };
   });
 }

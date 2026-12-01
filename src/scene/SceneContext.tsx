@@ -14,6 +14,8 @@ export interface SceneCue {
   ambience: string;
   music: string;
   accent: string;
+  /** The scene's own change sound, or "auto" (src/audio/cues.ts chooses). */
+  transition: string;
 }
 
 export const NEUTRAL_SCENE: SceneState = { mood: 'neutral' };

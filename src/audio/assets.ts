@@ -2,7 +2,7 @@
 // (D-029, D-072). Files are fetched by the engine when a scene first asks for them, so none load while sound is off.
 import register from '../../content/sound-assets.json';
 
-export type Layer = 'ambience' | 'music' | 'accent';
+export type Layer = 'ambience' | 'music' | 'accent' | 'transition';
 
 export interface SoundAsset {
   layer: Layer;

@@ -17,7 +17,7 @@ const library: SceneLibrary = {
     characters: { king: 'KING' },
     refs: { court: { kind: 'place', name: 'the court', prompt: 'P' } },
   },
-  sound: { ambience: { night: 'n' }, music: { none: '-', damru: 'd' }, accent: { none: '-' } },
+  sound: { ambience: { night: 'n' }, music: { none: '-', damru: 'd' }, accent: { none: '-' }, transition: { auto: '-', page: 'p' } },
   shared: { walk: { ...walk, id: undefined, characters: ['king'] } },
 };
 const parse = (list: object[]) => parseSceneFile('a.scenes.json', JSON.stringify({ scenes: list }), story, library);

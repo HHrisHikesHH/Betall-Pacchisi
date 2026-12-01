@@ -56,6 +56,8 @@ export interface Scene {
   ambience: string;
   music: string;
   accent: string;
+  /** Sound at the scene change: "auto" lets the player choose (content/sound.json "transition"). */
+  transition: string;
 }
 
 export interface Collection {

@@ -2,38 +2,26 @@ import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { ui } from '../i18n/hi';
 import { useScene, type SceneCue } from '../scene/SceneContext';
-import { soundUrl } from './assets';
-import { bedFor, type BedName } from './beds';
-import type { SoundEngine } from './engine';
 import { Icon } from '../pothi/Icons';
+import { soundUrl } from './assets';
+import { TURN_SOUND, transitionFor } from './cues';
+import type { SoundEngine } from './engine';
 import { clampVolume, loadPrefs, savePrefs } from './prefs';
 import { TURN_EVENT } from './turn';
 
 type EngineModule = typeof import('./engine');
 
-function applyAmbience(engine: SoundEngine, bed: BedName | null, cue?: SceneCue) {
-  engine.setBed(bed, cue && soundUrl('ambience', cue.ambience));
-}
-
-/** `withAccent` is false when sound is switched on mid-scene: the moment the accent marks has passed. */
-function enterScene(engine: SoundEngine, cue: SceneCue, withAccent = true) {
-  const accent = withAccent ? cue.accent : 'none';
-  engine.enter({
-    music: cue.music,
-    musicUrl: soundUrl('music', cue.music),
-    accent,
-    accentUrl: soundUrl('accent', accent),
-  });
+/** The ambience a scene asks for; a page without cues, or a cue with no recording, is silent (D-027). */
+export function ambienceUrl(cue: SceneCue | undefined): string | undefined {
+  return cue && soundUrl('ambience', cue.ambience);
 }
 
 /**
  * The reader's sound switch. Off by default; the engine is not even downloaded until the first tap (D-028).
- * Sound follows the scene (D-026): its cues choose the ambience, the music that enters and the accent, and a
- * "silence" cue or a neutral page is quiet (D-027).
+ * Sound follows the scene (D-026): its cues choose the ambience, the sound of the change and the music that enters.
  */
 export function SoundControl({ slot }: { slot?: Element | null }) {
   const scene = useScene();
-  const bed = bedFor(scene);
   const [prefs, setPrefs] = useState(loadPrefs);
   // A saved "on" is not obeyed at load: browsers need a tap before any sound, so the reader taps again.
   const [on, setOn] = useState(false);
@@ -41,30 +29,34 @@ export function SoundControl({ slot }: { slot?: Element | null }) {
   const loading = useRef<Promise<SoundEngine> | null>(null);
   const sceneRef = useRef(scene);
   const volumeRef = useRef(prefs.volume);
-  const entered = useRef<string | undefined>(undefined);
+  const entered = useRef<SceneCue | undefined>(undefined);
   sceneRef.current = scene;
   volumeRef.current = prefs.volume;
+  const ambience = ambienceUrl(scene.cue);
 
-  const ambience = scene.cue?.ambience;
   useEffect(() => {
-    const engine = engineRef.current;
-    if (!engine) return;
-    if (on) applyAmbience(engine, bed, sceneRef.current.cue);
-    else engine.setBed(null);
-  }, [bed, ambience, on]);
+    engineRef.current?.setAmbience(on ? ambience : undefined);
+  }, [ambience, on]);
 
   const key = scene.cue?.key;
   useEffect(() => {
     const cue = sceneRef.current.cue;
-    if (!on || !cue || !engineRef.current || entered.current === cue.key) return;
-    entered.current = cue.key;
-    enterScene(engineRef.current, cue);
+    const engine = engineRef.current;
+    if (!on || !cue || !engine || entered.current?.key === cue.key) return;
+    const prev = entered.current;
+    entered.current = cue;
+    const transition = transitionFor(prev, cue);
+    engine.enter({
+      music: cue.music,
+      musicUrl: soundUrl('music', cue.music),
+      transitionUrl: soundUrl('transition', transition),
+    });
   }, [key, on]);
 
-  // a soft rustle with each turned leaf, only while sound is on
+  // a leaf turned inside a scene: paper
   useEffect(() => {
     if (!on) return;
-    const rustle = () => engineRef.current?.turn();
+    const rustle = () => engineRef.current?.turn(soundUrl('transition', TURN_SOUND));
     window.addEventListener(TURN_EVENT, rustle);
     return () => window.removeEventListener(TURN_EVENT, rustle);
   }, [on]);
@@ -98,11 +90,12 @@ export function SoundControl({ slot }: { slot?: Element | null }) {
     try {
       const engine = await getEngine();
       engine.setVolume(volumeRef.current / 3);
-      const now = sceneRef.current;
-      applyAmbience(engine, bedFor(now), now.cue);
+      const now = sceneRef.current.cue;
+      engine.setAmbience(ambienceUrl(now));
       await engine.start();
-      entered.current = now.cue?.key;
-      if (now.cue) enterScene(engine, now.cue, false);
+      // the scene in view starts quietly: no change sound, but its music may enter
+      entered.current = now;
+      if (now) engine.enter({ music: now.music, musicUrl: soundUrl('music', now.music) });
       setOn(true);
       setPrefs((p) => ({ ...p, on: true }));
       savePrefs({ ...prefs, on: true });
@@ -127,7 +120,7 @@ export function SoundControl({ slot }: { slot?: Element | null }) {
         className="pothi-button sound-toggle"
         aria-pressed={on}
         title={ui.sound(on)}
-        data-sound-bed={on ? (bed ?? 'silence') : 'off'}
+        data-sound-ambience={on ? (scene.cue?.ambience ?? 'silence') : 'off'}
         onClick={() => void toggle()}
       >
         <Icon name={on ? 'soundOn' : 'soundOff'} />
