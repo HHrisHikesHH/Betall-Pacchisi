@@ -9,208 +9,273 @@
       "id": "girl-in-the-garden",
       "mood": "day",
       "alt": "सेठ के बाग़ में सखियों के साथ गेंद खेलती मदनसेना, दीवार के पास ठिठका धर्मदत्त",
-      "prompt": "A rich merchant's walled garden at Anangapura with mango trees, jasmine creepers and a swing; the adult young woman Madanasena runs after a ball among laughing adult companions; at the garden wall a young merchant stands rooted, staring, while his friend walks on ahead.",
+      "prompt": "A rich merchant's walled garden at Anangapura in morning light: mango trees, jasmine creepers, a swing and a fountain. Madanasena, in day clothes, runs after a ball among laughing adult women companions. Beyond the low garden wall Dharmadatta stands rooted, staring, while his friend walks on without him.",
       "characters": [
         "madanasena",
         "dharmadatta"
       ],
       "ambience": "forest",
       "music": "bansuri",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "children",
+        "the bride's clothes"
+      ]
     },
     {
       "at": "उस रात उसे नींद",
       "id": "sleepless-night",
       "mood": "night",
       "alt": "रात भर करवटें बदलता धर्मदत्त, खिड़की से आती चाँदनी और दीया",
-      "prompt": "A merchant's bedroom at night: the young man lies awake, feverish and restless on his bed, one arm over his eyes; moonlight falls through a latticed window; a servant at the door relights a small oil lamp.",
+      "prompt": "A merchant's bedroom at night: Dharmadatta, in a loose pale coat, lies awake on his bed, feverish and restless, one arm across his eyes, the covers twisted. Moonlight falls through a latticed window. A servant at the door relights a small oil lamp.",
       "characters": [
         "dharmadatta"
       ],
       "ambience": "indoors",
       "music": "night-drone",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "Madanasena"
+      ]
     },
     {
       "at": "अगली सुबह वह फिर",
       "id": "the-plea",
       "mood": "day",
       "alt": "सूने बाग़ में फूलों की टोकरी नीचे रखकर धर्मदत्त को चले जाने को कहती मदनसेना",
-      "prompt": "Morning in the empty garden by the jasmine creepers; Madanasena has set her flower basket down and stands upright, one hand raised to send him away; the young merchant leans toward her, pleading, one foot stepped forward; the garden gate behind is empty. No touching.",
+      "prompt": "The last attached image is the kept girl-in-the-garden painting: take from it only the garden, its creepers and wall; do not copy its pose or layout. A quiet morning, the garden otherwise empty. By the jasmine Madanasena, in day clothes, has set down her flower basket and stands upright, one hand raised to send him away. Dharmadatta leans toward her, pleading, one foot stepped forward, an arm's length and more between them.",
       "characters": [
         "madanasena",
         "dharmadatta"
       ],
       "ambience": "forest",
       "music": "damru",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "touching",
+        "other people",
+        "a ball"
+      ]
     },
     {
       "at": "उस एक क़दम में",
       "id": "alone-in-the-garden",
       "mood": "day",
       "alt": "सूने बाग़ में पीछे हटती मदनसेना, फाटक की ओर उसकी नज़र, आगे बढ़ता धर्मदत्त",
-      "prompt": "The empty garden seen wider: the house shut, the gate deserted; Madanasena, alone, glances toward the gate, alert and afraid, thinking fast; the young merchant, red-eyed from a sleepless night, has stepped closer. The threat is in the distance between them; no touching, nothing violent shown.",
+      "prompt": "The last attached image is the kept girl-in-the-garden painting: take from it only the garden, its gate and the house; do not copy its pose or layout. The empty garden seen from farther off: shutters closed, nobody at the gate. Madanasena glances sideways toward the gate, alert and afraid, thinking fast. Dharmadatta, red-eyed and dishevelled after a sleepless night, has stepped closer. Long open ground around them makes her aloneness clear.",
       "characters": [
         "madanasena",
         "dharmadatta"
       ],
       "ambience": "silence",
       "music": "damru",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "touching",
+        "violence",
+        "a weapon",
+        "other people"
+      ]
     },
     {
       "at": "\"तो ऐसा ही सही,\"",
       "id": "the-oath",
       "mood": "day",
       "alt": "सूने बाग़ में धर्मदत्त के सामने क़सम खाती मदनसेना, नीचे मुरझाते फूल",
-      "prompt": "The same garden; Madanasena, grave and wary, raises her right palm to swear an oath; the young merchant watches her with an intent, unsmiling look, keeping his distance; the forgotten basket of jasmine wilts in the sun at her feet.",
+      "prompt": "The last attached image is the kept girl-in-the-garden painting: take from it only the garden and its creepers; do not copy its pose or layout. Madanasena, grave and wary, raises her right palm and swears an oath. Dharmadatta watches her with an intent, unsmiling look and keeps his distance. The basket of jasmine at her feet is wilting in the hard sun.",
       "characters": [
         "madanasena",
         "dharmadatta"
       ],
       "ambience": "silence",
       "music": "grief-string",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "touching",
+        "smiles",
+        "other people"
+      ]
     },
     {
       "at": "ब्याह के दिन आए।",
       "id": "the-wedding",
       "mood": "day",
       "alt": "गेंदे से सजे मंडप में कन्यादान करते पिता, गहनों से लदी मदनसेना और समुद्रदत्त",
-      "prompt": "A wedding canopy hung with marigold garlands in a merchant's courtyard; drummers and singing women around; the bride Madanasena in red, heavy with a gold necklace, earrings and gold bangles, sits beside the groom Samudradatta while her grey-bearded father, eyes wet, performs the giving of the bride.",
+      "prompt": "A wedding canopy hung with marigold garlands in a merchant's courtyard, drummers and singing women around. Madanasena as a bride, in red with her gold necklace, earrings and bangles, sits beside Samudradatta, while her grey-bearded father, a shawl over both shoulders and his eyes wet, places her hand in the groom's.",
       "characters": [
         "madanasena",
         "samudradatta"
       ],
       "ambience": "court",
       "music": "court-strings",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "Dharmadatta",
+        "a smile on the bride's face"
+      ]
     },
     {
       "at": "रात को वह समुद्रदत्त",
       "id": "wedding-night-tears",
       "mood": "night",
       "alt": "सजे कमरे में मुँह फेरकर रोती दुलहन, और ठिठककर उसे देखता समुद्रदत्त",
-      "prompt": "A bridal chamber at night with a flower-strewn bed and one oil lamp in the corner; the bride sits turned away, shoulders shaking as she weeps silently; the groom sits a little apart, not touching her, looking at her wet cheek in the lamplight.",
+      "prompt": "A decorated chamber at night, a flower-strewn bed and one oil lamp in the corner. Madanasena in her bridal red and gold sits turned away, shoulders hunched, weeping without a sound. Samudradatta sits a little apart, dressed in his wedding coat, not touching her, looking at the tear on her cheek in the lamplight.",
       "characters": [
         "madanasena",
         "samudradatta"
       ],
       "ambience": "indoors",
       "music": "grief-string",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "touching",
+        "any undressing"
+      ]
     },
     {
       "at": "तब उसने सब कह",
       "id": "the-release",
       "mood": "night",
       "alt": "दीये के सामने सिर झुकाए बैठा समुद्रदत्त, दरवाज़े पर मुड़कर देखती मदनसेना",
-      "prompt": "The same chamber; the groom sits stunned before the lamp, head bowed, eyes on the flame; at the open door the bride, still in her wedding clothes and gold, turns back once to look at him before going out into the night.",
+      "prompt": "The last attached image is the kept wedding-night-tears painting: take from it only the chamber and the lamp; do not copy its pose or layout. Samudradatta sits stunned before the lamp, head bowed, eyes on the flame. At the open door Madanasena, still in her wedding red and gold, looks back at him once before stepping out into the night.",
       "characters": [
         "madanasena",
         "samudradatta"
       ],
       "ambience": "indoors",
       "music": "night-drone",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "touching",
+        "anger or violence"
+      ]
     },
     {
       "at": "तब तक चाँद निकल",
       "id": "bride-on-the-moonlit-road",
       "mood": "night",
       "alt": "चाँदनी में सफ़ेद पड़ी गली में अकेली चलती, गहनों से लदी दुलहन",
-      "prompt": "A large yellow moon rising over trees in the east; whitewashed-looking lanes of a sleeping town in moonlight; a lone bride in red and gold walks quickly, pressing her bangles with one hand to quiet them.",
+      "prompt": "A large yellow moon rising over dark trees in the east, the whitewashed lanes of a sleeping town washed in moonlight. Madanasena, alone in bridal red and gold, walks quickly, one hand pressing her bangles to keep them quiet.",
       "characters": [
         "madanasena"
       ],
       "ambience": "city",
       "music": "night-drone",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "other people"
+      ]
     },
     {
       "at": "एक ऐसी गली में,",
       "id": "hand-from-the-dark",
       "mood": "night",
       "alt": "अँधेरी गली में दुलहन का आँचल पकड़े चोर, उसे अपना हार देती मदनसेना",
-      "prompt": "A narrow lane between high dark walls, no lamps; a thief steps half out of the shadow gripping the edge of the bride's veil; she does not pull away but holds out her gold necklace to him; he does not take it. Tense, nothing violent shown.",
+      "prompt": "A narrow lane between high dark walls, no lamp, only a strip of moonlight. A thief steps half out of the shadow and grips the trailing end of the bride's sari. Madanasena does not pull away; she holds out her gold necklace to him on her open palm. He does not take it.",
       "characters": [
         "madanasena",
         "thief"
       ],
       "ambience": "city",
       "music": "damru",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "a weapon",
+        "touching her body",
+        "violence"
+      ]
     },
     {
       "at": "चोर ने आँचल छोड़",
       "id": "the-thief-waits",
       "mood": "night",
       "alt": "दीवार से पीठ टिकाकर अँधेरी गली में इंतज़ार करता चोर, दूर जाती दुलहन",
-      "prompt": "The dark lane; the thief sits with his back against the high wall, arms on his knees, watching the far end of the lane where the small figure of the bride walks away into moonlight.",
+      "prompt": "The last attached image is the kept hand-from-the-dark painting: take from it only the lane, its walls and the thief's face and clothes; do not copy its pose or layout. The thief sits on the ground, back against the high wall, arms across his knees, watching the far end of the lane, where the small figure of the bride walks away into moonlight.",
       "characters": [
         "thief",
         "madanasena"
       ],
       "ambience": "silence",
       "music": "night-drone",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "a weapon",
+        "a necklace in his hands"
+      ]
     },
     {
       "at": "मदनसेना आगे बढ़ी,",
       "id": "at-dharmadattas-door",
       "mood": "night",
       "alt": "रात में अपने दरवाज़े पर अकेली दुलहन को देखकर हैरान धर्मदत्त",
-      "prompt": "The doorway of a merchant's house at night, a lamp inside; the young merchant stands in the door, more astonished than glad; before him the bride stands alone in her wedding clothes and gold, upright, speaking.",
+      "prompt": "The lamplit doorway of a merchant's house at night. Dharmadatta stands in the door, more astonished and uneasy than glad. Before him, outside the threshold, Madanasena stands alone in her bridal red and gold, upright, speaking.",
       "characters": [
         "dharmadatta",
         "madanasena"
       ],
       "ambience": "city",
       "music": "night-drone",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "touching",
+        "her entering the house",
+        "other people"
+      ]
     },
     {
       "at": "मदनसेना लौटी।",
       "id": "back-to-the-thief",
       "mood": "night",
       "alt": "वचन निभाने उसी अँधेरी गली में लौटी मदनसेना, उठकर खड़ा होता चोर",
-      "prompt": "The moon now high; the same dark lane between high walls; the bride walks back into it of her own accord; at the far end the thief rises from the wall to his feet, watching her come.",
+      "prompt": "The last attached image is the kept hand-from-the-dark painting: take from it only the lane and its walls; do not copy its pose or layout. The moon now high. Madanasena walks back into the lane of her own accord, calm and upright. At the far end the thief rises from the ground to his feet, watching her come, plainly surprised.",
       "characters": [
         "madanasena",
         "thief"
       ],
       "ambience": "city",
       "music": "night-drone",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "a weapon",
+        "touching"
+      ]
     },
     {
       "at": "\"तुम्हारे सच ने मुझे",
       "id": "jewels-kept",
       "mood": "night",
       "alt": "गहनों समेत घर की ओर जाती मदनसेना, कुछ दूरी रखकर पीछे चलता चोर",
-      "prompt": "Moonlit town lanes; the bride, her gold necklace and bangles still on her, walks toward a house with a lit doorway; some distance behind, the thief follows quietly with empty hands, keeping well back.",
+      "prompt": "Moonlit town lanes near dawn. Madanasena, her gold necklace and bangles still on her, walks toward a house with a lit doorway. Well behind her the thief follows quietly with empty hands, guarding her at a distance.",
       "characters": [
         "madanasena",
         "thief"
       ],
       "ambience": "city",
       "music": "bansuri",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "a weapon",
+        "jewels in the thief's hands",
+        "the two walking close"
+      ]
     },
     {
       "at": "समुद्रदत्त अब भी",
       "id": "she-tells-him",
       "mood": "night",
       "alt": "बुझते दीये के पास बैठकर पति को सब बताती मदनसेना, ध्यान से सुनता समुद्रदत्त",
-      "prompt": "The bridal chamber, the lamp almost burned down; the bride sits facing her husband, speaking openly, the same gold necklace at her throat; he listens closely, his face softening, taking her at her word.",
+      "prompt": "The last attached image is the kept wedding-night-tears painting: take from it only the chamber and the lamp; do not copy its pose or layout. The lamp has almost burned out and pale dawn shows at the window. Madanasena, wearing the same gold necklace, sits facing her husband and speaks openly. Samudradatta leans in and listens closely, his face softening as he takes her at her word.",
       "characters": [
         "madanasena",
         "samudradatta"
       ],
       "ambience": "indoors",
       "music": "bansuri",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "tears of fear",
+        "anger"
+      ]
     },
     {
       "at": "कहानी ख़त्म करके",

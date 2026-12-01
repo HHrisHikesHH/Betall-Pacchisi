@@ -93,5 +93,71 @@ Rows 1 to 34 are done; make any later rows next, in order. The kept pothi front 
 | 75 | `raakh-ka-rakhwala--awakening.md` | style, mandaravati, three-suitors |
 | 76 | `raakh-ka-rakhwala--quarrel-over-her.md` | style, mandaravati, three-suitors, kept awakening painting |
 | 77 | `raakh-ka-rakhwala--silent-leaving.md` | style, vikram, cremation-ground |
+| 78 | `ref-sattvashil.md` | style |
+| 79 | `ref-chandasimha.md` | style |
+| 80 | `ref-daitya-princess.md` | style |
+| 81 | `do-aanwle--man-by-the-pillar.md` | style, sattvashil, chandasimha |
+| 82 | `do-aanwle--two-amlas.md` | style, sattvashil, chandasimha |
+| 83 | `do-aanwle--reward-in-court.md` | style, sattvashil, chandasimha, kept man-by-the-pillar painting |
+| 84 | `do-aanwle--golden-banner.md` | style, sattvashil |
+| 85 | `do-aanwle--the-leap.md` | style, sattvashil, kept golden-banner painting |
+| 86 | `do-aanwle--city-under-sea.md` | style, sattvashil |
+| 87 | `do-aanwle--door-of-light.md` | style, daitya-princess, sattvashil, kept city-under-sea painting |
+| 88 | `do-aanwle--second-city.md` | style, daitya-princess, sattvashil |
+| 89 | `do-aanwle--garden-tank.md` | style, sattvashil |
+| 90 | `do-aanwle--the-king-leaps.md` | style, chandasimha, sattvashil, kept golden-banner painting |
+| 91 | `do-aanwle--the-cool-refusal.md` | style, daitya-princess, chandasimha, sattvashil, kept door-of-light painting |
+| 92 | `do-aanwle--you-are-my-father.md` | style, daitya-princess, chandasimha, sattvashil, kept second-city painting |
+| 93 | `do-aanwle--sword-and-fruit.md` | style, daitya-princess, chandasimha, sattvashil, kept second-city painting |
+| 94 | `ref-madanasundari.md` | style |
+| 95 | `ref-dhavala.md` | style |
+| 96 | `ref-madana-brother.md` | style, madanasundari, dhavala |
+| 97 | `badle-hue-sir--gauri-festival.md` | style, madanasundari, dhavala |
+| 98 | `badle-hue-sir--two-fathers.md` | style, dhavala |
+| 99 | `badle-hue-sir--three-on-the-road.md` | style, madanasundari, dhavala, madana-brother |
+| 100 | `badle-hue-sir--temple-gate.md` | style, madanasundari, dhavala, madana-brother, kept gauri-festival painting |
+| 101 | `badle-hue-sir--sanctum-sword.md` | style, dhavala |
+| 102 | `badle-hue-sir--the-bell.md` | style, madanasundari, madana-brother, kept gauri-festival painting |
+| 103 | `badle-hue-sir--the-finding.md` | style, madanasundari, kept sanctum-sword painting |
+| 104 | `badle-hue-sir--ashoka-tree.md` | style, madanasundari |
+| 105 | `badle-hue-sir--voice-from-above.md` | style, madanasundari, kept ashoka-tree painting |
+| 106 | `badle-hue-sir--the-joining.md` | style, madanasundari, kept sanctum-sword painting |
+| 107 | `badle-hue-sir--two-rise.md` | style, madanasundari, dhavala, madana-brother, kept sanctum-sword painting |
+| 108 | `badle-hue-sir--road-behind.md` | style, madanasundari, dhavala, madana-brother, kept gauri-festival painting |
+| 109 | `ref-madanasena.md` | style |
+| 110 | `ref-dharmadatta.md` | style |
+| 111 | `ref-samudradatta.md` | style |
+| 112 | `ref-thief.md` | style |
+| 113 | `madanasena-ka-vachan--girl-in-the-garden.md` | style, madanasena, dharmadatta |
+| 114 | `madanasena-ka-vachan--sleepless-night.md` | style, dharmadatta |
+| 115 | `madanasena-ka-vachan--the-plea.md` | style, madanasena, dharmadatta, kept girl-in-the-garden painting |
+| 116 | `madanasena-ka-vachan--alone-in-the-garden.md` | style, madanasena, dharmadatta, kept girl-in-the-garden painting |
+| 117 | `madanasena-ka-vachan--the-oath.md` | style, madanasena, dharmadatta, kept girl-in-the-garden painting |
+| 118 | `madanasena-ka-vachan--the-wedding.md` | style, madanasena, samudradatta |
+| 119 | `madanasena-ka-vachan--wedding-night-tears.md` | style, madanasena, samudradatta |
+| 120 | `madanasena-ka-vachan--the-release.md` | style, madanasena, samudradatta, kept wedding-night-tears painting |
+| 121 | `madanasena-ka-vachan--bride-on-the-moonlit-road.md` | style, madanasena |
+| 122 | `madanasena-ka-vachan--hand-from-the-dark.md` | style, madanasena, thief |
+| 123 | `madanasena-ka-vachan--the-thief-waits.md` | style, thief, madanasena, kept hand-from-the-dark painting |
+| 124 | `madanasena-ka-vachan--at-dharmadattas-door.md` | style, dharmadatta, madanasena |
+| 125 | `madanasena-ka-vachan--back-to-the-thief.md` | style, madanasena, thief, kept hand-from-the-dark painting |
+| 126 | `madanasena-ka-vachan--jewels-kept.md` | style, madanasena, thief |
+| 127 | `madanasena-ka-vachan--she-tells-him.md` | style, madanasena, samudradatta, kept wedding-night-tears painting |
+| 128 | `ref-harisvami.md` | style |
+| 129 | `ref-lavanyavati.md` | style |
+| 130 | `ref-sunanda.md` | style |
+| 131 | `ref-padmanabha.md` | style |
+| 132 | `khula-katora--roof-in-moonlight.md` | style, harisvami, lavanyavati |
+| 133 | `khula-katora--carried-off.md` | style, harisvami, lavanyavati, kept roof-in-moonlight painting |
+| 134 | `khula-katora--empty-mat.md` | style, harisvami, kept roof-in-moonlight painting |
+| 135 | `khula-katora--pilgrim-in-the-heat.md` | style, harisvami |
+| 136 | `khula-katora--silent-at-the-door.md` | style, harisvami |
+| 137 | `khula-katora--the-bowl-given.md` | style, sunanda, harisvami, kept silent-at-the-door painting |
+| 138 | `khula-katora--bowl-under-the-banyan.md` | style, harisvami |
+| 139 | `khula-katora--hawk-and-snake.md` | style, kept bowl-under-the-banyan painting |
+| 140 | `khula-katora--at-the-threshold.md` | style, harisvami, sunanda, padmanabha, kept silent-at-the-door painting |
+| 141 | `khula-katora--sent-away.md` | style, padmanabha, sunanda, kept silent-at-the-door painting |
+| 142 | `khula-katora--empty-roof.md` | style, kept roof-in-moonlight painting |
+| 143 | `khula-katora--court-of-dharmaraja.md` | style |
 
-Row 66 repaints `yamuna-ghat`: the old picture predates the dress rules.
+Row 66 repaints `yamuna-ghat`: the old picture predates the dress rules. The row for `do-aanwle--man-by-the-pillar` repaints it for the same reason.

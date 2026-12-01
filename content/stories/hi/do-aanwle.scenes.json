@@ -9,143 +9,190 @@
       "id": "man-by-the-pillar",
       "mood": "day",
       "alt": "महल के भरे सिंहद्वार पर एक खंभे के पास चुपचाप खड़ा सत्त्वशील",
-      "prompt": "The busy lion gate of a seaport palace at Tamralipti, ships' masts beyond; ministers, merchants and petitioners stream past King Chandasimha's procession; by one pillar a plainly dressed attendant stands unnoticed, the only figure no one looks at.",
+      "prompt": "Bright morning at the great lion gate of a seaport palace at Tamralipti, two stone lions beside the arch, ships' masts and blue sea beyond. King Chandasimha walks out under a red parasol with ministers, merchants and petitioners streaming around him, every face turned to the king. At the far left, beside one carved pillar, Sattvashil stands upright and still, empty-handed, the only figure no one looks at.",
       "characters": [
         "sattvashil",
         "chandasimha"
       ],
       "ambience": "court",
       "music": "court-strings",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "anyone looking at Sattvashil",
+        "a sword in Sattvashil's hand"
+      ]
     },
     {
       "at": "तभी पीछे पत्ते",
       "id": "two-amlas",
       "mood": "forest",
       "alt": "जंगल में सोते के पास राजा को पत्ते पर दो आँवले देता सत्त्वशील",
-      "prompt": "A deep forest clearing by a small spring among rocks; an exhausted horse drinks; the breathless barefoot attendant kneels and sets two small green amla fruits on a leaf before the seated, thirsty king, who stares at them.",
+      "prompt": "A deep, close forest of identical trees around a small spring among rocks, where a tired horse drinks. King Chandasimha, dusty from the hunt, sits on a rock, parched. Sattvashil, barefoot and breathing hard, kneels and sets two small green amla fruits on a broad leaf before him, the knotted end of his dhoti just opened. The king stares at the two fruits.",
       "characters": [
         "sattvashil",
         "chandasimha"
       ],
       "ambience": "forest",
       "music": "bansuri",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "other riders or attendants",
+        "a boar",
+        "more than two fruits",
+        "a sword"
+      ]
     },
     {
       "at": "ख़ैर। साँझ तक",
       "id": "reward-in-court",
       "mood": "day",
       "alt": "भरे दरबार में राजा के पास बिठाया गया सत्त्वशील, हैरान दरबारी",
-      "prompt": "A full court: the king seats the attendant, still in his plain undyed dhoti, close beside the throne, with gifts of gold and a horse brought in; courtiers glance at one another, trying to place his face.",
+      "prompt": "The last attached image is the kept man-by-the-pillar painting: take from it only the stone carving of the palace and the faces and clothes of the king and the attendant; do not copy its pose or layout. A full court hall of the same seaport palace. Sattvashil, still in his plain undyed dhoti, sits stiffly close beside the king's throne. Attendants bring in trays of gold and lead a saddled horse to the doorway. Courtiers glance at one another, trying to place the stranger's face.",
       "characters": [
         "sattvashil",
         "chandasimha"
       ],
       "ambience": "court",
       "music": "court-strings",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "fine robes on Sattvashil",
+        "a sword"
+      ]
     },
     {
       "at": "फिर एक दोपहर,",
       "id": "golden-banner",
       "mood": "day",
       "alt": "खुले समंदर के बीच से उठता सोने का झंडा, जहाज़ पर ठिठके लोग",
-      "prompt": "Open sea with no shore in sight; from a boiling patch of stylised waves a tall golden pole rises higher than the ship's mast, bearing a dry golden banner that streams in the wind; on the sailing ship sailors and envoys point and stare.",
+      "prompt": "Open sea with no shore and no bird in sight, a bright still afternoon. From a boiling ring of stylised waves a tall golden pole rises higher than the ship's mast, bearing a dry banner woven of gold that streams in the wind. On a wooden sailing ship Sattvashil, a few brahmin envoys wearing shawls over both shoulders, and sailors point and stare.",
       "characters": [
         "sattvashil"
       ],
       "ambience": "sea",
       "music": "damru",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "land",
+        "birds",
+        "King Chandasimha",
+        "a storm"
+      ]
     },
     {
       "at": "सत्त्वशील ने झंडे को देखा।",
       "id": "the-leap",
       "mood": "dusk",
       "alt": "तूफ़ान में डूबते जहाज़ से तलवार लेकर समंदर में कूदता सत्त्वशील",
-      "prompt": "A black storm sky; huge patterned waves drive a sinking ship toward the shining golden banner; sailors haul ropes, passengers cling together; at the rail the attendant leaps toward the banner's root, sword drawn, his body tense with fear. No drowned bodies.",
+      "prompt": "The last attached image is the kept golden-banner painting: take from it only the ship, the golden banner and the clothes of the people aboard; do not copy its pose or layout. The sky has turned black and huge patterned waves drive the breaking ship toward the shining banner. Sailors haul ropes, the envoys cling together. Sattvashil stands on the rail in mid-leap toward the foot of the golden pole, sword drawn, knees tense, fear in his face and a firm grip on the hilt.",
       "characters": [
         "sattvashil"
       ],
       "ambience": "sea",
       "music": "damru",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "drowned or injured people",
+        "King Chandasimha"
+      ]
     },
     {
       "at": "पानी ने उसे",
       "id": "city-under-sea",
       "mood": "night",
       "alt": "समुद्र के तल पर रत्नों का जगमगाता नगर और देवी का मंदिर",
-      "prompt": "Far beneath stylised blue-green water lines and fish, a glowing city of jewelled walls and clean streets; a tall temple with emerald and pearl pillars; the small wet figure of the attendant, sword in hand, stands at its steps in awe.",
+      "prompt": "Far under the sea, beneath bands of stylised blue-green water and fish, a whole city glows on the sea floor: jewelled walls, freshly swept streets, and in the middle a tall temple whose pillars are set with emeralds and pearls. The small wet figure of Sattvashil, sword in hand, stands at the foot of the temple steps, awed like a villager entering a palace.",
       "characters": [
         "sattvashil"
       ],
       "ambience": "silence",
       "music": "night-drone",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "other people",
+        "air bubbles from his mouth",
+        "drowning or struggle"
+      ]
     },
     {
       "at": "तभी देवी की",
       "id": "door-of-light",
       "mood": "dusk",
       "alt": "देवी की मूर्ति के पास के उजाले से निकलती युवती और सखियाँ, पीछे सत्त्वशील",
-      "prompt": "Inside the undersea temple a soft trembling glow fills the shrine beside the goddess's image (no halo behind the image or any figure); the adult Daitya princess and a long line of attendants step out of the glow to worship; the awed attendant watches from behind a pillar.",
+      "prompt": "The last attached image is the kept city-under-sea painting: take from it only the temple, its emerald and pearl pillars and its colours; do not copy its pose or layout. Inside the undersea temple, a stone image of the goddess Katyayani in the shrine. A soft trembling glow stands beside the image, and out of it walk the princess and a long line of adult women attendants, fully clothed, carrying flowers and lamps for worship. Sattvashil watches from behind a pillar, wet, sword lowered.",
       "characters": [
         "daitya-princess",
         "sattvashil"
       ],
       "ambience": "silence",
       "music": "bansuri",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "a halo behind the goddess or any figure",
+        "King Chandasimha"
+      ]
     },
     {
       "at": "और दूसरी ओर",
       "id": "second-city",
       "mood": "dusk",
       "alt": "रोशनी के बने दूसरे नगर में आसन पर बैठी राजकुमारी को निहारता सत्त्वशील",
-      "prompt": "A second undersea city brighter than the first: trees with bell-like leaves, latticed windows, a palace hall where the adult Daitya princess sits on a jewelled seat among attendants; the wet attendant stands at the doorway, lost in looking at her; a clear garden tank glints outside.",
+      "prompt": "A second city under the sea, brighter than any jewelled one, as if made of light: trees with bell-shaped leaves, latticed windows, a palace hall where the princess sits on a jewelled seat among adult women attendants, all fully clothed. At the doorway Sattvashil stands, still wet, lost in looking at her; behind him a clear stone step-tank shines in the palace garden.",
       "characters": [
         "daitya-princess",
         "sattvashil"
       ],
       "ambience": "silence",
       "music": "bansuri",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "King Chandasimha",
+        "a halo behind any figure",
+        "a sword raised"
+      ]
     },
     {
       "at": "और जब सिर",
       "id": "garden-tank",
       "mood": "day",
       "alt": "महल के बाग़ के तालाब से निकलकर घास पर बैठा भीगा सत्त्वशील, हैरान माली",
-      "prompt": "The palace garden at Tamralipti: a mango tree, flower beds and a stone tank; the dripping attendant sits on the grass by the water, weeping; an old gardener with a hoe stares at him in astonishment.",
+      "prompt": "The palace garden at Tamralipti in ordinary hard daylight: one mango tree, flower beds and a stone step-tank. Sattvashil sits on the grass by the water, soaked through and weeping, empty-handed. An old gardener with a hoe, wearing a shawl over both shoulders, stares at him as if the tank had thrown up a ghost.",
       "characters": [
         "sattvashil"
       ],
       "ambience": "forest",
       "music": "grief-string",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "glowing light",
+        "the sea",
+        "a sword"
+      ]
     },
     {
       "at": "वे उसी जगह",
       "id": "the-king-leaps",
       "mood": "day",
       "alt": "सोने के झंडे के सामने जहाज़ की मुँडेर से कूदता राजा, पीछे सत्त्वशील",
-      "prompt": "Calm open sea; the golden banner has risen again beside the ship; King Chandasimha leaps from the rail into deep green water while the attendant follows; ministers and sailors stand silent along the rail, watching the king.",
+      "prompt": "The last attached image is the kept golden-banner painting: take from it only the ship, the golden banner and the open sea; do not copy its pose or layout. A calm sea, the golden banner risen again beside the ship, dry and shining. King Chandasimha is in mid-leap from the rail into deep dark-green water; Sattvashil climbs the rail beside him to follow. Ministers and sailors stand silent along the deck, all watching the king.",
       "characters": [
         "chandasimha",
         "sattvashil"
       ],
       "ambience": "sea",
       "music": "damru",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "a storm",
+        "a damaged ship"
+      ]
     },
     {
       "at": "फिर उजाला काँपा,",
       "id": "the-cool-refusal",
       "mood": "dusk",
       "alt": "राजा को निहारती दैत्य राजकुमारी, ठंडे चेहरे वाला राजा, और एक ओर चुप खड़ा सत्त्वशील",
-      "prompt": "In the jewelled undersea temple (no halo behind the goddess's image or any figure) the adult Daitya princess, with her attendants, stands before King Chandasimha, gazing at him and inviting him with an open hand; the king's face is composed and unmoved; a little apart the attendant watches in silence.",
+      "prompt": "The last attached image is the kept door-of-light painting: take from it only the shrine, the pillars and the goddess image; do not copy its pose or layout. The princess, with her adult women attendants behind her, stands before King Chandasimha and gazes only at him, inviting him with an open hand. The king stands wet and upright, his face completely composed, showing nothing. A little apart Sattvashil watches them in silence.",
       "characters": [
         "daitya-princess",
         "chandasimha",
@@ -153,14 +200,19 @@
       ],
       "ambience": "silence",
       "music": "bansuri",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "a halo behind the goddess or any figure",
+        "touching",
+        "a smile on the king's face"
+      ]
     },
     {
       "at": "दूसरे नगर में,",
       "id": "you-are-my-father",
       "mood": "dusk",
       "alt": "दूसरे नगर के महल में राजा के सामने खड़ी राजकुमारी, सत्त्वशील को परखती हुई",
-      "prompt": "A palace hall of light in the second undersea city; the adult Daitya princess, grave and self-possessed, stands before King Chandasimha, who presents the attendant beside him; the princess looks at the attendant steadily, weighing her own answer.",
+      "prompt": "The last attached image is the kept second-city painting: take from it only the palace hall, the trees of light and the colours; do not copy its pose or layout. In her own hall the princess stands grave and tired before King Chandasimha. The king presents Sattvashil, drawing him forward with one hand. The princess looks long and steadily at Sattvashil, weighing her own answer.",
       "characters": [
         "daitya-princess",
         "chandasimha",
@@ -168,14 +220,18 @@
       ],
       "ambience": "indoors",
       "music": "court-strings",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "touching between the princess and either man",
+        "a wedding garland"
+      ]
     },
     {
       "at": "विदा के समय",
       "id": "sword-and-fruit",
       "mood": "day",
       "alt": "राजा को तलवार अपराजित और एक फल देती राजकुमारी, उसके साथ खड़ा सत्त्वशील",
-      "prompt": "At parting, the adult Daitya princess gives King Chandasimha a sheathed sword and a single golden fruit on a cloth; the attendant stands beside her, the two of them together before the shining undersea cities; a clear garden tank waits for the king.",
+      "prompt": "The last attached image is the kept second-city painting: take from it only the palace hall, the garden step-tank and the colours; do not copy its pose or layout. At parting, the princess offers King Chandasimha a sheathed sword and one golden fruit on a cloth. Sattvashil stands beside her, the two of them together, with the shining city behind them. The step-tank by which the king will leave waits at the edge of the garden.",
       "characters": [
         "daitya-princess",
         "chandasimha",
@@ -183,7 +239,11 @@
       ],
       "ambience": "silence",
       "music": "court-strings",
-      "accent": "none"
+      "accent": "none",
+      "avoid": [
+        "a drawn blade",
+        "more than one golden fruit"
+      ]
     },
     {
       "at": "कहानी ख़त्म हुई,",
