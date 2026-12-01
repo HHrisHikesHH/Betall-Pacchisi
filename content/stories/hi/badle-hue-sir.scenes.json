@@ -135,8 +135,8 @@
       "at": "मदनसुन्दरी उठी,",
       "id": "ashoka-tree",
       "mood": "dusk",
-      "alt": "सरोवर किनारे अशोक के नीचे हाथ जोड़े अकेली खड़ी स्त्री",
-      "prompt": "Dusk beside the temple lake: Madanasundari stands alone under a flowering ashoka tree, palms joined, eyes closed, her face empty and despairing. At her feet lies an opened cloth bundle of folded washed clothes. The lake behind her is darkening and the temple is a silhouette.",
+      "alt": "सरोवर किनारे अशोक के नीचे हाथ जोड़े अकेली स्त्री, डाल पर डोरी",
+      "prompt": "Dusk beside the temple lake: Madanasundari stands alone under a flowering ashoka tree, palms joined, her face empty and despairing. A plain cord taken from the bundle is thrown over a low branch beside her, its two ends hanging loose and straight, not tied into a loop, well clear of her head and neck. At her feet lies the opened cloth bundle of folded washed clothes. The lake behind her is darkening and the temple is a silhouette.",
       "characters": [
         "madanasundari"
       ],
@@ -144,7 +144,8 @@
       "music": "grief-string",
       "accent": "none",
       "avoid": [
-        "any cord, rope or hanging cloth",
+        "any cord around or touching anyone's neck",
+        "a loop or noose in the cord",
         "a halo",
         "other people",
         "bodies"
@@ -154,8 +155,8 @@
       "at": "ख़ैर। डोरी अभी",
       "id": "voice-from-above",
       "mood": "dusk",
-      "alt": "अशोक के नीचे ऊपर से उतरते उजाले को देखती स्त्री",
-      "prompt": "The last attached image is the kept ashoka-tree painting: take from it only the tree, the lake, the open bundle and her face and clothes; do not copy its pose or layout. A soft golden light falls from the sky through the ashoka leaves onto Madanasundari. She looks up, astonished, her joined palms coming apart. The goddess is felt only as light.",
+      "alt": "अशोक के नीचे ऊपर देखती स्त्री, हाथ से छूटती डोरी",
+      "prompt": "The last attached image is the kept ashoka-tree painting: take from it only the tree, the lake, the cord, the open bundle and her face and clothes; do not copy its pose or layout. A soft golden light falls from the sky through the ashoka leaves. Madanasundari looks up, astonished, her fingers just letting go of one end of the plain cord, which is still over the low branch and starting to slide down toward the grass, not tied into a loop and well clear of her neck. The goddess is felt only as light.",
       "characters": [
         "madanasundari"
       ],
@@ -163,7 +164,8 @@
       "music": "bansuri",
       "accent": "none",
       "avoid": [
-        "any cord, rope or hanging cloth",
+        "any cord around or touching anyone's neck",
+        "a loop or noose in the cord",
         "a visible goddess or face in the sky",
         "a halo",
         "bodies"
@@ -174,7 +176,7 @@
       "id": "the-joining",
       "mood": "fire",
       "alt": "दीये की रोशनी में जल्दी-जल्दी झुकी स्त्री, पीछे गौरी की मूर्ति",
-      "prompt": "The last attached image is the kept sanctum-sword painting: take from it only the sanctum, the goddess image and the bell; do not copy its pose or layout. Madanasundari kneels, seen from behind and to the side, bent forward in urgent tearful haste, her hands busy and completely hidden by her own body and the shadow. The sword lies pushed aside. Everything beyond her is lost in deep shadow.",
+      "prompt": "The last attached image is the kept sanctum-sword painting: take from it only the sanctum, the goddess image and the bell; do not copy its pose or layout. Madanasundari kneels, seen from behind and to the side, bent forward in urgent tearful haste, her hands busy and completely hidden by her own body and the shadow. The sword lies pushed aside. Through the open doorway behind her, outside in the evening light, the plain cord lies fallen on the grass, not tied into a loop. Everything beyond her is lost in deep shadow.",
       "characters": [
         "madanasundari"
       ],
@@ -184,7 +186,9 @@
       "avoid": [
         "visible bodies, heads, blood or wounds",
         "a halo",
-        "any cord or rope"
+        "a cord inside the sanctum",
+        "any cord around or touching anyone's neck",
+        "a loop or noose in the cord"
       ]
     },
     {
