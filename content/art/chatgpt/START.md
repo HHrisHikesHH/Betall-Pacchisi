@@ -48,5 +48,18 @@ Check the picture (faces and clothes match the sheets, everyone opaquely clothed
 | 32 | `shared--flight-4.md` | style, vikram, betal, cremation-ground |
 | 33 | `shared--shinshapa-tree-2.md` | style, vikram, betal, cremation-ground |
 | 34 | `shared--shinshapa-tree-3.md` | style, vikram, betal, cremation-ground |
+| 35 | `ref-prince.md` | style |
+| 36 | `ref-friend.md` | style |
+| 37 | `ref-padmavati.md` | style |
+| 38 | `kamal-ke-teen-ishare--lotus-signals.md` | style, padmavati, prince, friend |
+| 39 | `kamal-ke-teen-ishare--signals-decoded.md` | style, prince, friend |
+| 40 | `kamal-ke-teen-ishare--ivory-house.md` | style |
+| 41 | `kamal-ke-teen-ishare--rope-seat.md` | style, padmavati, kept ivory-house painting |
+| 42 | `kamal-ke-teen-ishare--window-meeting.md` | style, padmavati, prince, kept rope-seat painting |
+| 43 | `kamal-ke-teen-ishare--food-and-dog.md` | style, prince, friend |
+| 44 | `kamal-ke-teen-ishare--the-lamp-night.md` | style, prince, kept window-meeting painting |
+| 45 | `kamal-ke-teen-ishare--false-ascetic.md` | style, friend, prince |
+| 46 | `kamal-ke-teen-ishare--king-and-necklace.md` | style |
+| 47 | `kamal-ke-teen-ishare--city-gate.md` | style, padmavati, kept ivory-house painting |
 
 Rows 1 to 34 are done; make any later rows next, in order. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.

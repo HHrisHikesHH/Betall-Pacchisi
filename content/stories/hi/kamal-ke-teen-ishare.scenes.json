@@ -9,7 +9,8 @@
       "id": "lotus-signals",
       "mood": "day",
       "alt": "कमलों भरी झील में कान पर कमल टिकाती लड़की और किनारे पर दो दोस्त",
-      "prompt": "A forest lake crowded with lotuses; Padmavati stands in the water with her attendants, fully dressed, setting a lotus at her ear and meeting the prince's eyes; the prince and his friend sit on the shaded bank.",
+      "prompt": "Bright forest morning. A wide lake so crowded with pink and white lotuses that there is more flower than water, ringed by dense flowering trees and herons. Right of centre, Padmavati stands waist-deep among the lotuses, fully dressed, her attendants around her laughing and splashing; with one hand she holds a lotus at her ear and her other hand rests over her heart, while a second lotus sits on top of her head; she looks straight across the water at the prince. On the near left bank in the shade, Prince Vajramukut gazes at her face, lips parted; Buddhisharir sits beside him, quiet, his eyes on her fingers. Their two horses wait behind them. The line of sight between her and the two young men is clear and open.",
+      "avoid": ["wet clothes clinging to the body", "bare shoulders or midriff on any woman"],
       "characters": [
         "padmavati",
         "prince",
@@ -24,7 +25,7 @@
       "id": "signals-decoded",
       "mood": "dusk",
       "alt": "उदास राजकुमार को कमल के इशारों का अर्थ समझाता दोस्त",
-      "prompt": "In a palace room at evening, an untouched food plate; the smiling friend holds up a lotus and explains on his fingers to the lovesick prince.",
+      "prompt": "Evening in a richly painted palace chamber in Varanasi, a rose-and-gold sky and the river beyond an arch. Prince Vajramukut sits listless and unkempt on a low bed, a full untouched food tray beside him. Facing him, Buddhisharir sits forward, smiling, holding one lotus up near his own ear and counting off meanings on the fingers of his other hand; the prince has just lifted his head in astonishment.",
       "characters": [
         "prince",
         "friend"
@@ -38,7 +39,7 @@
       "id": "ivory-house",
       "mood": "day",
       "alt": "हाथीदाँत के कारीगर का घर: नीचे कार्यशाला, ऊपर खिड़कियाँ",
-      "prompt": "An ivory carver's house in section: craftsmen with fine chisels below, a master lifting a comb to the light, white dust in the air; large windows and a garden above.",
+      "prompt": "Daytime. An ivory carver's house in Kalinga shown in cross-section, as miniature painters do. Below, a long workshop: several craftsmen sit at low benches with fine chisels, finished combs, small boxes and little figures around them, fine white dust hanging in the light. In the centre the master carver, a dignified grey-moustached man in a white jama and turban, raises a new ivory comb to the light and runs a finger along its teeth. Above, an upper floor with large arched windows, one of them wide and prominent; behind the house a walled garden with a tall tree against the wall.",
       "ambience": "workshop",
       "music": "court-strings",
       "accent": "none"
@@ -48,7 +49,7 @@
       "id": "rope-seat",
       "mood": "dusk",
       "alt": "साँझ को खिड़की से रस्सियों वाले पीढ़े पर उतरती बूढ़ी",
-      "prompt": "At dusk, maids lower an old woman on a small rope seat from a high window to the garden beside a wall and a tree; Padmavati directs from the window.",
+      "prompt": "The last attached image is the kept ivory-house painting: take from it only the house, its wide upper window, the garden tree and the wall; do not copy its pose or layout. Dusk, outside the ivory carver's house, seen from the walled garden. From one wide arched upper window, two maids pay out two thick ropes that hold a small flat wooden stool by its corners; on it sits an old woman, the former nurse, in a faded mustard sari and odhni that covers her head, clutching the ropes, halfway down. Padmavati stands in the window between the maids, calmly pointing across the garden to the tall tree beside the boundary wall. The whole route reads at a glance: window, ropes, stool, garden, tree, wall. The sky is orange turning to indigo.",
       "characters": [
         "padmavati"
       ],
@@ -61,7 +62,8 @@
       "id": "window-meeting",
       "mood": "night",
       "alt": "दीये की रोशनी में खिड़की के पास राजकुमार का स्वागत करती पद्मावती",
-      "prompt": "A lamp-lit upper room at night; Padmavati rises to welcome the prince who has just come through the window; tender and modest.",
+      "prompt": "The last attached image is the kept rope-seat painting: take from it only the window, the ropes, the stool and Padmavati's room front; do not copy its pose or layout. A lamp-lit upper room at night, with carved niches, hanging curtains, a low bed with bolsters and a wide arched window showing a starry sky; the empty wooden stool and its two ropes hang just outside the window. Prince Vajramukut has just stepped in over the sill; Padmavati rises from her seat and comes to welcome him, her hands reaching for his, both faces full of long waiting. Tender and modest; they stand a little apart. It is night: warm lamplight and deep blue shadow, with every face reading clearly on a small phone screen.",
+      "avoid": ["a kiss or an embrace on the bed"],
       "characters": [
         "padmavati",
         "prince"
@@ -75,7 +77,8 @@
       "id": "food-and-dog",
       "mood": "day",
       "alt": "आँगन में पकवान का थाल, उसे देर तक देखता दोस्त और पास एक कुत्ता",
-      "prompt": "A small courtyard: a tray of sweets and betel; the friend holds one piece toward a stray dog while the prince watches uneasily.",
+      "prompt": "Morning in the small mud-plastered courtyard of the old woman's house. On a cloth lies a brass tray heaped with sweets and folded betel leaves. Buddhisharir crouches beside it, holding one sweet out toward a thin stray dog, his face cold and measuring; Prince Vajramukut stands behind him, uneasy, one hand half raised. The dog is alive and sniffing at the sweet.",
+      "avoid": ["a dead or suffering animal"],
       "characters": [
         "prince",
         "friend"
@@ -89,7 +92,8 @@
       "id": "the-lamp-night",
       "mood": "fire",
       "alt": "रात में बंद खिड़की, लटकता पीढ़ा और आग पर तपता लोहे का त्रिशूल",
-      "prompt": "Night: a small iron trident glowing in a brazier in the foreground, the prince's hand on it; behind a drawn curtain only a still sleeping shape; the empty rope seat at the window. No wound or body shown.",
+      "prompt": "The last attached image is the kept window-meeting painting: take from it only the room, the curtain and the window; do not copy its pose or layout. Night inside Padmavati's upper room. In the foreground a brass brazier with glowing coals; Prince Vajramukut kneels beside it, holding a small iron trident by its wrapped handle with its three points glowing red in the coals, his eyes lowered and his face troubled and hesitant. Behind a half-drawn heavy curtain at the back, only the still, fully covered shape of a sleeper under a quilt, with an overturned wine cup near the curtain. Through the wide arched window the empty wooden stool hangs on its ropes. Nobody is touched or hurt in the picture. It is night: warm lamplight and deep blue shadow, with every face reading clearly on a small phone screen.",
+      "avoid": ["any wound, burn or exposed skin on the sleeper", "the trident touching anyone"],
       "characters": [
         "prince"
       ],
@@ -102,7 +106,8 @@
       "id": "false-ascetic",
       "mood": "fire",
       "alt": "श्मशान में तपस्वी के भेस में बैठा दोस्त, हार थामे राजकुमार",
-      "prompt": "In a cremation ground at dawn the friend sits disguised as an ascetic with a rosary by a fire; the prince as disciple receives a jewelled necklace.",
+      "prompt": "Grey-orange dawn in a cremation ground outside a city in Kalinga: low pyre embers, smoke, a few bare trees. Buddhisharir, in the ascetic disguise from the fourth figure on his sheet, sits cross-legged on a mat by a small fire, a rosary in one hand, and with the other places a heavy jewelled necklace into the open hands of Prince Vajramukut, who kneels before him in the disciple's disguise from the fourth figure on the prince's sheet. The necklace catches the firelight and is the clear focal point.",
+      "avoid": ["forehead ash or marks on either man"],
       "characters": [
         "friend",
         "prince"
@@ -116,7 +121,7 @@
       "id": "king-and-necklace",
       "mood": "day",
       "alt": "शोक में बैठा राजा, हाथ में पहचाना हुआ हार",
-      "prompt": "A grieving king on his throne gazes long at a necklace in his hand while the city officer reports; heavy still court.",
+      "prompt": "A hushed royal court in Kalinga, painted in subdued colours, white mourning drapes between the pillars and the courtiers with heads bowed. An older grieving king with a grey beard, in plain white mourning clothes and a simple turban, sits slumped on his throne and holds a jewelled necklace up in one hand, gazing long at it. The city officer, a heavy man with a large moustache, a red turban and a staff, stands below the throne reporting with folded hands.",
       "ambience": "court",
       "music": "grief-string",
       "accent": "none"
@@ -126,7 +131,7 @@
       "id": "city-gate",
       "mood": "dusk",
       "alt": "साँझ को नगर के फाटक से बाहर निकाली जाती पद्मावती, पीछे रोते माँ-बाप",
-      "prompt": "At the city gate at dusk, guards lead Padmavati out toward the forest; far behind, her parents weep at their doorway.",
+      "prompt": "The last attached image is the kept ivory-house painting: take from it only the grey-moustached carver's face and clothes; do not copy its pose or layout. Dusk at a great carved city gate opening on to a dark forest road. Two guards with spears walk on either side of Padmavati and lead her out through the gate; she walks upright, without her jewels, looking back over her shoulder. Far behind her inside the city, small but clear, her father, a grey-moustached man in a white jama, and her mother weep at the doorway of their house. A long evening sky and lengthening shadows.",
       "characters": [
         "padmavati"
       ],
