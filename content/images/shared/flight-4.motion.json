@@ -7,9 +7,7 @@
     {"type": "glow", "x": 36.9, "y": 56.5, "r": 3, "window": [15, 55]},
     {"type": "glow", "x": 42.4, "y": 52.4, "r": 2, "window": [45, 85]},
     {"type": "motes", "box": [0.5, 55.0, 8.6, 20.0], "count": 9, "window": [0, 100]},
-    {"type": "breeze", "box": [34.2, 6.8, 14.1, 23.1], "window": [8, 50]},
-    {"type": "glint", "x": 44.3, "y": 7.9, "r": 0.7, "window": [8, 20]},
-    {"type": "glint", "x": 13.3, "y": 27.4, "r": 0.7, "window": [30, 42]}
+    {"type": "breeze", "box": [34.2, 6.8, 14.1, 23.1], "window": [8, 50]}
   ],
   "layers": []
 }

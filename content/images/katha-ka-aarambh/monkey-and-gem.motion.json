@@ -1,9 +1,7 @@
 {
   "cycle": 12,
   "effects": [
-    { "type": "glow", "x": 32.7, "y": 88, "r": 3, "window": [0, 60] },
-    { "type": "glint", "x": 32.7, "y": 87.6, "r": 1.8, "window": [8, 28] },
-    { "type": "glint", "x": 32.4, "y": 87.2, "r": 1.2, "window": [55, 72] }
+    { "type": "glow", "x": 32.7, "y": 88, "r": 3, "window": [0, 60] }
   ],
   "layers": []
 }
