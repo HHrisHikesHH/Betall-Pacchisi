@@ -12,7 +12,7 @@ Check the picture (faces and clothes match the sheets, everyone opaquely clothed
 
 ## Order
 
-Rows 1 to 108 are done (102 `the-bell` is a placeholder pending a repaint); make rows 109 onward, in order. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
+Rows 1 to 112 are done (102 `the-bell` still has no spire shadow; 99 and 108 show the scar on the wrong arm); make rows 113 onward, in order. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
 
 | # | File | Attach |
 |---|---|---|
