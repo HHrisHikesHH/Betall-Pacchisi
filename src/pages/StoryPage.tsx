@@ -83,6 +83,7 @@ function Reader({ story, next, collectionTitle, scenes }: ReaderProps) {
       title: story.title,
       paragraphs: story.paragraphs,
       marks: story.marks,
+      glosses: story.glosses,
       scenes,
       review,
       next: next

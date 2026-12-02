@@ -9,6 +9,8 @@ import { imageFor } from '../scene/images';
 import { preload, waitForScene } from '../scene/preload';
 import { shareUi } from '../i18n/hi';
 import { appendInterlude, endsTale, interludeAfter, LeafText, Sheet, type Tale } from './Sheet';
+import { glossSegments } from '../content/glossary';
+import { tapClosedNote } from './Gloss';
 import { aroundDandas, initialLength, runsOf } from './text';
 
 const TURN_MS = 750;
@@ -39,20 +41,35 @@ function measure(box: HTMLElement, tale: Tale, leaf: Leaf, index: number): boole
       text = text.slice(letter);
       start += letter;
     }
+    let at = start;
     for (const run of runsOf(text, start, tale.marks[piece.paragraph])) {
       let into: HTMLElement = p;
       if (run.kind) {
         into = p.appendChild(document.createElement('span'));
         into.className = `pothi-mark--${run.kind}`;
       }
-      aroundDandas(run.text).forEach((part, i) => {
-        if (i % 2 === 0) into.append(part);
-        else {
-          const danda = into.appendChild(document.createElement('span'));
-          danda.className = 'pothi-danda';
-          danda.textContent = part;
+      for (const segment of glossSegments(run.text, at, tale.glosses?.[piece.paragraph])) {
+        let inside: HTMLElement = into;
+        if (segment.meaning) {
+          // the same box as `Gloss`: the word, then its note (which takes no room in the flow)
+          const gloss = into.appendChild(document.createElement('span'));
+          gloss.className = 'pothi-gloss';
+          inside = gloss.appendChild(document.createElement('span'));
+          inside.className = 'pothi-gloss-word';
+          const note = gloss.appendChild(document.createElement('span'));
+          note.className = 'pothi-gloss-note';
+          note.textContent = segment.meaning;
         }
-      });
+        aroundDandas(segment.text).forEach((part, i) => {
+          if (i % 2 === 0) inside.append(part);
+          else {
+            const danda = inside.appendChild(document.createElement('span'));
+            danda.className = 'pothi-danda';
+            danda.textContent = part;
+          }
+        });
+      }
+      at += run.text.length;
     }
   }
   const interlude = interludeAfter(tale, leaf);
@@ -170,7 +187,7 @@ export function PagedLeaves({ tale, fonts, position, onPosition, onCannotFit, to
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if (event.altKey || event.ctrlKey || event.metaKey) return;
-      const onButton = event.target instanceof Element && event.target.closest('button, a, input, summary');
+      const onButton = event.target instanceof Element && event.target.closest('button, a, input, summary, .pothi-gloss');
       if (event.target instanceof HTMLInputElement) return;
       let step: 1 | -1;
       if (['ArrowRight', 'ArrowDown', 'PageDown'].includes(event.key)) step = 1;
@@ -188,7 +205,8 @@ export function PagedLeaves({ tale, fonts, position, onPosition, onCannotFit, to
   const down = useRef<{ x: number; y: number } | null>(null);
   const onPointerDown = (event: PointerEvent) => {
     // Links, buttons and the review notes keep their own taps.
-    if (event.target instanceof Element && event.target.closest('a, button, .pothi-review')) return;
+    if (event.target instanceof Element && event.target.closest('a, button, .pothi-review, .pothi-gloss')) return;
+    if (tapClosedNote(event)) return;
     down.current = event.isPrimary && event.button === 0 ? { x: event.clientX, y: event.clientY } : null;
   };
   const onPointerUp = (event: PointerEvent) => {

@@ -3,7 +3,9 @@ import { Link } from 'react-router-dom';
 import { sceneAt, type Scene } from '../content';
 import { SceneArt } from '../scene/SceneArt';
 import type { Leaf } from './paginate';
+import { glossSegments, type GlossRange } from '../content/glossary';
 import type { MarkRange } from '../content/marks';
+import { Gloss } from './Gloss';
 import { pothiUi, shareUi } from '../i18n/hi';
 import { aroundDandas, initialLength, runsOf } from './text';
 
@@ -12,6 +14,8 @@ export interface Tale {
   paragraphs: string[];
   /** Highlight ranges over each paragraph's plain text. */
   marks: MarkRange[][];
+  /** Hard words to explain, over each paragraph's plain text. */
+  glosses?: GlossRange[][];
   scenes: Scene[];
   /** Show prompts and sound cues. */
   review: boolean;
@@ -75,11 +79,13 @@ export function Words({
   text,
   from = 0,
   marks,
+  glosses,
   initial = false,
 }: {
   text: string;
   from?: number;
   marks?: readonly MarkRange[];
+  glosses?: readonly GlossRange[];
   initial?: boolean;
 }) {
   const letter = initial ? initialLength(text) : 0;
@@ -87,7 +93,7 @@ export function Words({
     return (
       <>
         <span className="pothi-initial">{text.slice(0, letter)}</span>
-        <Words text={text.slice(letter)} from={from + letter} marks={marks} />
+        <Words text={text.slice(letter)} from={from + letter} marks={marks} glosses={glosses} />
       </>
     );
   }
@@ -101,15 +107,29 @@ export function Words({
         part
       ),
     );
-  return runsOf(text, from, marks).map((run, index) =>
-    run.kind ? (
+  // hard words are cut out of each run, so a word inside a highlight keeps both
+  const glossed = (run: string, runFrom: number) =>
+    glossSegments(run, runFrom, glosses).map((segment, index) =>
+      segment.meaning ? (
+        <Gloss key={index} word={segment.text} meaning={segment.meaning}>
+          {dandas(segment.text)}
+        </Gloss>
+      ) : (
+        <Fragment key={index}>{dandas(segment.text)}</Fragment>
+      ),
+    );
+  let at = from;
+  return runsOf(text, from, marks).map((run, index) => {
+    const runFrom = at;
+    at += run.text.length;
+    return run.kind ? (
       <span key={index} className={`pothi-mark--${run.kind}`}>
-        {dandas(run.text)}
+        {glossed(run.text, runFrom)}
       </span>
     ) : (
-      <Fragment key={index}>{dandas(run.text)}</Fragment>
-    ),
-  );
+      <Fragment key={index}>{glossed(run.text, runFrom)}</Fragment>
+    );
+  });
 }
 
 /** One painted leaf: the scene's picture, its labels, and whatever text is written on its calm side. */
@@ -195,6 +215,7 @@ export function LeafText({ tale, leaf, index }: { tale: Tale; leaf: Leaf; index:
             text={piece.text}
             from={piece.start}
             marks={tale.marks[piece.paragraph]}
+            glosses={tale.glosses?.[piece.paragraph]}
             initial={piece.paragraph === 0 && piece.start === 0}
           />
         </p>

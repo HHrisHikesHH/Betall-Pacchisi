@@ -1,3 +1,4 @@
+import { findGlosses, type Glossary } from './glossary';
 import { parseMarks } from './marks';
 import { parseFrontMatter, toParagraphs } from './frontmatter';
 import { STORY_KINDS, STORY_STATUSES, type Neighbours, type Story, type StoryKind, type StoryStatus } from './types';
@@ -5,7 +6,7 @@ import { STORY_KINDS, STORY_STATUSES, type Neighbours, type Story, type StoryKin
 const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const REQUIRED_FIELDS = ['order', 'slug', 'title', 'summary', 'status'] as const;
 
-function parseStory(path: string, source: string): Story {
+function parseStory(path: string, source: string, glossary: Glossary): Story {
   const fail = (message: string): never => {
     throw new Error(`Story file ${path}: ${message}`);
   };
@@ -53,17 +54,18 @@ function parseStory(path: string, source: string): Story {
     status: data.status as StoryStatus,
     paragraphs,
     marks,
+    glosses: findGlosses(paragraphs, glossary),
     ...(answer !== undefined ? { answer } : {}),
   };
 }
 
 /** Parses and validates raw story files (path → source) and returns them sorted by `order`. */
-export function buildStories(files: Record<string, string>): Story[] {
+export function buildStories(files: Record<string, string>, glossary: Glossary = {}): Story[] {
   const stories: Story[] = [];
   const slugPaths = new Map<string, string>();
   const orderPaths = new Map<number, string>();
   for (const [path, source] of Object.entries(files)) {
-    const story = parseStory(path, source);
+    const story = parseStory(path, source, glossary);
     const sameSlug = slugPaths.get(story.slug);
     if (sameSlug) throw new Error(`Story files ${sameSlug} and ${path} both use the slug "${story.slug}"`);
     const sameOrder = orderPaths.get(story.order);

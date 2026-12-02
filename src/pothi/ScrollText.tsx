@@ -82,6 +82,7 @@ export function ScrollText({ tale, pictures = false }: { tale: Tale; pictures?: 
                     text={text.slice(start, end)}
                     from={start}
                     marks={tale.marks[paragraph]}
+                    glosses={tale.glosses?.[paragraph]}
                     initial={paragraph === 0 && start === 0}
                   />
                 </span>
