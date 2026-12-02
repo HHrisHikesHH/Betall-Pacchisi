@@ -6,11 +6,7 @@
     {"type": "glow", "x": 10.9, "y": 53.1, "r": 4, "window": [62, 100]},
     {"type": "glow", "x": 48.3, "y": 49.1, "r": 5, "window": [15, 55]},
     {"type": "glow", "x": 59.2, "y": 51.0, "r": 4, "window": [45, 85]},
-    {"type": "motes", "box": [47, 45, 11, 19], "count": 9, "window": [0, 100]},
-    {"type": "glint", "x": 41.5, "y": 34.9, "r": 0.7, "window": [10, 24]},
-    {"type": "glint", "x": 34.5, "y": 65.1, "r": 0.7, "window": [36, 48]},
-    {"type": "glint", "x": 42.9, "y": 20.8, "r": 0.7, "window": [60, 72]},
-    {"type": "glint", "x": 27.5, "y": 73.6, "r": 0.7, "window": [80, 94]}
+    {"type": "motes", "box": [47, 45, 11, 19], "count": 9, "window": [0, 100]}
   ],
   "layers": []
 }

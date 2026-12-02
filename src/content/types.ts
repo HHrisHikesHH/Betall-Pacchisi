@@ -1,3 +1,4 @@
+import type { GlossRange } from './glossary';
 import type { MarkRange } from './marks';
 
 export const STORY_STATUSES = ['placeholder', 'draft', 'approved'] as const;
@@ -21,6 +22,8 @@ export interface Story {
   paragraphs: string[];
   /** Highlight ranges over each paragraph's plain text; same length as `paragraphs`. */
   marks: MarkRange[][];
+  /** Hard words to explain (first occurrence of each, content/glossary.hi.json); same length as `paragraphs`. */
+  glosses?: GlossRange[][];
   /** Paragraph where the answer to Betal's riddle begins; the reader pauses before it. Front matter `answer`. */
   answer?: number;
 }

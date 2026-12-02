@@ -83,6 +83,7 @@ function Reader({ story, next, collectionTitle, scenes }: ReaderProps) {
       title: story.title,
       paragraphs: story.paragraphs,
       marks: story.marks,
+      glosses: story.glosses,
       scenes,
       review,
       next: next
@@ -101,7 +102,7 @@ function Reader({ story, next, collectionTitle, scenes }: ReaderProps) {
   const fonts = useFonts(
     [
       [`400 16px "${FONT_FAMILIES[prefs.font]}"`, bodyText],
-      ['400 32px "Rozha One"', `${tale.title} ${markedText(tale, 'k')}`],
+      ['400 32px "Tiro Devanagari Hindi"', `${tale.title} ${markedText(tale, 'k')}`],
       ...(markedText(tale, 'b') ? [['400 16px "Kalam"', markedText(tale, 'b')] as const] : []),
     ],
     `${prefs.size}/${prefs.font}/${prefs.leading}`,

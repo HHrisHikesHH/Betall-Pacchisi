@@ -5,11 +5,7 @@
     {"type": "glow", "x": 5.1, "y": 40.8, "r": 3, "window": [30, 68]},
     {"type": "glow", "x": 52.1, "y": 41.5, "r": 5, "window": [62, 100]},
     {"type": "glow", "x": 56.6, "y": 42.0, "r": 4, "window": [15, 55]},
-    {"type": "motes", "box": [47, 28, 11, 19], "count": 9, "window": [0, 100]},
-    {"type": "glint", "x": 36.3, "y": 31.2, "r": 0.7, "window": [10, 24]},
-    {"type": "glint", "x": 35.0, "y": 73.6, "r": 0.7, "window": [36, 48]},
-    {"type": "glint", "x": 39.9, "y": 9.9, "r": 0.7, "window": [60, 72]},
-    {"type": "glint", "x": 41.2, "y": 83.1, "r": 0.7, "window": [80, 94]}
+    {"type": "motes", "box": [47, 28, 11, 19], "count": 9, "window": [0, 100]}
   ],
   "layers": []
 }

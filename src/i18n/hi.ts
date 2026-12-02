@@ -85,3 +85,9 @@ export const readingUi = {
   themes: { paper: 'कागज़', night: 'रात' },
   sample: 'राजा विक्रम ने फिर पेड़ से शव उतारा और चुपचाप श्मशान की ओर चल पड़ा।',
 };
+
+// Hard-word notes in the story text.
+export const glossUi = {
+  close: 'बंद करें',
+  meaningOf: (word: string) => `«${word}» का अर्थ`,
+};
