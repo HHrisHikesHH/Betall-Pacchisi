@@ -100,7 +100,7 @@
       "id": "the-bell",
       "mood": "dusk",
       "alt": "मंदिर के बाहर गठरी के पास चौंककर भीतर देखते बहन और भाई",
-      "prompt": "The last attached image is the kept gauri-festival painting: take from it only the temple and its spire; do not copy its pose or layout. Slanting evening light outside the temple. Madanasundari, kneeling to retie a cloth bundle, and her brother both turn sharply toward the dark doorway, as if a bell has just rung once inside. The long shadow of the spire has crept up to their feet.",
+      "prompt": "The last attached image is the kept gauri-festival painting: take from it only the temple and its spire; do not copy its pose or layout. A low sun stands directly behind the temple, so the whole forecourt in front of it lies in shade. Paint exactly ONE long shadow: the shadow of the temple spire, a single narrow pointed band of dark violet laid flat across the paving, starting at the temple steps and running toward the front of the picture until its tip just touches the toes of the two people. The people cast no long shadows of their own, only a small soft patch under each. Madanasundari kneels retying a cloth bundle and her brother stands beside her; both have turned sharply toward the dark doorway, startled, bodies half-twisted, as if a bell has just rung once inside. A few white birds burst upward from the spire, startled by the sound.",
       "characters": [
         "madanasundari",
         "madana-brother"
