@@ -10,7 +10,7 @@
   --room-2: #bd9d68;
   --room-3: #7d5d34;
   --body-face: 'Tiro Devanagari Hindi', serif;
-  --title-face: 'Rozha One', 'Tiro Devanagari Hindi', serif;
+  --title-face: 'Tiro Devanagari Hindi', serif;
   /* the reader's own settings (set on this element by the Shell) */
   --read-scale: 1;
   --read-leading: 1.72;
@@ -32,8 +32,12 @@
   font-synthesis: none;
 }
 
-.pothi--yatra {
-  --title-face: 'Yatra One', 'Tiro Devanagari Hindi', serif;
+/* Controls use the body face, not the browser's default button font. */
+.pothi button,
+.pothi input,
+.pothi select,
+.pothi textarea {
+  font-family: var(--body-face);
 }
 
 /* The surround: aged paper, drawn with gradients and generated grain. */
@@ -625,7 +629,7 @@
 
 .pothi .pothi-mark--k {
   color: var(--vermilion);
-  font-family: var(--title-face);
+  font-family: inherit;
 }
 
 .pothi .pothi-mark--t {
