@@ -12,7 +12,7 @@ Check the picture (faces and clothes match the sheets, everyone opaquely clothed
 
 ## Order
 
-Rows 1 to 77 are done; make rows 78 onward, in order. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
+Rows 1 to 93 are done; make rows 94 onward, in order. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
 
 | # | File | Attach |
 |---|---|---|
