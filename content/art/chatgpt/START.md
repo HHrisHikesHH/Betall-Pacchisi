@@ -12,7 +12,7 @@ Check the picture (faces and clothes match the sheets, everyone opaquely clothed
 
 ## Order
 
-Rows 1 to 34 and 38 to 47 are done; make the other rows next, in order. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
+Rows 1 to 77 are done; make rows 78 onward, in order. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
 
 | # | File | Attach |
 |---|---|---|
@@ -160,4 +160,4 @@ Rows 1 to 34 and 38 to 47 are done; make the other rows next, in order. The kept
 | 142 | `khula-katora--empty-roof.md` | style, kept roof-in-moonlight painting |
 | 143 | `khula-katora--court-of-dharmaraja.md` | style |
 
-Row 66 repaints `yamuna-ghat`: the old picture predates the dress rules. The row for `do-aanwle--man-by-the-pillar` repaints it for the same reason.
+The row for `do-aanwle--man-by-the-pillar` repaints it: the old picture predates the dress rules.
