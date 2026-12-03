@@ -20,5 +20,5 @@ Scene: The last attached image is the kept wedding-night-tears painting: take fr
 
 Everyone is fully clothed in opaque period cloth. Women's saris, odhnis and skirts cover the chest, shoulders and midriff. A man may be bare-shouldered in a dhoti, with a plain chest and nothing across it. All adults look clearly adult.
 
-Do not include: nudity, see-through, sheer or wet-clinging cloth, cleavage, any thread, cord or sash across a bare chest, forehead marks, caste or sect symbols, halos, borders or frames, modern objects, photorealism or 3D rendering, text, lettering, numbers or signatures, tears of fear, anger.
+Do not include: nudity, see-through, sheer or wet-clinging cloth, cleavage, any thread, cord or sash across a bare chest, caste or sect symbols, halos, borders or frames, modern objects, photorealism or 3D rendering, text, lettering, numbers or signatures, forehead marks other than Madanasena's tiny red tikli, tears of fear, anger.
 ```

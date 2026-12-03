@@ -17,7 +17,9 @@
       "ambience": "forest",
       "music": "bansuri",
       "accent": "none",
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than Madanasena's tiny red tikli",
         "children",
         "the bride's clothes"
       ]
@@ -51,7 +53,9 @@
       "ambience": "forest",
       "music": "damru",
       "accent": "none",
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than Madanasena's tiny red tikli",
         "touching",
         "other people",
         "a ball"
@@ -70,7 +74,9 @@
       "ambience": "silence",
       "music": "damru",
       "accent": "none",
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than Madanasena's tiny red tikli",
         "touching",
         "violence",
         "a weapon",
@@ -90,7 +96,9 @@
       "ambience": "silence",
       "music": "grief-string",
       "accent": "none",
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than Madanasena's tiny red tikli",
         "touching",
         "smiles",
         "other people"
@@ -109,7 +117,9 @@
       "ambience": "court",
       "music": "court-strings",
       "accent": "none",
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than Madanasena's tiny red tikli",
         "Dharmadatta",
         "a smile on the bride's face"
       ]
@@ -127,7 +137,9 @@
       "ambience": "indoors",
       "music": "grief-string",
       "accent": "none",
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than Madanasena's tiny red tikli",
         "touching",
         "any undressing"
       ]
@@ -145,7 +157,9 @@
       "ambience": "indoors",
       "music": "night-drone",
       "accent": "none",
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than Madanasena's tiny red tikli",
         "touching",
         "anger or violence"
       ]
@@ -162,7 +176,9 @@
       "ambience": "city",
       "music": "night-drone",
       "accent": "none",
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than Madanasena's tiny red tikli",
         "other people"
       ]
     },
@@ -179,7 +195,9 @@
       "ambience": "city",
       "music": "damru",
       "accent": "none",
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than Madanasena's tiny red tikli",
         "a weapon",
         "touching her body",
         "violence"
@@ -198,7 +216,9 @@
       "ambience": "silence",
       "music": "night-drone",
       "accent": "none",
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than Madanasena's tiny red tikli",
         "a weapon",
         "a necklace in his hands"
       ]
@@ -216,7 +236,9 @@
       "ambience": "city",
       "music": "night-drone",
       "accent": "none",
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than Madanasena's tiny red tikli",
         "touching",
         "her entering the house",
         "other people"
@@ -235,7 +257,9 @@
       "ambience": "city",
       "music": "night-drone",
       "accent": "none",
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than Madanasena's tiny red tikli",
         "a weapon",
         "touching"
       ]
@@ -253,7 +277,9 @@
       "ambience": "city",
       "music": "bansuri",
       "accent": "none",
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than Madanasena's tiny red tikli",
         "a weapon",
         "jewels in the thief's hands",
         "the two walking close"
@@ -272,7 +298,9 @@
       "ambience": "indoors",
       "music": "bansuri",
       "accent": "none",
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than Madanasena's tiny red tikli",
         "tears of fear",
         "anger"
       ]

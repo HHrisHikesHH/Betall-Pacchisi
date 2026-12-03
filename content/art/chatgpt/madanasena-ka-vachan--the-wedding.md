@@ -20,5 +20,5 @@ Scene: A wedding canopy hung with marigold garlands in a merchant's courtyard, d
 
 Everyone is fully clothed in opaque period cloth. Women's saris, odhnis and skirts cover the chest, shoulders and midriff. A man may be bare-shouldered in a dhoti, with a plain chest and nothing across it. All adults look clearly adult.
 
-Do not include: nudity, see-through, sheer or wet-clinging cloth, cleavage, any thread, cord or sash across a bare chest, forehead marks, caste or sect symbols, halos, borders or frames, modern objects, photorealism or 3D rendering, text, lettering, numbers or signatures, Dharmadatta, a smile on the bride's face.
+Do not include: nudity, see-through, sheer or wet-clinging cloth, cleavage, any thread, cord or sash across a bare chest, caste or sect symbols, halos, borders or frames, modern objects, photorealism or 3D rendering, text, lettering, numbers or signatures, forehead marks other than Madanasena's tiny red tikli, Dharmadatta, a smile on the bride's face.
 ```

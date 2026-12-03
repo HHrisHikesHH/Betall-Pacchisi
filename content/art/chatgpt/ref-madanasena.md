@@ -14,9 +14,9 @@ Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink
 
 Character reference sheet on plain aged paper, four full-length views of the same woman side by side, evenly lit, same scale: (1) front view in day clothes, (2) left profile in day clothes, (3) front view as a bride, (4) back view as a bride. Above them a head-and-shoulders close-up in profile. Write only the name "Madanasena" in small plain letters at the top.
 
-The character: Madanasena: an adult young woman of about twenty, a merchant's daughter, composed and watchful eyes, one long black braid; by day a pale rose blouse covering her to the waist, a pale rose ankle-length skirt and a turquoise odhni across her chest; as a bride a red sari covering her fully, its end over her head, with a gold necklace, earrings and gold bangles; no forehead mark or sect ornament.
+The character: Madanasena: an adult young woman of about twenty, a merchant's daughter, composed and watchful eyes, one long black braid; by day a pale rose blouse covering her to the waist, a pale rose ankle-length skirt and a turquoise odhni across her chest; as a bride a red sari covering her fully, its end over her head, with a gold necklace, earrings and gold bangles; a tiny red tikli on her forehead and no sect mark.
 
 Everyone is fully clothed in opaque period cloth. Women's saris, odhnis and skirts cover the chest, shoulders and midriff. A man may be bare-shouldered in a dhoti, with a plain chest and nothing across it. All adults look clearly adult.
 
-Do not include: nudity, see-through, sheer or wet-clinging cloth, cleavage, any thread, cord or sash across a bare chest, forehead marks, caste or sect symbols, halos, borders or frames, modern objects, photorealism or 3D rendering, any lettering except the name at the top.
+Do not include: nudity, see-through, sheer or wet-clinging cloth, cleavage, any thread, cord or sash across a bare chest, caste or sect symbols, halos, borders or frames, modern objects, photorealism or 3D rendering, any lettering except the name at the top.
 ```

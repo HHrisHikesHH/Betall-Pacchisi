@@ -4,6 +4,8 @@ import type { Move, Scene, Story } from './types';
 
 /** A reference sheet made once and attached to every picture that needs it (content/art/refs/<id>.webp). */
 export interface ArtRef {
+  /** Items of the general "exclude" list this sheet is meant to have. */
+  allow?: string[];
   /** "style", "character" (id matches a character) or "place". */
   kind: string;
   name: string;
@@ -184,6 +186,7 @@ export function parseSceneFile(
       if (library.art.refs[place]?.kind !== 'place') fail(`${key}: unknown place "${place}" (add it to "refs" in content/art.json)`);
     }
     const avoid = list('avoid');
+    const allow = list('allow');
     const rawMoves = raw.moves ?? [];
     if (!Array.isArray(rawMoves)) fail(`${key}: "moves" must be a list`);
     const moves = (rawMoves as unknown[]).map((entry, i): Move => {
@@ -204,7 +207,7 @@ export function parseSceneFile(
       mood: mood as Mood,
       alt: text('alt'),
       prompt,
-      fullPrompt: buildScenePrompt(library.art, { characters: characters as string[], places, prompt, avoid }),
+      fullPrompt: buildScenePrompt(library.art, { characters: characters as string[], places, prompt, avoid, allow }),
       moves,
       ambience: sound('ambience'),
       music: sound('music'),

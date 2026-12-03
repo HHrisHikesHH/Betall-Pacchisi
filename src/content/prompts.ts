@@ -71,7 +71,7 @@ export function buildRefPrompt(art: ArtNotes, id: string): string {
     ref.prompt,
     ref.kind === 'character' ? `The character: ${art.characters[id]}` : '',
     art.dress,
-    doNotInclude(isStyle ? [...art.exclude, art.noText] : [...art.exclude, 'any lettering except the name at the top']),
+    doNotInclude(isStyle ? [...art.exclude, art.noText] : [...art.exclude.filter((item) => !ref.allow?.includes(item)), 'any lettering except the name at the top']),
   ]
     .filter(Boolean)
     .join('\n\n');
