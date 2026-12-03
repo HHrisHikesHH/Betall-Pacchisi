@@ -12,7 +12,7 @@ Check the picture (faces and clothes match the sheets, everyone opaquely clothed
 
 ## Order
 
-Rows 1 to 121 and 124 are done (in 99, 102 and 108 the scar sits on the forearm or upper arm, not the left wrist; accepted for now); redo 122, 123, 125, 126, 127 (bridal red), then continue at 128. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
+Rows 1 to 131 are done (in 99, 102 and 108 the scar sits on the forearm or upper arm, not the left wrist; accepted for now); make rows 132 onward, in order. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
 
 | # | File | Attach |
 |---|---|---|
