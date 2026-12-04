@@ -14,7 +14,7 @@ Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink
 
 Character reference sheet on plain aged paper, three full-length views of the same woman side by side, evenly lit, same scale: (1) front view holding a brass bowl, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name "Sunanda" in small plain letters at the top.
 
-The character: Sunanda: a warm-faced woman of about thirty-five, a plain turmeric-yellow sari with a red border covering her fully, its end drawn over her head, glass bangles, a kitchen cloth at her waist; no forehead mark.
+The character: Sunanda: a warm-faced woman of about thirty-five, a plain turmeric-yellow sari with a red border covering her fully, its end drawn over her head, glass bangles, a kitchen cloth at her waist; a tiny red tikli on her forehead and no sect mark.
 
 Everyone is fully clothed in opaque period cloth. Women's saris, odhnis and skirts cover the chest, shoulders and midriff. A man may be bare-shouldered in a dhoti, with a plain chest and nothing across it. All adults look clearly adult.
 

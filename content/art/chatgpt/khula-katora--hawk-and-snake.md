@@ -14,7 +14,7 @@ Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink
 
 Paint edge to edge on a landscape canvas of about 1.4 : 1 (for example 1400 x 1000 pixels). The painting fills the whole canvas: no border, no frame, no blank paper margin. Keep faces and the main action inside the central 90 percent. The picture will be animated in parts, so keep each thing that will move (heads, hands, hanging figures, flames, cloth) drawn clearly and kept apart from the figures around it, not overlapping them.
 
-Scene: The last attached image is the kept bowl-under-the-banyan painting: take from it only the banyan, its roots and the brass bowl; do not copy its pose or layout. Seen from below in dappled shade: on a high branch a hawk perches, a limp dead black snake hanging from its talons and beak, the snake's head slack and its mouth open. Far below, between the roots, sits the open bowl of milk-rice. One tiny dark drop falls through the air between them.
+Scene: The last attached image is the kept bowl-under-the-banyan painting: take from it only the banyan, its roots and the brass bowl; do not copy its pose or layout. Seen from below in dappled noon shade, the sky pale white-gold, no sunset: on a high branch a hawk perches, a limp dead black snake hanging from its talons and beak, the snake's head slack and its mouth open. Far below, between the roots, sits the open bowl of milk-rice. One tiny dark drop falls through the air between them.
 
 Everyone is fully clothed in opaque period cloth. Women's saris, odhnis and skirts cover the chest, shoulders and midriff. A man may be bare-shouldered in a dhoti, with a plain chest and nothing across it. All adults look clearly adult.
 
