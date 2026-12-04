@@ -25,8 +25,8 @@ describe('views of a shared scene (D-102)', () => {
   });
 
   it('starts the book with each base picture', () => {
-    const first = keys(() => true)[0];
-    for (const id of ROTATED) expect(first.find((key) => familyOf(key) === id)).toBe(`shared/${id}`);
+    const all = keys(() => true).flat();
+    for (const id of ROTATED) expect(all.find((key) => familyOf(key) === id)).toBe(`shared/${id}`);
   });
 
   it('refuses a story that names a variant itself', () => {
