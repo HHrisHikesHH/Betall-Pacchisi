@@ -1,0 +1,25 @@
+# Scene: katha-ka-aarambh/hanging-man
+
+Save the kept picture as `hanging-man.png`.
+
+New ChatGPT chat, GitHub app off. Attach the images the prompt lists, then copy the whole block (copy button, top right) and paste it.
+
+## Prompt
+
+```text
+Attach these images to the chat, in this order:
+Image 1: style.webp, style reference only. Copy its painting style, line, palette and paper; ignore its people, setting and layout.
+Image 2: vikram.webp, character sheet for King Vikram. Keep the face, build, skin tone and clothes exactly as on the sheet; ignore its layout and name label.
+Image 3: betal.webp, character sheet for Betal. Keep the face, build, skin tone and clothes exactly as on the sheet; ignore its layout and name label.
+Image 4: cremation-ground.webp, place reference for the cremation ground of Ujjain. Keep its buildings, trees and landmarks; choose a viewpoint that suits the scene.
+
+Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink outline, flat jewel colours (vermilion, saffron, deep green, lapis blue), touches of gold, patterned architecture and stylised trees and skies, faces in profile with almond eyes that carry clear emotion.
+
+Paint edge to edge on a landscape canvas of about 1.4 : 1 (for example 1400 x 1000 pixels). The painting fills the whole canvas: no border, no frame, no blank paper margin. Keep faces and the main action inside the central 90 percent. The picture will be animated in parts, so keep each thing that will move (heads, hands, hanging figures, flames, cloth) drawn clearly and kept apart from the figures around it, not overlapping them.
+
+Scene: Far out in the cremation ground on an almost black, creepy night stands the twisted shinshapa tree with its one long bare branch. From that branch a rope hangs straight down and ends in a noose around the NECK of a dead man, the knot under one ear: the gaunt grey-blue man from the Betal sheet, eyes and mouth closed, head tilted forward and to one side, arms slack, the body hanging straight down with feet pointing down well above the ground, turning slightly. His long matted hair falls down around his face. King Vikram, with the face from his sheet, in the indigo night clothes and indigo turban on his sheet, the sword in its scabbard at his waist, stands below on the left, shown full length, looking up at him, one hand on the hilt. Several small pyres burn far off and are the only light, low and to the right: thin hard orange edges on the sides facing them, a dim glow that just lets both faces be read, everything else sinking into black. Scattered bones, an owl on a dead branch, small glowing animal eyes. No moon anywhere. No front light, fill light or even light.
+
+Everyone is fully clothed in opaque period cloth. Women's saris, odhnis and skirts cover the chest, shoulders and midriff. A man may be bare-shouldered in a dhoti, with a plain chest and nothing across it. All adults look clearly adult.
+
+Do not include: nudity, see-through, sheer or wet-clinging cloth, cleavage, any thread, cord or sash across a bare chest, forehead marks, caste or sect symbols, halos, borders or frames, modern objects, photorealism or 3D rendering, text, lettering, numbers or signatures, rope tied to the hair or top of the head, hair standing up or streaming upward, floating or levitating body, blood or wounds on the neck, open wounds or gore on the body, moon.
+```

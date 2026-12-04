@@ -66,7 +66,18 @@
       "mood": "dusk",
       "alt": "दीये की रोशनी में सड़े फलों के बीच चमकते रत्नों का ढेर",
       "prompt": "The last attached image is the kept locked-room painting of this storeroom from outside: take from it only the treasurer's face and clothes, the old wooden door and the small high barred window; do not copy its pose, viewpoint or layout. Inside the long-locked storeroom, just opened, seen from within. The back wall is one single flat wall facing the viewer from edge to edge, with no corner and no receding wall; the doorway and the window are both set into it, and the line where it meets the floor is straight. On the left of this wall the old door stands open, pale daylight outside; its inner face is plain wood with iron bands. To the right of the door, in the same wall and high up, is the one small barred window through which a fruit was dropped every day for ten years. Directly below that window, against that wall, rises the heap: highest under the window, spreading and thinning across the floor towards the door. The heap is mostly black crumbly earth, the old fruit rotted away, with patches of white mould and many tiny insects; only near the top lie a few shrivelled fruits, each no bigger than a lime in a man's hand. A breathtaking treasure of hundreds of small gems, most no bigger than a man's thumb tip, painted as rounded miniature jewels, is clustered thickly in the black earth and spills across the floor, blazing in a wide pool around the lamp. The treasurer stands beside the heap with both feet flat on the floor, knees slightly bent, leaning forward a little, and holds a small oil lamp out low over the heap in a trembling hand, the other hand drawn to his chest, his face frightened. King Vikram, in his day court robes (the fourth figure on his sheet: vermilion-and-gold robes, pearl strings and gold crown; not the indigo night clothes), stands still on the threshold inside the open doorway, looking down at the heap; he is the tallest and most commanding figure. The room is a marvellous old royal storeroom, long forgotten: carved pilasters flat against the wall, scalloped arched niches, faded painted flowers in deep red, green, lapis blue and old gold, a carved arch around the window, and cobwebs. Its shadows are deep, so the lamp and the glowing gems are the one focal point, with pale daylight in the doorway and a thin shaft of light from the window.",
-      "avoid": ["large or whole fresh-looking fruit", "pomegranates", "oversized or faceted modern gemstones", "a heap away from the window", "tiptoe poses", "a padlock on the inner face of the door", "stored chests, jars or sacks", "corners or side walls", "gold coin piles", "motion lines"],
+      "avoid": [
+        "large or whole fresh-looking fruit",
+        "pomegranates",
+        "oversized or faceted modern gemstones",
+        "a heap away from the window",
+        "tiptoe poses",
+        "a padlock on the inner face of the door",
+        "stored chests, jars or sacks",
+        "corners or side walls",
+        "gold coin piles",
+        "motion lines"
+      ],
       "characters": [
         "vikram"
       ],
@@ -113,7 +124,12 @@
       "mood": "night",
       "alt": "घटते चाँद के नीचे छत पर अकेले टहलते राजा",
       "prompt": "Late night on a high palace terrace in Ujjain under a thin waning crescent moon. A low carved parapet runs straight across the terrace. King Vikram, with the face from his sheet but dressed for a night at home (a plain deep green long jama with a thin gold edge, an ivory waist sash, an ivory shawl over both shoulders, ivory leggings and a deep green turban; no sword, no crown, no red or indigo clothes), a few grey hairs at his temple, walks alone on the terrace floor just behind the parapet, never on top of it, shown full length in profile, restless, one hand behind his back, looking up at the moon. The moon hangs in open sky in front of his face. Far below and beyond the parapet the sleeping city lies small and dark: flat roofs, domes and trees, with only two or three tiny lamps. Behind him stands a deep, richly carved palace pavilion, its inside lit warmly by one hanging oil lamp. The night is dark, deep and uneasy, lit only by that lamp, the tiny city lamps and the thin moon; the king is the one clear focal point.",
-      "avoid": ["full moon or half moon", "daylight or sunset sky", "other people", "electric light"],
+      "avoid": [
+        "full moon or half moon",
+        "daylight or sunset sky",
+        "other people",
+        "electric light"
+      ],
       "characters": [
         "vikram"
       ],
@@ -128,6 +144,36 @@
         {
           "how": "code",
           "what": "his cloth stirring in the night breeze"
+        }
+      ]
+    },
+    {
+      "at": "चतुर्दशी आई।",
+      "id": "chaturdashi-night",
+      "mood": "night",
+      "alt": "चतुर्दशी की साँझ, महल के छोटे दरवाज़े से गहरे कपड़ों में अकेले निकलते राजा",
+      "prompt": "Chaturdashi evening, just after dusk, at the back of the palace of Ujjain. King Vikram, with the face from his sheet, in the indigo night clothes and indigo turban on his sheet, the sword in its scabbard at his waist, steps alone out of a small, plain, little-used side door set low in a tall palace wall, half turned to pull the door shut behind him, alert and quiet. The door opens onto a narrow empty lane that leads away toward the dark edge of the city; a few house lamps glow small and far off. The wall above is richly carved but in deep shadow; one small oil lamp in a niche beside the door is the only warm light and catches his face in profile and the hilt of his sword. The sky is deep blue turning to black, with a few first stars and no moon at all. The mood is secret, tense and still. No moon anywhere. No front light, fill light or even light.",
+      "avoid": [
+        "moon of any shape",
+        "guards or servants",
+        "crown or royal jewels",
+        "daylight or sunset colours",
+        "electric light"
+      ],
+      "characters": [
+        "vikram"
+      ],
+      "ambience": "night",
+      "music": "night-drone",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the niche lamp flickers"
+        },
+        {
+          "how": "code",
+          "what": "first stars twinkle faintly"
         }
       ]
     },
@@ -196,8 +242,141 @@
     },
     {
       "at": "बरगद की आग",
-      "use": "shinshapa-tree",
-      "accent": "betal-laugh"
+      "id": "hanging-man",
+      "mood": "night",
+      "alt": "अँधेरे में शीशम की टेढ़ी डाल से गले में फंदे से लटका आदमी, नीचे ऊपर देखते राजा",
+      "prompt": "Far out in the cremation ground on an almost black, creepy night stands the twisted shinshapa tree with its one long bare branch. From that branch a rope hangs straight down and ends in a noose around the NECK of a dead man, the knot under one ear: the gaunt grey-blue man from the Betal sheet, eyes and mouth closed, head tilted forward and to one side, arms slack, the body hanging straight down with feet pointing down well above the ground, turning slightly. His long matted hair falls down around his face. King Vikram, with the face from his sheet, in the indigo night clothes and indigo turban on his sheet, the sword in its scabbard at his waist, stands below on the left, shown full length, looking up at him, one hand on the hilt. Several small pyres burn far off and are the only light, low and to the right: thin hard orange edges on the sides facing them, a dim glow that just lets both faces be read, everything else sinking into black. Scattered bones, an owl on a dead branch, small glowing animal eyes. No moon anywhere. No front light, fill light or even light.",
+      "avoid": [
+        "rope tied to the hair or top of the head",
+        "hair standing up or streaming upward",
+        "floating or levitating body",
+        "blood or wounds on the neck",
+        "open wounds or gore on the body",
+        "moon"
+      ],
+      "characters": [
+        "vikram",
+        "betal"
+      ],
+      "ambience": "night",
+      "music": "night-drone",
+      "accent": "rope-creak",
+      "places": [
+        "cremation-ground"
+      ],
+      "moves": [
+        {
+          "how": "code",
+          "what": "far pyres flickering"
+        },
+        {
+          "how": "code",
+          "what": "the hanging body turning slowly"
+        }
+      ]
+    },
+    {
+      "at": "ख़ैर। राजा पेड़",
+      "id": "rope-cut",
+      "mood": "night",
+      "alt": "शीशम की डाल पर बैठे राजा तलवार से रस्सी काटते, नीचे गिरता शरीर",
+      "prompt": "The last attached image is the kept hanging-man painting: take from it only the shinshapa tree, the ground and the dead man's look; do not copy its pose or layout. The twisted shinshapa tree in the cremation ground on an almost black night, seen from a little below. King Vikram, with the face from his sheet, in the indigo night clothes and indigo turban on his sheet, his sword drawn in one hand, sits astride the one long bare branch, gripping its rough bark with his knees and one hand, and with the other hand slices the rope just below the branch in one stroke. The cut is happening now: the short frayed end stays tied to the branch, and below it the gaunt grey-blue dead man from the Betal sheet, the cut rope and loose noose still at his neck, has just begun to drop, body straight, a little below the king's feet, his hair falling down. Small far pyres low on the right are the only light: hard orange edges, deep black elsewhere, a glint on the blade. Bones in the ash below, an owl taking off from a dead branch. No moon anywhere. No front light, fill light or even light.",
+      "avoid": [
+        "rope tied to the hair or top of the head",
+        "hair standing up or streaming upward",
+        "floating or levitating body",
+        "blood or wounds on the neck",
+        "open wounds or gore on the body",
+        "moon",
+        "king standing on the branch"
+      ],
+      "characters": [
+        "vikram",
+        "betal"
+      ],
+      "ambience": "night",
+      "music": "night-drone",
+      "accent": "betal-laugh",
+      "places": [
+        "cremation-ground"
+      ],
+      "moves": [
+        {
+          "how": "code",
+          "what": "far pyres flickering"
+        },
+        {
+          "how": "code",
+          "what": "the owl's wings"
+        }
+      ]
+    },
+    {
+      "at": "उस हँसी में",
+      "id": "body-on-ground",
+      "mood": "night",
+      "alt": "राख पर पड़ा मुर्दा, मुँह खुला, पास कटी रस्सी; दो क़दम पीछे हटे, तलवार पर हाथ रखे राजा",
+      "prompt": "The last attached image is the kept hanging-man painting: take from it only the shinshapa tree, the ground and the dead man's look; do not copy its pose or layout. At the foot of the twisted shinshapa tree on an almost black night. The gaunt grey-blue dead man from the Betal sheet lies on his back in the grey ash where he fell, limbs at odd angles, head turned toward the king, eyes open with a thin pale glint and mouth open in a laugh; the loose noose lies slack at his neck and the cut length of rope trails beside him on the ground. King Vikram, with the face from his sheet, in the indigo night clothes and indigo turban on his sheet, the sword in its scabbard at his waist, stands two steps back, shown full length, one hand gripping the sword hilt, leaning back, startled but holding his ground. Above them the short frayed rope end hangs from the bare branch. Small far pyres low on the right are the only light: hard orange edges, deep black elsewhere, both faces just readable. Bones in the ash, glowing animal eyes at the edges. No moon anywhere. No front light, fill light or even light.",
+      "avoid": [
+        "rope tied to the hair or top of the head",
+        "hair standing up or streaming upward",
+        "blood or wounds on the neck",
+        "open wounds or gore on the body",
+        "moon",
+        "body in the air"
+      ],
+      "characters": [
+        "vikram",
+        "betal"
+      ],
+      "ambience": "night",
+      "music": "night-drone",
+      "accent": "none",
+      "places": [
+        "cremation-ground"
+      ],
+      "moves": [
+        {
+          "how": "code",
+          "what": "far pyres flickering"
+        }
+      ]
+    },
+    {
+      "at": "बात अभी उसके",
+      "id": "hanging-again",
+      "mood": "night",
+      "alt": "ख़ाली ज़मीन पर कटी रस्सी का टुकड़ा, ऊपर फिर से डाल से लटका मुर्दा, ऊपर ताकते राजा",
+      "prompt": "The last attached image is the kept hanging-man painting: take from it only the shinshapa tree, the ground and the dead man's look; do not copy its pose or layout. Seen from low behind King Vikram's shoulder, looking up into the twisted shinshapa tree on an almost black night. King Vikram, with the face from his sheet, in the indigo night clothes and indigo turban on his sheet, the sword in its scabbard at his waist, stands at the foot of the tree, head tipped back, staring up, breathing hard. At his feet the ash is empty except for a cut length of rope lying where it fell. High above, the gaunt grey-blue dead man from the Betal sheet hangs again from the one long bare branch by a rope ending in a noose around his NECK, knot under one ear, body straight, feet down, hair falling around his face, turning slowly as if he never came down. Small far pyres are the only light: hard orange edges on the king's back and the trunk, the hanging body a pale shape against black sky. No moon anywhere. No front light, fill light or even light.",
+      "avoid": [
+        "rope tied to the hair or top of the head",
+        "hair standing up or streaming upward",
+        "floating or levitating body",
+        "blood or wounds on the neck",
+        "open wounds or gore on the body",
+        "moon",
+        "body lying on the ground"
+      ],
+      "characters": [
+        "vikram",
+        "betal"
+      ],
+      "ambience": "night",
+      "music": "night-drone",
+      "accent": "rope-creak",
+      "places": [
+        "cremation-ground"
+      ],
+      "moves": [
+        {
+          "how": "code",
+          "what": "far pyres flickering"
+        },
+        {
+          "how": "code",
+          "what": "the hanging body turning slowly"
+        }
+      ]
     },
     {
       "at": "राजा फिर चढ़ा।",
