@@ -8,11 +8,11 @@ For each row below:
 
 Do not ask ChatGPT to read the prompt from the repository: in the first try (2026-11-30) it returned pictures that did not follow the file.
 
-Check the picture (faces and clothes match the sheets, everyone opaquely clothed, no thread across a chest or forehead mark, adults look adult, no text or border, right time of day and people), then send it to the coordinator.
+Check the picture (faces and clothes match the sheets, everyone opaquely clothed, no thread across a chest or forehead mark (only exception: a tiny red tikli on Madanasena, Lavanyavati, Sunanda and the women in the tale 7 pictures, D-109), adults look adult, no text or border, right time of day and people), then send it to the coordinator.
 
 ## Order
 
-Rows 1 to 77 are done; make rows 78 onward, in order. The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
+Rows 1 to 143 are done (in 99, 102 and 108 the scar sits on the forearm or upper arm, not the left wrist; accepted for now; 143 shows a mark on Dharmaraja\'s forehead, kept, D-110). The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
 
 | # | File | Attach |
 |---|---|---|

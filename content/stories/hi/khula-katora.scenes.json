@@ -23,7 +23,9 @@
         "harisvami",
         "lavanyavati"
       ],
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
         "any rope or cord around anyone's neck"
       ]
     },
@@ -48,7 +50,9 @@
         "harisvami",
         "lavanyavati"
       ],
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
         "any rope or cord around anyone's neck",
         "struggle or violence",
         "wings"
@@ -59,7 +63,7 @@
       "id": "empty-mat",
       "mood": "night",
       "alt": "चाँदनी में ख़ाली चटाई के पास अकेला खड़ा, चारों ओर देखता हरिस्वामी",
-      "prompt": "The last attached image is the kept roof-in-moonlight painting: take from it only the rooftop, the city, the river and the sky; do not copy its pose or layout. Harisvami, as at home on his sheet, stands alone in the middle of the roof beside the empty mat, well away from the parapet, turning toward the head of the stair, one hand raised as if calling a name. The sky above is empty and very wide.",
+      "prompt": "The last attached image is the kept roof-in-moonlight painting: take from it only the rooftop, the city, the river and the sky; do not copy its pose or layout. Harisvami, as at home on his sheet, stands alone in the middle of the roof between his own empty red mat and the empty green mat of his wife, well away from the parapet, turning toward the head of the stair, one hand raised as if calling a name. The sky above is empty and very wide.",
       "ambience": "night",
       "music": "grief-string",
       "accent": "none",
@@ -77,7 +81,7 @@
       "id": "pilgrim-in-the-heat",
       "mood": "day",
       "alt": "तपती दोपहर में सूखी, फटी धरती पर अकेला चलता धूल-भरा हरिस्वामी",
-      "prompt": "A blazing hot-season noon on a cracked, dry plain. Harisvami, as the wanderer on his sheet, walks alone toward a distant village with a few leafless trees, his short shadow huddled under his feet; heat shimmer, a pale white-gold sky, a dry well.",
+      "prompt": "A blazing hot-season noon on a cracked, dry plain. Harisvami, in the WANDERER outfit on his sheet (the two right-hand figures: loose dusty hair, long untrimmed beard, sunken cheeks, torn faded grey-brown shawl, torn faded dhoti; never the bright saffron shawl or neat bun), walks alone toward a distant village with a few leafless trees, his short shadow huddled under his feet; heat shimmer, a pale white-gold sky, a dry well.",
       "ambience": "silence",
       "music": "none",
       "accent": "none",
@@ -96,7 +100,7 @@
       "id": "silent-at-the-door",
       "mood": "day",
       "alt": "ब्राह्मण-भोज वाले घर के द्वार पर धूप में चुपचाप खड़ा हरिस्वामी",
-      "prompt": "A village house on a feast day: in the open courtyard rows of seated guests, each with a shawl over both shoulders, eat from leaf plates. At the doorway outside, in hard sunlight, Harisvami, as the wanderer on his sheet, stands silent with empty hands, not asking.",
+      "prompt": "A village house on a feast day: in the open courtyard rows of seated guests, each with a shawl over both shoulders, eat from leaf plates. At the doorway outside, in hard sunlight, Harisvami, in the WANDERER outfit on his sheet (the two right-hand figures: loose dusty hair, long untrimmed beard, sunken cheeks, torn faded grey-brown shawl, torn faded dhoti; never the bright saffron shawl or neat bun), stands silent with empty hands, not asking.",
       "ambience": "city",
       "music": "none",
       "accent": "none",
@@ -114,7 +118,7 @@
       "id": "the-bowl-given",
       "mood": "day",
       "alt": "द्वार पर हरिस्वामी को खीर का कटोरा देती सुनंदा, सामने तालाब की ओर इशारा",
-      "prompt": "The last attached image is the kept silent-at-the-door painting: take from it only the house and its doorway; do not copy its pose or layout. At the door Sunanda holds out a brass bowl of rice cooked in milk, glistening with ghee, to Harisvami, as the wanderer on his sheet, who receives it in both hands. Her other hand points across the lane to a pond and a great banyan tree. Her face is full of pity.",
+      "prompt": "The last attached image is the kept silent-at-the-door painting: take from it only the house and its doorway; do not copy its pose or layout. At the door, in harsh white noon light, Sunanda, in the plain turmeric-yellow sari with a red border on her sheet, holds out a brass bowl of rice cooked in milk, glistening with ghee, to Harisvami, in the WANDERER outfit on his sheet (the two right-hand figures: loose dusty hair, long untrimmed beard, sunken cheeks, torn faded grey-brown shawl, torn faded dhoti; never the bright saffron shawl or neat bun), who receives it in both hands. Her other hand points across the lane to a pond and a great banyan tree. Her face is full of pity.",
       "ambience": "city",
       "music": "bansuri",
       "accent": "none",
@@ -122,7 +126,9 @@
         "sunanda",
         "harisvami"
       ],
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
         "any rope or cord around anyone's neck",
         "touching hands",
         "a lid on the bowl"
@@ -133,7 +139,7 @@
       "id": "bowl-under-the-banyan",
       "mood": "day",
       "alt": "बरगद की जड़ों के बीच छाँव में रखा खुला कटोरा, तालाब में हाथ-पाँव धोता हरिस्वामी",
-      "prompt": "An ancient banyan beside a village pond, its aerial roots dropping back into the earth. In the deep shade between two roots the open brass bowl of milk-rice sits alone. A few steps away Harisvami, as the wanderer on his sheet, stands ankle-deep in the pond washing his hands and feet, his back to the tree.",
+      "prompt": "High noon under a pale white-gold sky, no sunset: an ancient banyan beside a village pond, its aerial roots dropping back into the earth. In the deep shade between two roots the open brass bowl of milk-rice sits alone. A few steps away Harisvami, in the WANDERER outfit on his sheet (the two right-hand figures: loose dusty hair, long untrimmed beard, sunken cheeks, torn faded grey-brown shawl, torn faded dhoti; never the bright saffron shawl or neat bun), stands ankle-deep in the pond washing his hands and feet, his back to the tree.",
       "ambience": "forest",
       "music": "none",
       "accent": "none",
@@ -152,7 +158,7 @@
       "id": "hawk-and-snake",
       "mood": "day",
       "alt": "बरगद की ऊँची डाल पर मरा हुआ काला साँप लिए बाज़, नीचे खुला कटोरा",
-      "prompt": "The last attached image is the kept bowl-under-the-banyan painting: take from it only the banyan, its roots and the brass bowl; do not copy its pose or layout. Seen from below in dappled shade: on a high branch a hawk perches, a limp dead black snake hanging from its talons and beak, the snake's head slack and its mouth open. Far below, between the roots, sits the open bowl of milk-rice. One tiny dark drop falls through the air between them.",
+      "prompt": "The last attached image is the kept bowl-under-the-banyan painting: take from it only the banyan, its roots and the brass bowl; do not copy its pose or layout. Seen from below in dappled noon shade, the sky pale white-gold, no sunset: on a high branch a hawk perches, a limp dead black snake hanging from its talons and beak, the snake's head slack and its mouth open. Far below, between the roots, sits the open bowl of milk-rice. One tiny dark drop falls through the air between them.",
       "ambience": "silence",
       "music": "damru",
       "accent": "child-silence",
@@ -180,7 +186,7 @@
       "id": "at-the-threshold",
       "mood": "day",
       "alt": "घर की देहरी पर घुटनों के बल गिरता हरिस्वामी, द्वार में सन्न खड़ी सुनंदा, पीछे पद्मनाभ",
-      "prompt": "The last attached image is the kept silent-at-the-door painting: take from it only the house and its doorway; do not copy its pose or layout. Harsh afternoon light. Harisvami, as the wanderer on his sheet, has sunk to his knees on the threshold, one hand pressed to his stomach, the other pointing up at Sunanda. She stands frozen in the doorway, both hands at her mouth. Padmanabha comes out behind her at the noise.",
+      "prompt": "The last attached image is the kept silent-at-the-door painting: take from it only the house and its doorway; do not copy its pose or layout. Harsh afternoon light. Harisvami, in the WANDERER outfit on his sheet (the two right-hand figures: loose dusty hair, long untrimmed beard, sunken cheeks, torn faded grey-brown shawl, torn faded dhoti; never the bright saffron shawl or neat bun), has sunk to his knees on the threshold, one hand pressed to his stomach, the other pointing up at Sunanda. She stands frozen in the doorway, both hands at her mouth. Padmanabha comes out behind her at the noise.",
       "ambience": "silence",
       "music": "grief-string",
       "accent": "none",
@@ -189,7 +195,9 @@
         "sunanda",
         "padmanabha"
       ],
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
         "any rope or cord around anyone's neck",
         "any bowl at the threshold",
         "vomit, foam or blood"
@@ -208,7 +216,9 @@
         "padmanabha",
         "sunanda"
       ],
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
         "any rope or cord around anyone's neck",
         "touching",
         "a blow",
@@ -235,13 +245,15 @@
       "id": "court-of-dharmaraja",
       "mood": "neutral",
       "alt": "धर्मराज की सभा में हरिस्वामी की मौत पर बहस करते सभासद",
-      "prompt": "A vast dim hall beyond the world with dark pillars and a patterned floor. Dharmaraja, the stern god of death and justice, an adult man with dark blue-green skin, a tall crown and deep red robes covering him fully, sits on a high throne, chin on his hand, undecided. Courtiers in two rows, fully clothed, argue with raised hands. In the empty space before the throne, small as in a vision, float a hawk, a limp black snake, an empty brass bowl and a closed house door.",
+      "prompt": "A vast dim hall beyond the world with dark pillars and a patterned floor. Dharmaraja, the stern god of death and justice, an adult man with dark blue-green skin, a tall crown and deep red robes covering him fully, his forehead completely bare with no mark, sits on a high throne, chin on his hand, undecided. Courtiers in two rows, fully clothed, argue with raised hands. In the empty space before the throne, small as in a vision, float a hawk, a limp black snake, an empty brass bowl and a closed house door.",
       "ambience": "court",
       "music": "night-drone",
       "accent": "none",
       "transition": "whoosh-slow",
       "characters": [],
+      "allow": ["forehead marks"],
       "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
         "any rope or cord around anyone's neck",
         "a noose in anyone's hand",
         "halos"

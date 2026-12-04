@@ -14,7 +14,7 @@ Rajasthani (Mewar and Bundi) miniature painting on aged handmade paper: fine ink
 
 Character reference sheet on plain aged paper, three full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name "Lavanyavati" in small plain letters at the top.
 
-The character: Lavanyavati: an adult young woman of great beauty, a long black braid, a deep blue sari with a gold border that covers her fully, simple gold earrings and bangles; no forehead mark.
+The character: Lavanyavati: an adult young woman of great beauty, a long black braid, a deep blue sari with a gold border that covers her fully, simple gold earrings and bangles; a tiny red tikli on her forehead and no sect mark.
 
 Everyone is fully clothed in opaque period cloth. Women's saris, odhnis and skirts cover the chest, shoulders and midriff. A man may be bare-shouldered in a dhoti, with a plain chest and nothing across it. All adults look clearly adult.
 
