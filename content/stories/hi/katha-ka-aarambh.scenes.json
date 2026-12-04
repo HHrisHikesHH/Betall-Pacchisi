@@ -277,42 +277,6 @@
     },
     {
       "at": "ख़ैर। राजा पेड़",
-      "id": "rope-cut",
-      "mood": "night",
-      "alt": "शीशम की डाल पर बैठे राजा तलवार से रस्सी काटते, नीचे गिरता शरीर",
-      "prompt": "The last attached image is the kept hanging-man painting: take from it only the shinshapa tree, the ground and the dead man's look; do not copy its pose or layout. The twisted shinshapa tree in the cremation ground on an almost black night, seen from a little below. King Vikram, with the face from his sheet, in the indigo night clothes and indigo turban on his sheet, his sword drawn in one hand, sits astride the one long bare branch, gripping its rough bark with his knees and one hand, and with the other hand slices the rope just below the branch in one stroke. The cut is happening now: the short frayed end stays tied to the branch, and below it the gaunt grey-blue dead man from the Betal sheet, the cut rope and loose noose still at his neck, has just begun to drop, body straight, a little below the king's feet, his hair falling down. Small far pyres low on the right are the only light: hard orange edges, deep black elsewhere, a glint on the blade. Bones in the ash below, an owl taking off from a dead branch. No moon anywhere. No front light, fill light or even light.",
-      "avoid": [
-        "rope tied to the hair or top of the head",
-        "hair standing up or streaming upward",
-        "floating or levitating body",
-        "blood or wounds on the neck",
-        "open wounds or gore on the body",
-        "moon",
-        "king standing on the branch"
-      ],
-      "characters": [
-        "vikram",
-        "betal"
-      ],
-      "ambience": "night",
-      "music": "night-drone",
-      "accent": "betal-laugh",
-      "places": [
-        "cremation-ground"
-      ],
-      "moves": [
-        {
-          "how": "code",
-          "what": "far pyres flickering"
-        },
-        {
-          "how": "code",
-          "what": "the owl's wings"
-        }
-      ]
-    },
-    {
-      "at": "उस हँसी में",
       "id": "body-on-ground",
       "mood": "night",
       "alt": "राख पर पड़ा मुर्दा, मुँह खुला, पास कटी रस्सी; दो क़दम पीछे हटे, तलवार पर हाथ रखे राजा",
@@ -331,7 +295,7 @@
       ],
       "ambience": "night",
       "music": "night-drone",
-      "accent": "none",
+      "accent": "betal-laugh",
       "places": [
         "cremation-ground"
       ],
