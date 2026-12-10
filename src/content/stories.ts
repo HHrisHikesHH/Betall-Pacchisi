@@ -6,7 +6,7 @@ import { STORY_KINDS, STORY_STATUSES, type Neighbours, type Story, type StoryKin
 const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const REQUIRED_FIELDS = ['order', 'slug', 'title', 'summary', 'status'] as const;
 
-function parseStory(path: string, source: string, glossary: Glossary): Story {
+function parseStory(path: string, source: string): Story {
   const fail = (message: string): never => {
     throw new Error(`Story file ${path}: ${message}`);
   };
@@ -54,7 +54,7 @@ function parseStory(path: string, source: string, glossary: Glossary): Story {
     status: data.status as StoryStatus,
     paragraphs,
     marks,
-    glosses: findGlosses(paragraphs, glossary),
+    glosses: [],
     ...(answer !== undefined ? { answer } : {}),
   };
 }
@@ -65,7 +65,7 @@ export function buildStories(files: Record<string, string>, glossary: Glossary =
   const slugPaths = new Map<string, string>();
   const orderPaths = new Map<number, string>();
   for (const [path, source] of Object.entries(files)) {
-    const story = parseStory(path, source, glossary);
+    const story = parseStory(path, source);
     const sameSlug = slugPaths.get(story.slug);
     if (sameSlug) throw new Error(`Story files ${sameSlug} and ${path} both use the slug "${story.slug}"`);
     const sameOrder = orderPaths.get(story.order);
@@ -75,6 +75,9 @@ export function buildStories(files: Record<string, string>, glossary: Glossary =
     stories.push(story);
   }
   stories.sort((a, b) => a.order - b.order);
+  // a hard word is glossed only at its first use in the collection, in reading order
+  const seen = new Set<string>();
+  for (const story of stories) story.glosses = findGlosses(story.paragraphs, glossary, seen);
   let n = 0;
   for (const story of stories) if (story.kind === 'tale') story.number = ++n;
   return stories;

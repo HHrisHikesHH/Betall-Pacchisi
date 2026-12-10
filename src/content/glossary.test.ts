@@ -22,6 +22,13 @@ describe('findGlosses', () => {
     expect(findGlosses(['"कोतवाल," उसने कहा।'], glossary)[0]).toHaveLength(1);
   });
 
+  it('skips words already glossed in an earlier story and records new ones', () => {
+    const seen = new Set<string>();
+    expect(findGlosses(['पहले कोतवाल आया।'], glossary, seen)[0]).toHaveLength(1);
+    expect(seen.has('कोतवाल')).toBe(true);
+    expect(findGlosses(['फिर कोतवाल गया।'], glossary, seen)).toEqual([[]]);
+  });
+
   it('gives nothing for an empty glossary', () => {
     expect(findGlosses(['कोतवाल'], {})).toEqual([[]]);
   });
