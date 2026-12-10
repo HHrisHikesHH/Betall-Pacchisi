@@ -1,5 +1,6 @@
 // Hard-word glossary (content/glossary.hi.json): Hindi word, as written in the text → a short, simple meaning.
-// The FIRST occurrence of each word in a story is marked; later ones stay plain.
+// The FIRST occurrence of each word in the whole collection, in reading order, is marked; later ones stay plain
+// (user, 2026-12-10: "first use").
 
 /** Word (exact surface form) → meaning. */
 export type Glossary = Record<string, string>;
@@ -20,13 +21,20 @@ function isWhole(text: string, start: number, end: number): boolean {
   return !(before && WORD_PART.test(before)) && !(after && WORD_PART.test(after));
 }
 
-/** For each paragraph, the glossed words: the first whole-word occurrence of each glossary word in the whole story. */
-export function findGlosses(paragraphs: readonly string[], glossary: Glossary): GlossRange[][] {
+/**
+ * For each paragraph, the glossed words: the first whole-word occurrence of each glossary word in the story.
+ * Words in `seen` (glossed in an earlier story) are skipped; every word glossed here is added to `seen`.
+ */
+export function findGlosses(
+  paragraphs: readonly string[],
+  glossary: Glossary,
+  seen: Set<string> = new Set(),
+): GlossRange[][] {
   const result: GlossRange[][] = paragraphs.map(() => []);
   // longer words first, so a phrase wins over a shorter word inside it
   const words = Object.keys(glossary).sort((a, b) => b.length - a.length);
   for (const word of words) {
-    if (!word) continue;
+    if (!word || seen.has(word)) continue;
     for (let p = 0; p < paragraphs.length; p++) {
       const text = paragraphs[p];
       let at = text.indexOf(word);
@@ -41,7 +49,10 @@ export function findGlosses(paragraphs: readonly string[], glossary: Glossary): 
         }
         at = text.indexOf(word, at + 1);
       }
-      if (found) break;
+      if (found) {
+        seen.add(word);
+        break;
+      }
     }
   }
   for (const list of result) list.sort((a, b) => a.start - b.start);
