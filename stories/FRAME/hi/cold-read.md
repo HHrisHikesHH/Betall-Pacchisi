@@ -111,6 +111,6 @@ Applied to `content/stories/hi/katha-ka-aarambh.md`:
 | 47 | fix: Betal named before para 50 | taken as "मुर्दे पर" (clearer than "उस पर") |
 | 15, 32 | ask on approved, unchanged text | declined: approved wording kept |
 | 27 | ask: आप in Kshantishil's speech | declined: तुम governs the narrator (D-112); a petitioner says आप to a king |
-| 44, 52 | ask on approved, unchanged text | sent to the user (PR packet) |
+| 44, 52 | ask on approved, unchanged text | user, 2026-12-11 ("go with your recommendation"): 44 option B applied; 52 kept (A). Your-call rows 1–4 of the packet kept. |
 
 Six tooltip words added to `content/glossary.hi.json`: रत्न, वीर, धप्प, थरथरा, मोल-भाव, सिपाहियों.
