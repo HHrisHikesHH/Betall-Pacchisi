@@ -4,7 +4,7 @@ The 19 first-release tales and the frame (D-038). The long-term goal is 25 (D-00
 
 | # | ID | Working title | Audit | Evidence confidence | Status | Approved (date, commit) | Note |
 |---|---|---|---|---|---|---|---|
-| — | FRAME | The Vikram–Betal frame | strongest tier | — | `approved` | 2026-11-27, `55670ce` | Rewrite in Voice A (D-078). Old drafts at commit 58d0060. |
+| — | FRAME | The Vikram–Betal frame | strongest tier | — | `published-draft` | — | Voice v2 polish (D-114), #83; re-approval pending. |
 | 1 | TC-001 | The prince who won a wife with his minister's son's help (Padmāvatī) | ADAPT | Moderate | `published-draft` | — | Voice v2 polish (D-114), #84; re-approval pending. |
 | 2 | TC-008 | The three fastidious men (food, women, bed) | ADAPT | Moderate to high | `published-draft` | — | Voice v2 polish (D-114), #84; re-approval pending. |
 | 3 | TC-002 | Three young brahmans who restored a dead girl to life | ADAPT | Moderate to high | `published-draft` | — | Voice v2 polish (D-114), #84; re-approval pending. |
@@ -13,8 +13,8 @@ The 19 first-release tales and the frame (D-038). The long-term goal is 25 (D-00
 | 6 | TC-010 | Madanasenā and her rash promise (the "promise tale") | ADAPT | High | `published-draft` | — |  |
 | 7 | TC-003 | The king and the two wise birds: are men or women worse? | MAJOR REWRITE | Moderate | `parked` | — | Rejected (D-106). Not replaced: the first release stays at 18 (D-117). |
 | 8 | TC-013 | Harisvāmin, who died of poisoned food | ADAPT | High | `published-draft` | — | Published as a labelled draft (`khula-katora`), awaiting the user's review. |
-| 9 | TC-015 | The magic pill (Manaḥsvāmin as a woman) | MAJOR REWRITE | Moderate | `brief` | — | D-091: Ś's deceit reasoning; shown with the draft. |
-| 10 | TC-016 | The sacrifice of Jīmūtavāhana | ADAPT | High | `brief` | — |  |
+| 9 | TC-015 | The magic pill (Manaḥsvāmin as a woman) | MAJOR REWRITE | Moderate | `published-draft` | — | Published as a labelled draft (`ek-goli-do-byah`), voice v2; D-091 deceit reasoning shown in the PR; awaiting the user's review. |
+| 10 | TC-016 | The sacrifice of Jīmūtavāhana | ADAPT | High | `published-draft` | — | Published as a labelled draft (`haddiyon-ka-kinara`), voice v2; awaiting the user's review. |
 | 11 | TC-021 | Anaṅgamañjarī, Maṇivarman and Kamalākara | ADAPT | Moderate to high | `brief` | — |  |
 | 12 | TC-025 | Four brothers and the harlot | MAJOR REWRITE | Low to moderate | `brief` | — | Brief look done (D-091): option B. |
 | 13 | TC-019 | The thief's son: to whom should the funeral offering go? | MAJOR REWRITE | Moderate | `brief` | — |  |
