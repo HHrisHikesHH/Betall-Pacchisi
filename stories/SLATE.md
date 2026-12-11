@@ -11,7 +11,7 @@ The 19 first-release tales and the frame (D-038). The long-term goal is 25 (D-00
 | 4 | TC-007 | The king who married his dependant to a Nereid (Sattvaśīla) | ADAPT | High | `published-draft` | — | Published as a labelled draft (`do-aanwle`), awaiting the user's review. |
 | 5 | TC-006 | The woman who switched her husband's and brother's heads | ADAPT | High | `published-draft` | — | Published as a labelled draft (`badle-hue-sir`), awaiting the user's review. |
 | 6 | TC-010 | Madanasenā and her rash promise (the "promise tale") | ADAPT | High | `published-draft` | — |  |
-| 7 | TC-003 | The king and the two wise birds: are men or women worse? | MAJOR REWRITE | Moderate | `parked` | — | Rejected (D-106). Replacement candidates to be presented (D-049). |
+| 7 | TC-003 | The king and the two wise birds: are men or women worse? | MAJOR REWRITE | Moderate | `parked` | — | Rejected (D-106). Not replaced: the first release stays at 18 (D-117). |
 | 8 | TC-013 | Harisvāmin, who died of poisoned food | ADAPT | High | `published-draft` | — | Published as a labelled draft (`khula-katora`), awaiting the user's review. |
 | 9 | TC-015 | The magic pill (Manaḥsvāmin as a woman) | MAJOR REWRITE | Moderate | `brief` | — | D-091: Ś's deceit reasoning; shown with the draft. |
 | 10 | TC-016 | The sacrifice of Jīmūtavāhana | ADAPT | High | `brief` | — |  |
