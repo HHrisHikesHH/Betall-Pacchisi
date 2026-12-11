@@ -5,9 +5,9 @@ The 19 first-release tales and the frame (D-038). The long-term goal is 25 (D-00
 | # | ID | Working title | Audit | Evidence confidence | Status | Approved (date, commit) | Note |
 |---|---|---|---|---|---|---|---|
 | — | FRAME | The Vikram–Betal frame | strongest tier | — | `approved` | 2026-11-27, `55670ce` | Rewrite in Voice A (D-078). Old drafts at commit 58d0060. |
-| 1 | TC-001 | The prince who won a wife with his minister's son's help (Padmāvatī) | ADAPT | Moderate | `approved` | 2026-11-27, `c7570c6` | Voice A text (D-078), approved by the user. |
-| 2 | TC-008 | The three fastidious men (food, women, bed) | ADAPT | Moderate to high | `approved` | 2026-11-28, `88cd9b1` | Voice A text (D-078), approved by the user. |
-| 3 | TC-002 | Three young brahmans who restored a dead girl to life | ADAPT | Moderate to high | `approved` | 2026-11-28, `88cd9b1` | Voice A text (D-078), approved by the user. |
+| 1 | TC-001 | The prince who won a wife with his minister's son's help (Padmāvatī) | ADAPT | Moderate | `published-draft` | — | Voice v2 polish (D-114), #84; re-approval pending. |
+| 2 | TC-008 | The three fastidious men (food, women, bed) | ADAPT | Moderate to high | `published-draft` | — | Voice v2 polish (D-114), #84; re-approval pending. |
+| 3 | TC-002 | Three young brahmans who restored a dead girl to life | ADAPT | Moderate to high | `published-draft` | — | Voice v2 polish (D-114), #84; re-approval pending. |
 | 4 | TC-007 | The king who married his dependant to a Nereid (Sattvaśīla) | ADAPT | High | `published-draft` | — | Published as a labelled draft (`do-aanwle`), awaiting the user's review. |
 | 5 | TC-006 | The woman who switched her husband's and brother's heads | ADAPT | High | `published-draft` | — | Published as a labelled draft (`badle-hue-sir`), awaiting the user's review. |
 | 6 | TC-010 | Madanasenā and her rash promise (the "promise tale") | ADAPT | High | `published-draft` | — |  |
