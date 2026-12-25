@@ -226,6 +226,7 @@ The user's request in chat, 2026-11-25 17:08 IST: "i think we need to fix the st
 | D-115 | **Tooltips for hard words** (user, chat 2026-12-02: word lists assume beginner readers until story 10, intermediate after; 2026-12-10, asked whether a word glossed in an earlier story is glossed again: "first use"). A hard word gets its tooltip only at its **first use in the collection**, in reading order. | APPROVED |
 | D-116 | **Picture 145 is kept as it is** (user, chat 2026-12-10: "let 145 be as it is, i cannot edit it"). In `katha-ka-aarambh/hanging-man` Vikram looks level rather than up. | APPROVED |
 | D-117 | **First release stays at 18 tales plus the frame** (user, chat 2026-12-10: "stay at 18", answering whether to replace the rejected TC-003 in row 7). No replacement is drafted for row 7; the suspended tales stay suspended (D-050). The long-term goal of 25 is unchanged (D-001, D-035). Amends D-049's target of 19. | APPROVED |
+| D-118 | **TC-015 and TC-016 approved, inventions a–e of PR #85 kept.** TC-015: answer Śaśin with the deceit reasoning (D-091) and our reply to Betal's second jab. TC-016: answer Śaṅkhacūḍa. *The user's answer:* "i agree but check it once with sources" (chat, 2026-12-25 09:38 IST, to the coordinator's "approve all four, keep all inventions"). The source check found no contradiction; it is recorded at the end of each `critique.md`. | APPROVED |
 
 ## Recorded user preferences
 

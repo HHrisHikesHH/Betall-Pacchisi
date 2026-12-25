@@ -114,3 +114,11 @@ Your call:
 1. **Seam opening (rev 1–4, invented, frame):** Betal spits out the "trickster's last pill", maybe a pebble, and Vikram throws it away unseen. Keep, or prefer a different way to close TC-015's dare?
 2. **Garuḍa does not look (rev 45, 48, invented):** explains how he could seize a man with no hoods. It slightly softens his guilt (habit, not malice). Keep?
 3. **Jewel every morning (rev 67, invented):** the tale's last story line before the frame is Malayavatī's daily remembering. Keep as the closing note of the tale?
+
+## Source check (2026-12-25)
+
+Read through a page-reading tool, not line by line, in Tawney's translation of KSS ([Vetāla 16](https://www.wisdomlib.org/hinduism/book/the-ocean-of-story-volume-7/d/doc143110.html)). No contradiction with the published text.
+
+- **Verdict:** same answer and reason as KSS (Śaṅkhacūḍa; Jīmūtavāhana's giving came from many births of practice).
+- **Red cloth:** not in KSS. Summaries of Harṣa's *Nāgānanda* have a red robe marking the victim, worn there by Jīmūtavāhana ([overview](https://en.wikipedia.org/wiki/Nagananda)). The play itself was not read. The nightly guard and the folded cloth are ours.
+- **Choice of victim:** KSS does not say how each Nāga is chosen; the palace list is ours.

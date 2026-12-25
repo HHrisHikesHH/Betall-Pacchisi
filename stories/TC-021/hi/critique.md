@@ -129,3 +129,13 @@ Gloss: "Even then his heart stopped for the one whose heart had never moved for 
 
 1. The draft had Vikram remember an unnamed face when Betal asks about the heart; it is cut, and can be restored if you want it.
 2. The unopened gift boxes are our invention, not in the source; they are kept as the tale's main object.
+
+## Source check (2026-12-25)
+
+Read through a page-reading tool, not line by line, in Tawney's translation of KSS ([Vetāla 21](https://www.wisdomlib.org/hinduism/book/the-ocean-of-story-volume-7/d/doc143120.html)). All main events, their order and the verdict agree. Differences:
+
+- **Kamalākara's bed:** lotus leaves with sandal juice in the source, fanned with a plantain leaf; ours is a bed of banana leaves. Harmless; left as approved.
+- **Moon:** this page does not have him complaining about the moon; that is ours (invention 5).
+- **Early return:** the source says only that the husband came longing to see her. "Three days early" is ours (invention 3).
+- **Anger:** in the source the king himself points out that the husband was not angry. Ours gives that to Betal on purpose (brief §2).
+- **"Bad women":** the narrator's line in the source; ours gives it to the ashamed uncle on purpose.

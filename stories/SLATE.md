@@ -13,10 +13,17 @@ The 19 first-release tales and the frame (D-038). The long-term goal is 25 (D-00
 | 6 | TC-010 | Madanasenā and her rash promise (the "promise tale") | ADAPT | High | `published-draft` | — |  |
 | 7 | TC-003 | The king and the two wise birds: are men or women worse? | MAJOR REWRITE | Moderate | `parked` | — | Rejected (D-106). Not replaced: the first release stays at 18 (D-117). |
 | 8 | TC-013 | Harisvāmin, who died of poisoned food | ADAPT | High | `published-draft` | — | Published as a labelled draft (`khula-katora`), awaiting the user's review. |
+<<<<<<< HEAD
 | 9 | TC-015 | The magic pill (Manaḥsvāmin as a woman) | MAJOR REWRITE | Moderate | `published-draft` | — | Published as a labelled draft (`ek-goli-do-byah`), voice v2; D-091 deceit reasoning shown in the PR; awaiting the user's review. |
 | 10 | TC-016 | The sacrifice of Jīmūtavāhana | ADAPT | High | `published-draft` | — | Published as a labelled draft (`haddiyon-ka-kinara`), voice v2; awaiting the user's review. |
 | 11 | TC-021 | Anaṅgamañjarī, Maṇivarman and Kamalākara | ADAPT | Moderate to high | `published-draft` | — | Published as a labelled draft (`thahre-hue-dil`), awaiting the user's review. |
 | 12 | TC-025 | Four brothers and the harlot | MAJOR REWRITE | Low to moderate | `published-draft` | — | D-091 option B. Published as a labelled draft (`doosri-raat`), awaiting the user's review. |
+=======
+| 9 | TC-015 | The magic pill (Manaḥsvāmin as a woman) | MAJOR REWRITE | Moderate | `approved` | 2026-12-25, `5460ad5` | `ek-goli-do-byah`. Pictures to paint. |
+| 10 | TC-016 | The sacrifice of Jīmūtavāhana | ADAPT | High | `approved` | 2026-12-25, `5460ad5` | `haddiyon-ka-kinara`. Pictures to paint. |
+| 11 | TC-021 | Anaṅgamañjarī, Maṇivarman and Kamalākara | ADAPT | Moderate to high | `brief` | — |  |
+| 12 | TC-025 | Four brothers and the harlot | MAJOR REWRITE | Low to moderate | `brief` | — | Brief look done (D-091): option B. |
+>>>>>>> story/tc015-tc016-draft
 | 13 | TC-019 | The thief's son: to whom should the funeral offering go? | MAJOR REWRITE | Moderate | `brief` | — |  |
 | 14 | TC-026 | Mūladeva wins a bride for Śaśideva | ADAPT | Low to moderate (provisional) | `brief` | — | Brief look done (D-091): option A. |
 | 15 | TC-018 | The brahman's son who failed to gain the magic power | ADAPT | High | `brief` | — |  |
