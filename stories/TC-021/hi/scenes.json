@@ -1,0 +1,466 @@
+{
+  "scenes": [
+    {
+      "at": "अनछुई राख पर",
+      "id": "untouched-ash",
+      "mood": "night",
+      "alt": "अनछुई राख में टख़नों तक धँसते पैर उठाकर शीशम की ओर बढ़ते राजा विक्रम; डाल से चुपचाप देखता बेताल",
+      "prompt": "Side view on an almost black night in the cremation ground: King Vikram, in his night clothes, alone, his shoulder empty, wades with effort through deep smooth pale ash that covers his feet to the ankles, one knee lifted high, a short line of fresh deep footprints behind him. A little way off, parallel to him, lies the old trodden path, empty. Ahead on the right stands the twisted shinshapa tree; from its one long bare branch Betal hangs upside down by his bent knees, mouth closed, watching him without a smile. Nothing is around Betal's neck. Two low pyres are the only light, hard orange on the sides facing them, everything else sinking to black. No moon.",
+      "ambience": "night",
+      "music": "night-drone",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "far pyres flickering and loose ash drifting"
+        }
+      ],
+      "characters": [
+        "vikram",
+        "betal"
+      ],
+      "places": [
+        "cremation-ground"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "a cut rope on the branch"
+      ]
+    },
+    {
+      "at": "\"विशाला नाम का एक नगर",
+      "id": "the-son-in-law-stays",
+      "mood": "day",
+      "alt": "ब्याह के आँगन में बेटी और दामाद को घर में ही रखकर ख़ुशी के आँसू पोंछता सेठ अर्थदत्त; घूँघट में चुप अनंगमंजरी",
+      "prompt": "The marigold-hung courtyard of a rich merchant's mansion just after a wedding, guests in bright turbans and saris smiling and gossiping along the arcades, drummers in a corner. In the middle, Arthadatta: a round, soft-faced merchant of about fifty-five with a full grey moustache, a plum-coloured long coat, a white dhoti, a gold-edged orange turban and several finger rings, no forehead mark, dabs happy tears with the end of his shawl, his other arm spread wide toward the house as if to keep everyone in it. Before him stand the couple: Manivarman: a merchant of about twenty-eight, slim, clean-shaven with a soft, tired, gentle face, a dusty slate-blue tunic to the knee, a white dhoti, a small neat cream turban, no forehead mark, here with a marigold garland resting on his chest, looks shyly at his bride; and Anangamanjari: an adult young woman of about twenty-two, a merchant's daughter, a wide quiet mouth and thoughtful eyes, black hair in a loose low bun with a white jasmine string, a marigold-yellow sari with a narrow maroon border covering her chest, shoulders and midriff, small pearl earrings and thin gold bangles, a tiny red tikli, here with a red wedding veil over her hair, her face visible, looks at nobody, her eyes on the floor. By the gate a decorated bridal palanquin stands empty and unused, its bearers sitting idle on the ground.",
+      "ambience": "city",
+      "music": "playful",
+      "accent": "none",
+      "transition": "page",
+      "moves": [
+        {
+          "how": "layer",
+          "what": "the father's hand dabbing his eyes",
+          "change": "his hand and shawl end"
+        }
+      ],
+      "characters": [
+        "arthadatta",
+        "manivarman",
+        "anangamanjari"
+      ],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "a caste or sect mark",
+        "children"
+      ]
+    },
+    {
+      "at": "वह बाज़ार से लौटता",
+      "id": "closed-boxes",
+      "mood": "night",
+      "alt": "दीवार के ताक पर बंद डिबियों की क़तार; एक और डिबिया बढ़ाता मणिवर्मन, मुँह फेरे बैठी अनंगमंजरी",
+      "prompt": "An upstairs bedroom in a merchant's house, evening, one brass lamp. In the wall is an arched niche holding a neat row of seven small painted boxes, all shut. Manivarman: a merchant of about twenty-eight, slim, clean-shaven with a soft, tired, gentle face, a dusty slate-blue tunic to the knee, a white dhoti, a small neat cream turban, no forehead mark, stands a polite distance away and holds out one more small painted box on his open palm, hopeful. Anangamanjari: an adult young woman of about twenty-two, a merchant's daughter, a wide quiet mouth and thoughtful eyes, black hair in a loose low bun with a white jasmine string, a marigold-yellow sari with a narrow maroon border covering her chest, shoulders and midriff, small pearl earrings and thin gold bangles, a tiny red tikli, sits on a low seat by a closed wooden window, body turned aside, and points with one hand to the niche without looking at him. Neither is angry; there is a wide empty stretch of carpet between them.",
+      "ambience": "indoors",
+      "music": "none",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "lamp flame wavering"
+        },
+        {
+          "how": "layer",
+          "what": "his hand holding the box out a little further",
+          "change": "his hand and the box"
+        }
+      ],
+      "characters": [
+        "manivarman",
+        "anangamanjari"
+      ],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "any open box"
+      ]
+    },
+    {
+      "at": "ग्यारह दिन वह खिड़की",
+      "id": "window-and-mangoes",
+      "mood": "dusk",
+      "alt": "ऊपर खुली खिड़की में हँसती अनंगमंजरी; नीचे गली में लुढ़कते आमों के बीच बैठा, ऊपर देखता कमलाकर",
+      "prompt": "A narrow town street on a hot golden evening. High on the left, a carved wooden window stands wide open, one shutter thrown back against the wall; in it Anangamanjari: an adult young woman of about twenty-two, a merchant's daughter, a wide quiet mouth and thoughtful eyes, black hair in a loose low bun with a white jasmine string, a marigold-yellow sari with a narrow maroon border covering her chest, shoulders and midriff, small pearl earrings and thin gold bangles, a tiny red tikli, one hand still on the shutter, laughs with surprise. Below on the right, Kamalakara: a young man of about twenty-four with curly shoulder-length black hair, a thin moustache and large startled eyes, a sea-green long-sleeved tunic closed to the collar and a white dhoti, no turban, no forehead mark, sits on the ground where he has just fallen into a mango seller's overturned basket, mangoes rolling all over the street around him, his face turned up to the window, enchanted and unaware of the mess. The mango seller, a thin elderly man in a rust-red turban and a white tunic, throws up his arms and scolds him.",
+      "ambience": "city",
+      "music": "playful",
+      "accent": "none",
+      "transition": "reveal",
+      "moves": [
+        {
+          "how": "code",
+          "what": "mangoes rolling slowly down the street"
+        },
+        {
+          "how": "layer",
+          "what": "the mango seller's arms waving",
+          "change": "his arms"
+        }
+      ],
+      "characters": [
+        "anangamanjari",
+        "kamalakara"
+      ],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "उस हँसी के बाद",
+      "id": "no-sleep",
+      "mood": "night",
+      "alt": "रात में अधखुली खिड़की के पास जागती अनंगमंजरी; पास के बिस्तर से उसे देखती मालतिका",
+      "prompt": "An upstairs bedroom on a hot night, moonlight through a half-open wooden window. Anangamanjari: an adult young woman of about twenty-two, a merchant's daughter, a wide quiet mouth and thoughtful eyes, black hair in a loose low bun with a white jasmine string, a marigold-yellow sari with a narrow maroon border covering her chest, shoulders and midriff, small pearl earrings and thin gold bangles, a tiny red tikli, sits awake on the floor beside the window, one hand on the shutter, undecided whether to open or close it; an untouched plate of food stands near her. On a low bed close by, Malatika: an adult young woman of about twenty-three, sturdy, with strong brows and a direct gaze, one thick black braid, a leaf-green sari with a white border covering her chest, shoulders and midriff, plain shell bangles, a tiny red tikli, is propped on one elbow, awake too, watching her friend with worry. In the wall niche, a row of small painted boxes, all shut.",
+      "ambience": "indoors",
+      "music": "bansuri",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "moonlight shifting on the floor"
+        }
+      ],
+      "characters": [
+        "anangamanjari",
+        "malatika"
+      ],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "कुछ देर दोनों में से",
+      "id": "two-friends-by-the-tank",
+      "mood": "night",
+      "alt": "तालाब की सीढ़ियों पर एक-दूसरे को कसकर थामे मालतिका और अनंगमंजरी",
+      "prompt": "Night by a garden tank, still dark water with a few closed lotus buds, wide stone steps, low flowering bushes behind, a small shrine with one lamp in the distance. On the steps two friends sit holding each other tightly: Malatika: an adult young woman of about twenty-three, sturdy, with strong brows and a direct gaze, one thick black braid, a leaf-green sari with a white border covering her chest, shoulders and midriff, plain shell bangles, a tiny red tikli, barefoot, her face frightened and angry and wet with tears, both arms locked around her friend; and Anangamanjari: an adult young woman of about twenty-two, a merchant's daughter, a wide quiet mouth and thoughtful eyes, black hair in a loose low bun with a white jasmine string, a marigold-yellow sari with a narrow maroon border covering her chest, shoulders and midriff, small pearl earrings and thin gold bangles, a tiny red tikli, her head on Malatika's shoulder, eyes open, holding on to Malatika's hands. Both are safe. Quiet and tender; the lamp and pale moonlight on their faces. Only the two women, the steps and the water: no tree near them.",
+      "ambience": "silence",
+      "music": "none",
+      "accent": "none",
+      "transition": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "faint ripples on the water"
+        }
+      ],
+      "characters": [
+        "malatika",
+        "anangamanjari"
+      ],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "any rope, cord, noose, loop or hanging cloth anywhere",
+        "any loose or fallen cloth on the ground",
+        "any tree branch near or above the women",
+        "any wound or mark on the neck"
+      ]
+    },
+    {
+      "at": "कमलाकर अपने बाग़ में",
+      "id": "burning-moon-at-noon",
+      "mood": "day",
+      "alt": "दोपहर में केले के पत्तों पर चंदन लगाए लेटा, आसमान की ओर इशारा करता कमलाकर; पंखा झलता थका दोस्त, सामने मालतिका",
+      "prompt": "A bright walled garden at noon, a hard sun high in the sky. Kamalakara: a young man of about twenty-four with curly shoulder-length black hair, a thin moustache and large startled eyes, a sea-green long-sleeved tunic closed to the collar and a white dhoti, no turban, no forehead mark, his sleeves pushed to the elbow and pale sandal paste on his forearms and shins, lies sprawled on a bed of huge banana leaves, one arm flung up, complaining dramatically to the sunny sky. Beside him his friend, a plump young man in an ochre tunic and a white dhoti with a bored, exhausted face, waves a palm-leaf fan. A plate with one mango has been pushed far away. At the garden gate Malatika: an adult young woman of about twenty-three, sturdy, with strong brows and a direct gaze, one thick black braid, a leaf-green sari with a white border covering her chest, shoulders and midriff, plain shell bangles, a tiny red tikli, has stopped, eyebrows raised, holding back a laugh. Comic, dry.",
+      "ambience": "forest",
+      "music": "playful",
+      "accent": "none",
+      "transition": "page",
+      "moves": [
+        {
+          "how": "layer",
+          "what": "the palm-leaf fan waving",
+          "change": "the friend's hand and fan"
+        }
+      ],
+      "characters": [
+        "kamalakara",
+        "malatika"
+      ],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "a moon in the sky",
+        "a bare chest"
+      ]
+    },
+    {
+      "at": "बस, इतना ही मुड़ा था।",
+      "id": "i-have-you",
+      "mood": "night",
+      "alt": "चाँदनी में बाग़ के दरवाज़े की ओर हँसते हुए दौड़ती अनंगमंजरी; चौंककर मुड़ा कमलाकर",
+      "prompt": "A walled garden under a large late moon, silver leaves drawn one by one, an old wooden back gate standing ajar. Anangamanjari: an adult young woman of about twenty-two, a merchant's daughter, a wide quiet mouth and thoughtful eyes, black hair in a loose low bun with a white jasmine string, a marigold-yellow sari with a narrow maroon border covering her chest, shoulders and midriff, small pearl earrings and thin gold bangles, a tiny red tikli, runs across the grass with both arms open, laughing, her sari end and jasmine streaming behind her. Kamalakara: a young man of about twenty-four with curly shoulder-length black hair, a thin moustache and large startled eyes, a sea-green long-sleeved tunic closed to the collar and a white dhoti, no turban, no forehead mark, just inside the gate, has half turned away at a sound and is looking back over his shoulder at her, his face lighting up. There is still a gap of a few steps between them. Far back by a bush stands Malatika: an adult young woman of about twenty-three, sturdy, with strong brows and a direct gaze, one thick black braid, a leaf-green sari with a white border covering her chest, shoulders and midriff, plain shell bangles, a tiny red tikli, small, watching, one hand at her mouth.",
+      "ambience": "night",
+      "music": "bansuri",
+      "accent": "none",
+      "transition": "reveal",
+      "moves": [
+        {
+          "how": "layer",
+          "what": "her sari end and jasmine streaming",
+          "change": "her sari end and flowers"
+        }
+      ],
+      "characters": [
+        "anangamanjari",
+        "kamalakara",
+        "malatika"
+      ],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "उन दोनों का साथ",
+      "id": "malatika-keeps-watch",
+      "mood": "night",
+      "alt": "चाँदनी में शांत पड़े अनंगमंजरी और कमलाकर; सहेली की कलाई थामे बैठी मालतिका",
+      "prompt": "The same kind of walled garden very late, the moon low, the grass grey-blue. Anangamanjari: an adult young woman of about twenty-two, a merchant's daughter, a wide quiet mouth and thoughtful eyes, black hair in a loose low bun with a white jasmine string, a marigold-yellow sari with a narrow maroon border covering her chest, shoulders and midriff, small pearl earrings and thin gold bangles, a tiny red tikli, and Kamalakara: a young man of about twenty-four with curly shoulder-length black hair, a thin moustache and large startled eyes, a sea-green long-sleeved tunic closed to the collar and a white dhoti, no turban, no forehead mark, lie side by side on the grass as if asleep, eyes closed, faces calm, his arm across her back, both fully clothed, no wound and no blood. Beside them Malatika: an adult young woman of about twenty-three, sturdy, with strong brows and a direct gaze, one thick black braid, a leaf-green sari with a white border covering her chest, shoulders and midriff, plain shell bangles, a tiny red tikli, sits upright and alone, holding her friend's wrist in both hands, exhausted, staring ahead. A small spilled water pot lies near her. A great deal of empty dark garden around the three. Restrained and still, not romantic.",
+      "ambience": "silence",
+      "music": "grief-string",
+      "accent": "none",
+      "transition": "bell-2",
+      "moves": [
+        {
+          "how": "code",
+          "what": "moonlight slowly fading"
+        }
+      ],
+      "characters": [
+        "anangamanjari",
+        "kamalakara",
+        "malatika"
+      ],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "blood or wounds",
+        "flowers falling"
+      ]
+    },
+    {
+      "at": "भीड़ ने उसे देखा",
+      "id": "the-crowd-makes-way",
+      "mood": "day",
+      "alt": "बाग़ में दोनों ओर हटती भीड़ के बीच हाथ में डिबिया लिए रुका मणिवर्मन",
+      "prompt": "Early morning in the walled garden, heads of curious neighbours lined up along the top of the wall. Seen from behind the crowd, townspeople and relatives draw back to both sides, leaving a long empty lane across the grass. At the near end of the lane stands Manivarman: a merchant of about twenty-eight, slim, clean-shaven with a soft, tired, gentle face, a dusty slate-blue tunic to the knee, a white dhoti, a small neat cream turban, no forehead mark, dust of the road on his clothes, a small painted box held in his closed hand, just stopped. At the far end, small, two figures lie still on the grass: a woman in a marigold-yellow sari and a man in a sea-green tunic, his arm across her, no blood. On one side a middle-aged uncle in a brown coat holds his unwound white turban in his hands and steps backward; Arthadatta: a round, soft-faced merchant of about fifty-five with a full grey moustache, a plum-coloured long coat, a white dhoti, a gold-edged orange turban and several finger rings, no forehead mark, sits on the grass, hands on his knees, seeing nothing.",
+      "ambience": "silence",
+      "music": "none",
+      "accent": "child-silence",
+      "transition": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "dust motes in the early light"
+        }
+      ],
+      "characters": [
+        "manivarman",
+        "arthadatta",
+        "anangamanjari",
+        "kamalakara"
+      ],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "blood or wounds",
+        "the uncle's cloth around his neck"
+      ]
+    },
+    {
+      "at": "और तीनों उठ बैठे",
+      "id": "risen-and-cold",
+      "mood": "day",
+      "alt": "बाग़ में नींद से जागे-से बैठे तीनों; किसी की आँखों में कुछ नहीं, हाथ सँभालकर हटाता कमलाकर",
+      "prompt": "The walled garden in flat pale morning light, colours a little washed out. Three people have just sat up on the grass, evenly spaced and not touching, each looking politely in a different direction with calm, empty faces: Anangamanjari: an adult young woman of about twenty-two, a merchant's daughter, a wide quiet mouth and thoughtful eyes, black hair in a loose low bun with a white jasmine string, a marigold-yellow sari with a narrow maroon border covering her chest, shoulders and midriff, small pearl earrings and thin gold bangles, a tiny red tikli, in the middle; Kamalakara: a young man of about twenty-four with curly shoulder-length black hair, a thin moustache and large startled eyes, a sea-green long-sleeved tunic closed to the collar and a white dhoti, no turban, no forehead mark, on one side, carefully drawing back his hand from her as if from a stranger's parcel; and Manivarman: a merchant of about twenty-eight, slim, clean-shaven with a soft, tired, gentle face, a dusty slate-blue tunic to the knee, a white dhoti, a small neat cream turban, no forehead mark, on the other side, a small painted box lying forgotten on the grass by his knee. Behind them the townspeople raise their hands in joy and amazement, and Arthadatta: a round, soft-faced merchant of about fifty-five with a full grey moustache, a plum-coloured long coat, a white dhoti, a gold-edged orange turban and several finger rings, no forehead mark, weeps with happiness, arms out. In the far background, a small stone shrine of the goddess, its doorway dark, one lamp burning. Quietly eerie: the crowd is warm, the three are not.",
+      "ambience": "temple",
+      "music": "none",
+      "accent": "none",
+      "transition": "swell",
+      "moves": [
+        {
+          "how": "layer",
+          "what": "Kamalakara's hand drawing back",
+          "change": "his hand and forearm"
+        }
+      ],
+      "characters": [
+        "anangamanjari",
+        "kamalakara",
+        "manivarman",
+        "arthadatta"
+      ],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "the goddess herself",
+        "smiles on the three who woke"
+      ]
+    },
+    {
+      "at": "मालतिका भीड़ को चीरकर",
+      "id": "the-hollow-embrace",
+      "mood": "day",
+      "alt": "ढोल और मिठाइयों के बीच अनंगमंजरी से लिपटकर पीछे हटती, उसके शांत चेहरे को ढूँढती मालतिका",
+      "prompt": "A merchant's courtyard in noisy celebration: drummers, great pans of sweets, laughing guests; the uncle in a brown coat, his white turban tied again, eats a sweet. In the foreground, still, Malatika: an adult young woman of about twenty-three, sturdy, with strong brows and a direct gaze, one thick black braid, a leaf-green sari with a white border covering her chest, shoulders and midriff, plain shell bangles, a tiny red tikli, has just stepped back from an embrace, her hands still on her friend's arms, searching her face with alarm. Anangamanjari: an adult young woman of about twenty-two, a merchant's daughter, a wide quiet mouth and thoughtful eyes, black hair in a loose low bun with a white jasmine string, a marigold-yellow sari with a narrow maroon border covering her chest, shoulders and midriff, small pearl earrings and thin gold bangles, a tiny red tikli, looks back at her with a courteous, pleasant, perfectly calm face, one hand hanging politely in the air where it was on Malatika's back. Nobody else notices.",
+      "ambience": "city",
+      "music": "playful",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "layer",
+          "what": "the drummers' hands beating",
+          "change": "the drummers' hands"
+        }
+      ],
+      "characters": [
+        "malatika",
+        "anangamanjari"
+      ],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "children"
+      ]
+    },
+    {
+      "at": "शाम को अनंगमंजरी ने",
+      "id": "open-boxes",
+      "mood": "dusk",
+      "alt": "फ़र्श पर खुली पड़ी सारी डिबियाँ; शांत बैठी अनंगमंजरी और बही का पन्ना पलटता मणिवर्मन",
+      "prompt": "The upstairs bedroom at dusk, the wooden window wide open on an orange sky, no one near it. The arched wall niche is empty. On the carpet a row of eight small painted boxes, all open: a shell comb, two pearls, empty perfume bottles. Anangamanjari: an adult young woman of about twenty-two, a merchant's daughter, a wide quiet mouth and thoughtful eyes, black hair in a loose low bun with a white jasmine string, a marigold-yellow sari with a narrow maroon border covering her chest, shoulders and midriff, small pearl earrings and thin gold bangles, a tiny red tikli, sits behind them, holding one pearl, calm and mildly interested. Manivarman: a merchant of about twenty-eight, slim, clean-shaven with a soft, tired, gentle face, a dusty slate-blue tunic to the knee, a white dhoti, a small neat cream turban, no forehead mark, sits near, no longer looking at her, turning a page of a long red cloth-bound account book. Lamp just lit. Peaceful, tidy and wrong.",
+      "ambience": "indoors",
+      "music": "none",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "layer",
+          "what": "the page of the account book turning",
+          "change": "his hand and the page"
+        },
+        {
+          "how": "code",
+          "what": "evening light fading in the window"
+        }
+      ],
+      "characters": [
+        "anangamanjari",
+        "manivarman"
+      ],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "\"तो राजा,\" बेताल ने कान",
+      "use": "riddle"
+    },
+    {
+      "at": "राजा ने अगला क़दम धीरे",
+      "use": "verdict"
+    },
+    {
+      "at": "बेताल इतनी ज़ोर से हँसा",
+      "use": "betal-argues"
+    },
+    {
+      "at": "कंधा हल्का हो गया।",
+      "use": "flight"
+    },
+    {
+      "at": "विक्रम वहीं खड़ा रहा।",
+      "id": "warm-ash",
+      "mood": "night",
+      "alt": "बुझी चिता की सफ़ेद राख के ऊपर हथेली फैलाए अकेले खड़े राजा विक्रम",
+      "prompt": "Close and quiet on an almost black night in the cremation ground: King Vikram, in his night clothes, alone, his shoulder empty, bends over a burnt-out pyre, a low mound covered by a smooth sheet of white ash, no flame and no smoke. He holds one open palm just above the ash without touching it; from a thin crack deep in the ash a faint dull red glow lights his palm and the underside of his thoughtful face. Far behind, small and pale, the twisted shinshapa tree with Betal hanging upside down by his bent knees from its long bare branch. Nothing is around Betal's neck. One tiny pyre far off is the only other light. No moon.",
+      "ambience": "night",
+      "music": "night-drone",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the red glow under the ash slowly breathing"
+        }
+      ],
+      "characters": [
+        "vikram",
+        "betal"
+      ],
+      "places": [
+        "cremation-ground"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "a cut rope on the branch",
+        "bones or a body in the ash"
+      ]
+    }
+  ]
+}
