@@ -113,3 +113,10 @@ It was not her fault. It was her grief.
 
 1. The painted husband who looks back, and her one question about it, are ours and carry the verdict. Are you happy with an invention doing that much work?
 2. Betal ends the argument with "और आया कभी?" and Vikram has no answer. Rupavati is never shown learning the truth.
+
+## Source check (2026-12-25)
+
+Read through a page-reading tool, not line by line, in Emeneau 1934 ([scan text](https://archive.org/stream/in.ernet.dli.2015.280386/2015.280386.Jambhaladattas-Version_djvu.txt)), story 21. The contest, the hidden corner, the four lives, the cloth, the secret report to the king and the reward all agree. It never says she learns the truth. Ours, as already listed:
+
+- **Looking back:** the source does not say Pratāpasena looked back, that she saw only his back, or that she asked Kanakadatta anything. These carry our verdict (approved, D-119).
+- **Verdict:** the source says that through union with other men she forgot her husband. Ours replaces this on purpose (D-091 option B).
