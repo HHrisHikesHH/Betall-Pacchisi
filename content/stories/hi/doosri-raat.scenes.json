@@ -1,0 +1,530 @@
+{
+  "scenes": [
+    {
+      "at": "इस बार मुर्दा",
+      "id": "back-turned",
+      "mood": "night",
+      "alt": "शीशम की डाल से पीठ फेरकर लटका मुर्दा, नीचे खड़े उसे देखते राजा विक्रम",
+      "prompt": "The twisted shinshapa tree in the cremation ground on an almost black night. From its one long bare branch Betal hangs upside down by his bent knees, seen entirely from behind: a gaunt ash grey-blue back with ribs showing and dark streaks of smoke, long matted hair and slack arms hanging down, a plain frayed off-white opaque cloth from waist to ankles; his face is turned away and cannot be seen. Below on the left King Vikram, a strong man of about forty with a black moustache and first grey at the temples, in a deep indigo tunic, plain turban and sword, stands looking up at that back, wary. Nothing is around Betal's neck. Small pyres far off, low and to the right, are the only light, in thin hard orange edges. No moon.",
+      "ambience": "night",
+      "music": "night-drone",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "far pyres flickering"
+        }
+      ],
+      "characters": [
+        "vikram",
+        "betal"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "a cut rope on the branch",
+        "Betal's face visible"
+      ]
+    },
+    {
+      "at": "दक्षिण में एक नगर",
+      "id": "caravan-city",
+      "mood": "day",
+      "alt": "पुष्करावती के फाटक से भीतर आती ऊँटों की लंबी क़तार",
+      "prompt": "Bright morning in Pushkaravati, a prosperous southern trading town with warm ochre walls, carved wooden balconies and a tall gate. An endless line of laden camels winds in through the gate and curls away over the plain behind until it is lost in the haze. In the foreground on a shaded veranda sit four adult brothers. Ratnadatta: a handsome adult man of about forty with long oiled curls and a thin moustache, a showy rose-pink silk tunic, white dhoti, pearl earrings and a green shawl, tuning a lute. Manidatta: a broad adult man in his late thirties with huge upturned moustaches, a dark red padded tunic, leather belt, white dhoti and a grey turban, polishing a sword. Kumaradatta: a thin stooping adult man of about thirty with a pointed beard, ink-stained fingers, a pale green tunic, white dhoti and a palm-leaf book under one arm, lecturing a servant who holds an empty salt bowl. Kanakadatta: an adult man of about twenty-five, slight build, a clean-shaven narrow face with watchful eyes and a small quick mouth, neat short black hair, wearing a merchant's long mustard-yellow tunic, white dhoti and small rust-red turban, sits a little apart, not doing anything, quietly watching the other three.",
+      "ambience": "city",
+      "music": "court-strings",
+      "accent": "none",
+      "transition": "page",
+      "moves": [
+        {
+          "how": "code",
+          "what": "dust drifting around the camels"
+        }
+      ],
+      "characters": [
+        "ratnadatta",
+        "manidatta",
+        "kumaradatta",
+        "kanakadatta"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "भाई रत्नों की डिबिया",
+      "id": "three-jewels",
+      "mood": "day",
+      "alt": "खुली डिबिया में तीन रत्न देखते राजा विक्रमबाहु, सामने चारों भाई",
+      "prompt": "A sunny audience hall with painted pillars. King Vikramabahu: a stout, cheerful king of about sixty with a trimmed grey beard, a plum-coloured robe with gold edging and a small gold crown, sits on a low throne with a small open box on his palm; three large jewels, one red, one green, one blue-white, throw coloured light on his delighted face. Before him stand four adult brothers. Ratnadatta: a handsome adult man of about forty with long oiled curls and a thin moustache, a showy rose-pink silk tunic, white dhoti, pearl earrings and a green shawl. Manidatta: a broad adult man in his late thirties with huge upturned moustaches, a dark red padded tunic, leather belt, white dhoti and a grey turban. Kumaradatta: a thin stooping adult man of about thirty with a pointed beard, ink-stained fingers, a pale green tunic, white dhoti and a palm-leaf book under one arm. Kanakadatta: an adult man of about twenty-five, slight build, a clean-shaven narrow face with watchful eyes and a small quick mouth, neat short black hair, wearing a merchant's long mustard-yellow tunic, white dhoti and small rust-red turban. The three elder brothers look at the jewels; Kanakadatta looks at the king's face.",
+      "ambience": "court",
+      "music": "court-strings",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "coloured glints from the jewels"
+        }
+      ],
+      "characters": [
+        "vikramabahu",
+        "ratnadatta",
+        "manidatta",
+        "kumaradatta",
+        "kanakadatta"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "रूपवती गणिका थी।",
+      "id": "closing-door",
+      "mood": "day",
+      "alt": "सुबह अपने घर का किवाड़ बंद करती रूपवती, गली में जाता एक मेहमान",
+      "prompt": "Early morning in a clean lane of Kusumapura. At the carved door of a handsome two-storey house stands Rupavati: an adult woman of about thirty with a long calm face, large steady dark eyes and black hair in a low knot with white jasmine, wearing a deep peacock-blue sari with a narrow silver border that covers her fully and opaquely, a grey-blue shawl over her shoulders, small silver earrings and plain silver bangles, no forehead mark; composed and dignified, she is already drawing the heavy wooden door shut, her eyes lowered to the latch. Down the lane, small and far off, a well-dressed man is walking away, his back to us, not yet at the corner. She is not looking at him.",
+      "ambience": "city",
+      "music": "none",
+      "accent": "none",
+      "transition": "whoosh-slow",
+      "moves": [
+        {
+          "how": "layer",
+          "what": "the door slowly closing",
+          "change": "the door leaf and her hand"
+        }
+      ],
+      "characters": [
+        "rupavati"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "anything sensual",
+        "bedroom"
+      ]
+    },
+    {
+      "at": "सबसे पहले गाने वाला",
+      "id": "song-of-the-river-birds",
+      "mood": "night",
+      "alt": "दीयों की रोशनी में गाता रत्नदत्त, सामने बैठी रोती हुई रूपवती",
+      "prompt": "A lamplit reception room with painted walls and trays of gifts by the door. Ratnadatta: a handsome adult man of about forty with long oiled curls and a thin moustache, a showy rose-pink silk tunic, white dhoti, pearl earrings and a green shawl, sits singing with a lute, one arm thrown out, eyes closed, very pleased with himself. Across the room, seated upright on a separate low seat, Rupavati: an adult woman of about thirty with a long calm face, large steady dark eyes and black hair in a low knot with white jasmine, wearing a deep peacock-blue sari with a narrow silver border that covers her fully and opaquely, a grey-blue shawl over her shoulders, small silver earrings and plain silver bangles, no forehead mark; tears run down her still face, and she is looking not at him but past him, at something far away that is not in the room. Everyone fully clothed, seated far apart.",
+      "ambience": "indoors",
+      "music": "grief-string",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "lamp flames flickering"
+        }
+      ],
+      "characters": [
+        "ratnadatta",
+        "rupavati"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "touching",
+        "anything sensual",
+        "bedroom"
+      ]
+    },
+    {
+      "at": "तलवार वाला मणिदत्त",
+      "id": "sword-and-pitcher",
+      "mood": "night",
+      "alt": "जोश में तलवार घुमाकर लड़ाई सुनाता मणिदत्त, टूटती सुराही, शांत बैठी रूपवती",
+      "prompt": "Comic scene in a lamplit reception room. Manidatta: a broad adult man in his late thirties with huge upturned moustaches, a dark red padded tunic, leather belt, white dhoti and a grey turban, acts out a battle at full stretch, one leg on a stool, sword swept wide; behind him a tall clay pitcher, just clipped by the blade, breaks in two with water spilling out. He has not noticed. Seated calmly at a safe distance, Rupavati: an adult woman of about thirty with a long calm face, large steady dark eyes and black hair in a low knot with white jasmine, wearing a deep peacock-blue sari with a narrow silver border that covers her fully and opaquely, a grey-blue shawl over her shoulders, small silver earrings and plain silver bangles, no forehead mark, watches with one eyebrow raised.",
+      "ambience": "indoors",
+      "music": "playful",
+      "accent": "none",
+      "transition": "tabla",
+      "moves": [
+        {
+          "how": "layer",
+          "what": "the pitcher splitting",
+          "change": "the two halves of the pitcher and the water"
+        }
+      ],
+      "characters": [
+        "manidatta",
+        "rupavati"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "touching",
+        "blood",
+        "bedroom"
+      ]
+    },
+    {
+      "at": "अब बचा कनकदत्त।",
+      "id": "fourth-brother",
+      "mood": "day",
+      "alt": "कुसुमपुर के बाज़ार में दासी से बात करता कनकदत्त, दूर झील के किनारे मंदिर",
+      "prompt": "A busy vegetable market in Kusumapura by day. Kanakadatta: an adult man of about twenty-five, slight build, a clean-shaven narrow face with watchful eyes and a small quick mouth, neat short black hair, wearing a merchant's long mustard-yellow tunic, plain and undecorated, white dhoti and small rust-red turban, walks beside a maidservant, a cheerful grown woman in a fully covering green sari with a vegetable basket on her hip, smiling and listening closely as she chatters. She points with her chin toward the edge of the town, where a small plain stone temple stands above a wide shining lake. One servant waits behind him with a small bundle.",
+      "ambience": "city",
+      "music": "playful",
+      "accent": "none",
+      "transition": "page",
+      "characters": [
+        "kanakadatta"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "छह महीने उसने सेवा",
+      "id": "dawn-fire",
+      "mood": "day",
+      "alt": "जाड़े की भोर में बूढ़ी तपस्विनी के लिए आग जलाता कनकदत्त",
+      "prompt": "Cold blue winter dawn in the swept courtyard of a small stone temple at the edge of the town. Kanakadatta: an adult man of about twenty-five, slight build, a clean-shaven narrow face with watchful eyes and a small quick mouth, neat short black hair, in a plain undyed brown cotton tunic and dhoti, no turban, crouches blowing on a newly lit fire, its glow on his face. In the doorway of a small hut, just woken, stands Punyasharira: an old woman ascetic, thin and upright, a deeply lined kind face, white hair in a loose topknot, a plain faded earth-brown cloth wrapped over her shoulders and covering her fully, bare feet, no sect mark, beads or ornament; she holds her thin hands out to the warmth and smiles at him with real affection. His own eyes are on the lane beyond the gate. Mist over a lake far behind.",
+      "ambience": "temple",
+      "music": "bansuri",
+      "accent": "none",
+      "transition": "bell",
+      "moves": [
+        {
+          "how": "code",
+          "what": "fire flickering and mist drifting"
+        }
+      ],
+      "characters": [
+        "kanakadatta",
+        "punyasharira"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "idols with forehead marks"
+      ]
+    },
+    {
+      "at": "दोपहर में रूपवती",
+      "id": "behind-the-jars",
+      "mood": "day",
+      "alt": "कोठरी में गुरु के सामने बैठी रूपवती; अनाज के मटकों के पीछे छिपा कनकदत्त",
+      "prompt": "The dim inside of a small mud-walled hut at noon, one shaft of light from the door. In the light, seated on a mat facing each other: Punyasharira: an old woman ascetic, thin and upright, a deeply lined kind face, white hair in a loose topknot, a plain faded earth-brown cloth wrapped over her shoulders and covering her fully, bare feet, no sect mark, beads or ornament, and Rupavati: an adult woman of about thirty with a long calm face, large steady dark eyes and black hair in a low knot with white jasmine, wearing a deep peacock-blue sari with a narrow silver border that covers her fully and opaquely, a grey-blue shawl over her shoulders, small silver earrings and plain silver bangles, no forehead mark, who leans forward, about to speak. In the dark corner behind a row of tall round grain jars crouches Kanakadatta: an adult man of about twenty-five, slight build, a clean-shaven narrow face with watchful eyes and a small quick mouth, neat short black hair, in a plain undyed brown cotton tunic and dhoti, no turban; only a slice of his face and one eye show between two jars. The old teacher's face is turned carefully away from that corner.",
+      "ambience": "indoors",
+      "music": "none",
+      "accent": "none",
+      "transition": "drop",
+      "moves": [
+        {
+          "how": "code",
+          "what": "dust drifting in the shaft of light"
+        }
+      ],
+      "characters": [
+        "punyasharira",
+        "rupavati",
+        "kanakadatta"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "\"मेरा ब्याह राजकुमार",
+      "id": "the-first-back",
+      "mood": "day",
+      "alt": "धूल भरे मैदान में घोड़े पर दूर भागता राजकुमार, पीछे हाथ बढ़ाए उसे पुकारती पत्नी",
+      "prompt": "A former life, in slightly faded earthy colours. A battlefield covered in thick golden dust, broken standards, a stalled chariot. On the chariot stands a young adult noblewoman, seen from behind her shoulder, in a cream sari with a red border that covers her fully, one arm stretched out, calling. Far off, shrinking into the dust, Prince Pratapasena: a young adult prince in a white tunic, a scarlet cloak and a gold helmet, gallops away on a white horse: we see only his back and the scarlet cloak. His face is not visible.",
+      "ambience": "forest",
+      "music": "grief-string",
+      "accent": "none",
+      "transition": "whoosh-low",
+      "moves": [
+        {
+          "how": "code",
+          "what": "dust rolling across the field"
+        }
+      ],
+      "characters": [
+        "pratapasena"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "blood",
+        "dead bodies",
+        "the prince's face"
+      ]
+    },
+    {
+      "at": "\"हथिनी थी मैं।",
+      "id": "elephants-at-the-river",
+      "mood": "forest",
+      "alt": "सूखी नदी की रेत खोदकर हथिनी को पहले पानी पीने देता हाथी",
+      "prompt": "A former life. A wide dry river bed in summer at the edge of a sal forest, low gold light. A big tusker has dug a hole in the sand with his foot and trunk; clear water has welled up in it. He stands back, trunk curled, while a smaller cow elephant drinks first. Their heads almost touch. Tender, quiet. Far back among the trees, barely visible, small figures of elephant catchers with nets.",
+      "ambience": "forest",
+      "music": "bansuri",
+      "accent": "none",
+      "transition": "whoosh-slow",
+      "moves": [
+        {
+          "how": "layer",
+          "what": "the tusker's ear and trunk moving",
+          "change": "his ear and trunk"
+        }
+      ],
+      "characters": [],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "chains",
+        "howdah",
+        "riders"
+      ]
+    },
+    {
+      "at": "\"खूँटे से बँधी",
+      "id": "deer-and-fire",
+      "mood": "fire",
+      "alt": "जंगल की आग में दूर भागता हिरन, धुएँ के बीच रुकी हिरनी, ऊपर उड़ती चकवी",
+      "prompt": "A former life. A forest on fire at dusk, walls of orange flame between black trunks. In the foreground a doe, a graceful spotted deer without antlers, stands ringed by smoke, head raised. Far ahead through a gap in the flames an antlered spotted stag leaps away, seen only from behind, the white spots on his back blurring into the smoke. Above the doe, through the smoke, flies one ruddy orange-brown shelduck. Sorrowful, not gruesome.",
+      "ambience": "pyre",
+      "music": "grief-string",
+      "accent": "none",
+      "transition": "riser",
+      "moves": [
+        {
+          "how": "code",
+          "what": "flames and sparks rising"
+        }
+      ],
+      "characters": [],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "burnt animals",
+        "injury"
+      ]
+    },
+    {
+      "at": "\"चकवी बनकर मैं",
+      "id": "two-shores",
+      "mood": "night",
+      "alt": "रात की झील के दो किनारों पर एक-दूसरे को पुकारते चकवा और चकवी",
+      "prompt": "A former life. A wide still lake under a clear starry night, low hills, a small stone temple with steps on the far bank. On the near shore among reeds stands one ruddy orange-brown shelduck, neck stretched, calling; on the opposite shore, tiny across the dark water, another shelduck calls back. Between them a long empty path of starlight on the water. In the reeds near the first bird, almost unseen, the edge of a hunter's net.",
+      "ambience": "river",
+      "music": "grief-string",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "ripples of starlight on the water"
+        }
+      ],
+      "characters": [],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "people"
+      ]
+    },
+    {
+      "at": "पुण्यशरीरा ने उसे समझाया",
+      "id": "head-in-her-lap",
+      "mood": "day",
+      "alt": "गुरु की गोद में सिर रखे रूपवती; मटकों के पीछे आँखें खोले बैठा कनकदत्त",
+      "prompt": "The dim inside of a small mud-walled hut, late afternoon light. Punyasharira: an old woman ascetic, thin and upright, a deeply lined kind face, white hair in a loose topknot, a plain faded earth-brown cloth wrapped over her shoulders and covering her fully, bare feet, no sect mark, beads or ornament, sits on a mat with one hand resting on the hair of Rupavati: an adult woman of about thirty with a long calm face, large steady dark eyes and black hair in a low knot with white jasmine, wearing a deep peacock-blue sari with a narrow silver border that covers her fully and opaquely, a grey-blue shawl over her shoulders, small silver earrings and plain silver bangles, no forehead mark, who has laid her head in her teacher's lap, eyes closed. In the foreground dark, behind tall round grain jars, close to us, sits Kanakadatta: an adult man of about twenty-five, slight build, a clean-shaven narrow face with watchful eyes and a small quick mouth, neat short black hair, in a plain undyed brown cotton tunic and dhoti, no turban, knees drawn up, eyes wide open, lips moving slightly as he learns the words by heart.",
+      "ambience": "indoors",
+      "music": "none",
+      "accent": "child-silence",
+      "characters": [
+        "punyasharira",
+        "rupavati",
+        "kanakadatta"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "बँटवारे का जो धन",
+      "id": "the-weeping-stranger",
+      "mood": "night",
+      "alt": "गणिकाओं के बीच बैठकर आँसू बहाता, चित्रों वाला कपड़ा दिखाता कनकदत्त",
+      "prompt": "A lamplit reception room in another house in Kusumapura. Kanakadatta: an adult man of about twenty-five, slight build, a clean-shaven narrow face with watchful eyes and a small quick mouth, neat short black hair, now playing the mad lover: hair loose and dusty, eyes reddened, a faded maroon shawl over a long grey tunic and dhoti, sits on the floor apart, one hand over his eyes, weeping, the other hand holding out one end of a long painted cloth unrolled on the floor. Around him, at a little distance, five adult women of the house in bright, fully covering saris had come to laugh; now two wipe their eyes with their shawls and one leans over the cloth. Between his fingers one of his eyes is open and dry, watching them.",
+      "ambience": "indoors",
+      "music": "playful",
+      "accent": "none",
+      "transition": "page-flip",
+      "characters": [
+        "kanakadatta"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "touching",
+        "anything sensual",
+        "bedroom",
+        "writing or letters on the cloth"
+      ]
+    },
+    {
+      "at": "रूपवती ने कपड़ा",
+      "id": "the-painted-cloth",
+      "mood": "day",
+      "alt": "फ़र्श पर फैला चित्रों वाला कपड़ा; मुड़कर देखते छोटे-से चेहरे पर रूपवती की उँगली",
+      "prompt": "Looking down over the shoulder of Rupavati: an adult woman of about thirty with a long calm face, large steady dark eyes and black hair in a low knot with white jasmine, wearing a deep peacock-blue sari with a narrow silver border that covers her fully and opaquely, a grey-blue shawl over her shoulders, small silver earrings and plain silver bangles, no forehead mark, who kneels on a wooden floor over a long unrolled cotton cloth painted in flat folk style in red, black, yellow and indigo. Four painted panels: a rider in a scarlet cloak on a white horse fleeing a battlefield; a tusker leaving a cow elephant in a pit; a stag leaping away from a doe in flames; a shelduck flying up from a lake where another is netted. In every panel the fleeing figure has its head turned back, looking behind. Her fingertip hovers just beside the tiny turned-back face of the rider.",
+      "ambience": "indoors",
+      "music": "none",
+      "accent": "none",
+      "transition": "reveal",
+      "moves": [
+        {
+          "how": "layer",
+          "what": "her finger moving toward the painted face",
+          "change": "her hand"
+        }
+      ],
+      "characters": [
+        "rupavati"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "writing or letters on the cloth"
+      ]
+    },
+    {
+      "at": "वह उसे बुलवा सकती",
+      "id": "one-question",
+      "mood": "day",
+      "alt": "भरे बाज़ार में नंगे पाँव खड़ी रूपवती, सामने मिठाई की दुकान के आगे कनकदत्त",
+      "prompt": "A crowded bazaar at noon that has fallen still. In a cleared space before a sweet-seller's stall stand two people an arm's length apart. Rupavati: an adult woman of about thirty with a long calm face, large steady dark eyes and black hair in a low knot with white jasmine, wearing a deep peacock-blue sari with a narrow silver border that covers her fully and opaquely, a grey-blue shawl over her shoulders, small silver earrings and plain silver bangles, no forehead mark; barefoot, she searches his face with grave, steady eyes. Facing her, Kanakadatta: an adult man of about twenty-five, slight build, a clean-shaven narrow face with watchful eyes and a small quick mouth, neat short black hair, now playing the mad lover: hair loose and dusty, eyes reddened, a faded maroon shawl over a long grey tunic and dhoti; his lips are just parted, he has not answered yet. Shopkeepers and passers-by, all adults, stare; the sweet-seller's scales hang forgotten in his hand.",
+      "ambience": "city",
+      "music": "none",
+      "accent": "none",
+      "transition": "impact",
+      "characters": [
+        "rupavati",
+        "kanakadatta"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "embracing",
+        "kissing"
+      ]
+    },
+    {
+      "at": "कनकदत्त राजा से अकेले",
+      "id": "behind-closed-doors",
+      "mood": "day",
+      "alt": "बंद किवाड़ों के पीछे राजा विक्रमबाहु को सब बताता कनकदत्त, बीच में रत्नों की डिबिया",
+      "prompt": "A private royal chamber with its tall carved doors shut and bolted, lattice light on the floor. King Vikramabahu: a stout, cheerful king of about sixty with a trimmed grey beard, a plum-coloured robe with gold edging and a small gold crown, sits forward, one hand still on his knee from laughing, but the laugh is fading from his face. Before him stands Kanakadatta: an adult man of about twenty-five, slight build, a clean-shaven narrow face with watchful eyes and a small quick mouth, neat short black hair, wearing a merchant's long mustard-yellow tunic, white dhoti and small rust-red turban, eyes lowered. On a low table between them a small open box with three jewels, red, green and blue-white. No one else is present.",
+      "ambience": "court",
+      "music": "court-strings",
+      "accent": "none",
+      "transition": "whoosh-slow",
+      "characters": [
+        "vikramabahu",
+        "kanakadatta"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "any third person"
+      ]
+    },
+    {
+      "at": "और हर सुबह",
+      "id": "turning-at-the-corner",
+      "mood": "day",
+      "alt": "मोड़ की दीवार की ओट में माथे का पसीना पोंछता कनकदत्त; दूर दरवाज़े पर खड़ी रूपवती",
+      "prompt": "A long quiet lane in Pushkaravati in early morning light, ochre walls. In the foreground at the corner Kanakadatta: an adult man of about twenty-five, slight build, a clean-shaven narrow face with watchful eyes and a small quick mouth, neat short black hair, now in a minister's cream robe with a dark green sash and a white turban, is pressed close behind the corner wall, out of sight of the lane, out of breath from running, wiping sweat from his forehead with the end of his sash; his eyes are fixed on nothing. Beyond the edge of the wall, far down the lane, in the open doorway of a house, stands Rupavati: an adult woman of about thirty with a long calm face, large steady dark eyes and black hair in a low knot with white jasmine, wearing a deep peacock-blue sari with a narrow silver border that covers her fully and opaquely, a grey-blue shawl over her shoulders, small silver earrings and plain silver bangles, no forehead mark, small and still, looking toward the corner; she cannot see him.",
+      "ambience": "city",
+      "music": "none",
+      "accent": "none",
+      "transition": "chimes",
+      "characters": [
+        "kanakadatta",
+        "rupavati"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "smiling"
+      ]
+    },
+    {
+      "at": "\"अब बताओ, राजा,\"",
+      "use": "riddle"
+    },
+    {
+      "at": "विक्रम ने अपनी छाती",
+      "use": "verdict"
+    },
+    {
+      "at": "\"वाह!\" बेताल ने",
+      "use": "betal-argues"
+    },
+    {
+      "at": "\"उसने जो किया",
+      "use": "night-walk"
+    },
+    {
+      "at": "बोझ कंधे से ऐसे",
+      "use": "flight"
+    },
+    {
+      "at": "हँसी शीशम तक",
+      "id": "face-or-back",
+      "mood": "night",
+      "alt": "पलटकर दूर बरगद की ओर देखते विक्रम; लाल आग के आगे खड़ी एक काली आकृति",
+      "prompt": "King Vikram, a strong man of about forty with a black moustache and first grey at the temples, in a deep indigo tunic, plain turban and sword, alone, his shoulder empty, stands large at the left edge, turned to look back over his shoulder across the wide black cremation ground. Very far away, tiny, under the hanging roots of an immense banyan, glows one red fire, and in front of it stands a single upright human figure, a pure black silhouette with no features, so that it cannot be told whether it faces us or away. One small pyre low beside the king gives a hard orange edge to his face. The night is truly frightening and almost black. No moon.",
+      "ambience": "night",
+      "music": "night-drone",
+      "accent": "none",
+      "transition": "drop",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the far red fire pulsing behind the figure"
+        }
+      ],
+      "characters": [
+        "vikram"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "any face or detail on the distant figure",
+        "Betal"
+      ]
+    }
+  ]
+}
