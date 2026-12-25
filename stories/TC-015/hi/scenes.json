@@ -1,0 +1,313 @@
+{
+  "scenes": [
+    {
+      "at": "विक्रम ने कंधा नहीं",
+      "use": "night-walk"
+    },
+    {
+      "at": "\"नेपाल देश में",
+      "id": "spring-festival",
+      "mood": "day",
+      "alt": "बसंत के मेले में आम के बौर तोड़ती राजकुमारी शशिप्रभा, और भीड़ में ठिठका मनःस्वामी",
+      "prompt": "A spring festival in a mango orchard outside a hill city with carved wooden temple roofs: mango trees in pale gold blossom, swings hanging from branches, drummers, a crowd in festive colours. In the middle ground Princess Shashiprabha (an adult young woman of about twenty, wheat complexion, long black hair, a deep saffron silk sari with a gold border covering her fully, pearl earrings, a small gold hair ornament, a tiny red tikli) stands on tiptoe reaching for a low branch of mango blossom, her friends around her. In the foreground, half turned to us in the crowd, Manahsvami (a slender young man of about twenty-two, clean-shaven, dark wavy hair tied at the nape, a plain white dhoti and a pale indigo shawl wrapped over both shoulders and chest, no thread and no forehead mark) has stopped still, looking at her; she has just glanced back at him. Warm soft morning light.",
+      "ambience": "city",
+      "music": "playful",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "mango blossom petals drifting in the air"
+        },
+        {
+          "how": "layer",
+          "what": "the swings swaying gently",
+          "change": "the swings"
+        }
+      ],
+      "characters": [],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
+        "any rope or cord around anyone's neck",
+        "nudity or bare torsos",
+        "garlands",
+        "the elephant"
+      ]
+    },
+    {
+      "at": "तभी चीख़ें उठीं।",
+      "id": "mad-elephant",
+      "mood": "day",
+      "alt": "साँकल तोड़कर दौड़ता मतवाला हाथी, और राजकुमारी को बाँहों में उठाकर दूर ले जाता मनःस्वामी",
+      "prompt": "The last attached image is the kept spring-festival painting: take from it only the orchard, the swings and the light; do not copy its pose or layout. A huge maddened elephant with a broken iron chain trailing from one foot charges through the orchard, trunk raised, dust flying; people scatter, empty swings swing wildly. In the foreground Manahsvami (a slender young man of about twenty-two, clean-shaven, dark wavy hair tied at the nape, a plain white dhoti and a pale indigo shawl wrapped over both shoulders and chest, no thread and no forehead mark) runs away from the elephant's path carrying Princess Shashiprabha (an adult young woman of about twenty, wheat complexion, long black hair, a deep saffron silk sari with a gold border covering her fully, pearl earrings, a small gold hair ornament, a tiny red tikli) in both arms, her arm around his shoulder, both fully clothed. Fast, tense, dramatic.",
+      "ambience": "city",
+      "music": "damru",
+      "accent": "none",
+      "transition": "impact",
+      "moves": [
+        {
+          "how": "code",
+          "what": "dust and petals blowing across the scene"
+        }
+      ],
+      "characters": [],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
+        "any rope or cord around anyone's neck",
+        "nudity or bare torsos",
+        "garlands",
+        "anyone trampled or hurt",
+        "blood"
+      ]
+    },
+    {
+      "at": "मनःस्वामी ने सब कह",
+      "id": "the-pills",
+      "mood": "neutral",
+      "alt": "छोटी डिबिया से गोली लेकर बूढ़ा बनता मूलदेव, पास खड़ा हैरान मनःस्वामी, पीछे शशी",
+      "prompt": "A cluttered room of a clever rogue: lamps, dice, masks and coloured cloths on pegs, a water pot by the wall. Muladeva (a lean, sharp-eyed man of about forty with an amused mouth and a trim black beard, a dark maroon knee-length coat, a small round brass box at his waist) is shown in mid-change, the left half of his figure still himself, the right half already the old-man disguise of Muladeva (a very old, stooped man with a long white beard, white hair in a small knot, a white dhoti and an off-white shawl over both shoulders and chest, leaning on a tall knotted wooden staff; no thread, no forehead mark), a tiny pill between his lips, the open brass box in his hand. Manahsvami (a slender young man of about twenty-two, clean-shaven, dark wavy hair tied at the nape, a plain white dhoti and a pale indigo shawl wrapped over both shoulders and chest, no thread and no forehead mark) stares in amazement. In the doorway, arms folded and grinning, stands Shashi (a handsome young man of about twenty-five, thin moustache, a cream silk coat with a green sash, a plain cream turban). Playful, magical, warm lamplight.",
+      "ambience": "indoors",
+      "music": "playful",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "a faint shimmer passing over the changing figure"
+        }
+      ],
+      "characters": [],
+      "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
+        "any rope or cord around anyone's neck",
+        "nudity or bare torsos",
+        "garlands"
+      ]
+    },
+    {
+      "at": "अगले दिन शिवपुर",
+      "id": "old-man-at-court",
+      "mood": "neutral",
+      "alt": "दरबार में लाठी टेके बूढ़ा, पीछे घूँघट वाली लड़की, और सिंहासन पर सहमा हुआ राजा",
+      "prompt": "A royal hall with carved wooden pillars and hanging brass lamps. On the throne King Yashaketu (a soft-faced, plump king of about fifty, grey moustache, rich blue-and-gold robes, a jewelled crown, no sect marks) sits back, uneasy, gripping the armrests. Before him the old-man disguise of Muladeva (a very old, stooped man with a long white beard, white hair in a small knot, a white dhoti and an off-white shawl over both shoulders and chest, leaning on a tall knotted wooden staff; no thread, no forehead mark) stands with one trembling hand raised in blessing, his eyes fixed on the king. A little behind the old man stands the disguised Manahsvami, who must read clearly and only as a young woman of about twenty (soft rounded face, large dark eyes, no beard or moustache or stubble, long black hair in a single braid to the waist, a rose-pink cotton sari with a narrow silver border covering her fully, its end over her head, glass bangles), her face half veiled by her sari end. Courtiers watch silently. The old man looks frail, the king looks afraid.",
+      "ambience": "court",
+      "music": "court-strings",
+      "accent": "none",
+      "characters": [],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
+        "any rope or cord around anyone's neck",
+        "nudity or bare torsos",
+        "garlands",
+        "a beard, moustache or stubble on the girl"
+      ]
+    },
+    {
+      "at": "सखी कुछ देर चुप",
+      "id": "the-reveal",
+      "mood": "night",
+      "alt": "दीये की काँपती लौ में सखी की जगह बैठा मनःस्वामी, और लाज और अचरज में पीछे हटती शशिप्रभा",
+      "prompt": "The princess's bedchamber at night, lit by one small clay lamp on the floor, its flame leaning. Princess Shashiprabha (an adult young woman of about twenty, wheat complexion, long black hair, a deep saffron silk sari with a gold border covering her fully, pearl earrings, a small gold hair ornament, a tiny red tikli) has drawn back on her bed in shock, one hand at her mouth, her cheeks flushed with shame and wonder. Sitting at the edge of the bed, fully clothed, is Manahsvami (a slender young man of about twenty-two, clean-shaven, dark wavy hair tied at the nape, a plain white dhoti and a pale indigo shawl wrapped over both shoulders and chest, no thread and no forehead mark), a tiny pill on his open palm held out between them. On the floor beside him lies the rose-pink sari folded neatly. Intimate, still, tender; both fully clothed.",
+      "ambience": "indoors",
+      "music": "bansuri",
+      "accent": "none",
+      "transition": "reveal",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the lamp flame trembling and the shadows breathing"
+        }
+      ],
+      "characters": [],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
+        "any rope or cord around anyone's neck",
+        "nudity or bare torsos",
+        "garlands",
+        "embracing",
+        "bare skin beyond face, hands and feet"
+      ]
+    },
+    {
+      "at": "ब्याह के शोर में",
+      "id": "groom-sees",
+      "mood": "fire",
+      "alt": "ब्याह की चहल-पहल में दुल्हन की सखियों के बीच खड़ी उस लड़की को एकटक देखता दूल्हा",
+      "prompt": "A wedding night in a palace courtyard lit by torches and many lamps, musicians, flower strings on pillars. On a low decorated seat sits the minister's son (a young man of about twenty-two in a pale gold wedding coat and a red-and-gold turban), but his head is turned away from the ritual: he stares across the courtyard at a group of the bride's companions, among them the disguised Manahsvami, who must read clearly and only as a young woman of about twenty (soft rounded face, large dark eyes, no beard or moustache or stubble, long black hair in a single braid to the waist, a rose-pink cotton sari with a narrow silver border covering her fully, its end over her head, glass bangles), quiet, eyes lowered. Beside the groom sits Mrigankavati (an adult young woman of about twenty, a red bridal sari with a gold border covering her fully, hennaed hands, gold bangles, a tiny red tikli), her veiled face turned toward him. Festive but with an uneasy note.",
+      "ambience": "court",
+      "music": "court-strings",
+      "accent": "none",
+      "characters": [],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
+        "any rope or cord around anyone's neck",
+        "nudity or bare torsos",
+        "garlands",
+        "a beard, moustache or stubble on the girl"
+      ]
+    },
+    {
+      "at": "सभा में हिसाब साफ़",
+      "id": "council-of-fear",
+      "mood": "neutral",
+      "alt": "मंत्री और सभासदों के बीच दो डरों में बँटा राजा यशःकेतु",
+      "prompt": "A council room by lamplight. King Yashaketu (a soft-faced, plump king of about fifty, grey moustache, rich blue-and-gold robes, a jewelled crown, no sect marks) sits hunched, chin on his fist, torn. Before him the minister Prajnasagara (a thin, grave man of about fifty-five, grey beard, white turban, dark green coat) stands with folded hands, grief on his face. Councillors lean in from both sides. On one side of the room, on a wall painting or by a window, the shadow of a stooped old man with a staff falls across the floor, though no one is there. Heavy, anxious.",
+      "ambience": "court",
+      "music": "night-drone",
+      "accent": "none",
+      "characters": [],
+      "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
+        "any rope or cord around anyone's neck",
+        "nudity or bare torsos",
+        "garlands"
+      ]
+    },
+    {
+      "at": "रातें लंबी थीं,",
+      "id": "tale-of-ila",
+      "mood": "night",
+      "alt": "दीये के पास कहानी सुनाती 'लड़की', और साँस रोककर सुनती मृगांकवती",
+      "prompt": "A small room in the minister's house at night, one lamp. the disguised Manahsvami, who must read clearly and only as a young woman of about twenty (soft rounded face, large dark eyes, no beard or moustache or stubble, long black hair in a single braid to the waist, a rose-pink cotton sari with a narrow silver border covering her fully, its end over her head, glass bangles) sits telling a story, hands shaping the air. Facing her, knees drawn up and wide-eyed, sits Mrigankavati (an adult young woman of about twenty, a plain red sari with a thin gold border covering her fully, hennaed hands, gold bangles, a tiny red tikli). Above them, faint as smoke from the lamp, a dreamlike vignette: a crowned king turning into a woman in a forest, and a shining young god (Budha) watching. Quiet, spellbound, slightly uneasy.",
+      "ambience": "indoors",
+      "music": "bansuri",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the smoke vignette slowly drifting and dissolving"
+        }
+      ],
+      "characters": [],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
+        "any rope or cord around anyone's neck",
+        "nudity or bare torsos",
+        "garlands",
+        "a beard, moustache or stubble on the girl",
+        "embracing"
+      ]
+    },
+    {
+      "at": "इस कहानी में आगे",
+      "id": "dark-road",
+      "mood": "night",
+      "alt": "अँधेरे में खोती एक सूनी सड़क, और उस पर गिरी एक काँच की चूड़ी",
+      "prompt": "A deserted road at the edge of a sleeping town in deep night, leading away into total darkness between dark trees. No one is on it. In the foreground on the dust lies a single broken red glass bangle. Far behind, one window of a large house still glows faintly. Lonely, sorrowful, very still.",
+      "ambience": "night",
+      "music": "grief-string",
+      "accent": "none",
+      "characters": [],
+      "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
+        "any rope or cord around anyone's neck",
+        "nudity or bare torsos",
+        "garlands",
+        "any person or figure"
+      ]
+    },
+    {
+      "at": "मूलदेव तक सारी",
+      "id": "false-son",
+      "mood": "neutral",
+      "alt": "दरबार में फिर आया बूढ़ा, साथ में सिर झुकाए उसका 'बेटा' शशी, और सिंहासन पर पसीने में राजा",
+      "prompt": "The last attached image is the kept old-man-at-court painting: take from it only the hall, the pillars and the throne; do not copy its pose or layout. the old-man disguise of Muladeva (a very old, stooped man with a long white beard, white hair in a small knot, a white dhoti and an off-white shawl over both shoulders and chest, leaning on a tall knotted wooden staff; no thread, no forehead mark) stands before the throne, staff raised, his face suddenly stern and accusing. Beside him Shashi (a handsome young man of about twenty-five, thin moustache, a cream silk coat with a green sash, a plain cream turban) keeps his head bowed, hiding the faint smile of someone who knows the game. On the throne King Yashaketu (a soft-faced, plump king of about fifty, grey moustache, rich blue-and-gold robes, a jewelled crown, no sect marks) shrinks back, sweat on his brow. the minister Prajnasagara (a thin, grave man of about fifty-five, grey beard, white turban, dark green coat) stands to the side, silent.",
+      "ambience": "court",
+      "music": "damru",
+      "accent": "none",
+      "characters": [],
+      "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
+        "any rope or cord around anyone's neck",
+        "nudity or bare torsos",
+        "garlands"
+      ]
+    },
+    {
+      "at": "डरा हुआ आदमी वही",
+      "id": "given-before-fire",
+      "mood": "fire",
+      "alt": "अग्नि के आगे बेटी का हाथ शशी के हाथ में रखता राजा, घूँघट में चुप बैठी शशिप्रभा",
+      "prompt": "A wedding before a sacred fire in the palace hall, priests chanting, the whole court watching. King Yashaketu (a soft-faced, plump king of about fifty, grey moustache, rich blue-and-gold robes, a jewelled crown, no sect marks) places his daughter's hand into the hand of Shashi (a handsome young man of about twenty-five, thin moustache, a cream silk coat with a green sash, a plain cream turban). Princess Shashiprabha (an adult young woman of about twenty, wheat complexion, long black hair, a deep saffron silk sari with a gold border covering her fully, pearl earrings, a small gold hair ornament, a tiny red tikli) sits beside the fire with her face veiled under the sari end, utterly still, smoke drifting across her. In the shadows at the back, the old-man disguise of Muladeva (a very old, stooped man with a long white beard, white hair in a small knot, a white dhoti and an off-white shawl over both shoulders and chest, leaning on a tall knotted wooden staff; no thread, no forehead mark) leans on his staff and watches. Solemn, smoky, heavy rather than joyful.",
+      "ambience": "temple",
+      "music": "night-drone",
+      "accent": "conch",
+      "transition": "swell",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the fire flickering and smoke curling across the scene"
+        }
+      ],
+      "characters": [],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
+        "any rope or cord around anyone's neck",
+        "nudity or bare torsos",
+        "garlands",
+        "smiling bride"
+      ]
+    },
+    {
+      "at": "ब्याह के बाद बूढ़ा",
+      "id": "the-dispute",
+      "mood": "dusk",
+      "alt": "मूलदेव के आँगन में आमने-सामने अड़े मनःस्वामी और शशी, बीच में चुप खड़ी शशिप्रभा",
+      "prompt": "The courtyard of a modest house at dusk. Manahsvami (a slender young man of about twenty-two, clean-shaven, dark wavy hair tied at the nape, a plain white dhoti and a pale indigo shawl wrapped over both shoulders and chest, no thread and no forehead mark) and Shashi (a handsome young man of about twenty-five, thin moustache, a cream silk coat with a green sash, a plain cream turban) face each other, both pointing and arguing, each claiming her. Between them, a step back, stands Princess Shashiprabha (an adult young woman of about twenty, wheat complexion, long black hair, a deep saffron silk sari with a gold border covering her fully, pearl earrings, a small gold hair ornament, a tiny red tikli), still in her wedding sari, her veil lifted, looking at neither, silent. To one side Muladeva (a lean, sharp-eyed man of about forty with an amused mouth and a trim black beard, a dark maroon knee-length coat, a small round brass box at his waist), now in his own form again, sits on the edge of the veranda holding the closed brass box, tired and at a loss. Tense, no touching, no weapons.",
+      "ambience": "city",
+      "music": "night-drone",
+      "accent": "none",
+      "characters": [],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "forehead marks other than a woman's tiny red tikli",
+        "any rope or cord around anyone's neck",
+        "nudity or bare torsos",
+        "garlands",
+        "weapons",
+        "anyone touching the princess"
+      ]
+    },
+    {
+      "at": "\"तो बताओ,\" बेताल",
+      "use": "riddle"
+    },
+    {
+      "at": "विक्रम ने राख पर",
+      "use": "verdict"
+    },
+    {
+      "at": "बेताल ठठाकर हँसा।",
+      "use": "betal-argues"
+    },
+    {
+      "at": "कंधा एकाएक हल्का",
+      "use": "flight"
+    },
+    {
+      "at": "शीशम की डाल से",
+      "use": "shinshapa-tree"
+    }
+  ]
+}
