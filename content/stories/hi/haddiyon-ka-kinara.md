@@ -3,7 +3,9 @@ order: 11
 slug: haddiyon-ka-kinara
 title: हड्डियों का किनारा
 summary: सब कुछ दे चुका एक राजकुमार समुद्र किनारे हड्डियों के सफ़ेद टीले देखकर ठिठक गया। उस दिन एक नाग की बारी थी, और उसकी बूढ़ी माँ उसके कंधों पर लाल कपड़ा ठीक कर रही थी।
-status: draft
+status: approved
+approved_on: 2026-12-25
+approved_commit: 5460ad5
 answer: राजा के पैर नहीं रुके।
 ---
 

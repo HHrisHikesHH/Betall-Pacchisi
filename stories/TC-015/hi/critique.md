@@ -115,3 +115,12 @@ Removed: "good at his studies" (8); spoiled-childhood motive (33); Viṣṇu-gra
    *Ours:* the "छल के रास्ते… छिपा रहा" clause and the "door" reply; Betal's two pokes ("neither"; "where did her yes go?") stay at full strength and Vikram's voice loses its force.
 2. **Her refusal moment (26–28) is invented:** she could call the guards, is angry, asks who he is, and says yes to the man, "not the scheme". This makes D-051 visible in the text.
 3. **Betal's new poke on Mṛgāṅkavatī** ("the 'first' man left the first woman and ran off with the second") is ours; it is the strongest point against Manaḥsvāmin and tilts the honest difficulty towards "neither".
+
+## Source check (2026-12-25)
+
+Read through a page-reading tool, not line by line, in Tawney's translation of KSS ([Vetāla 15](https://www.wisdomlib.org/hinduism/book/kathasaritsagara-the-ocean-of-story/d/doc143108.html)). No contradiction with the published text.
+
+- **Mṛgāṅkavatī:** settled. She is the daughter of Mṛgāṅkadatta, the king's brother-in-law, so Śaśiprabhā's cousin; "रिश्ते में बहन" is right.
+- **Six-month pilgrimage:** the condition is in the source. The "girl" says only that she is being given to someone other than the man she was meant for. "यह पाप धुल जाए" is our wording for the lie.
+- **After the flight** Mṛgāṅkavatī is not mentioned again, as our text says. Śaśiprabhā does not speak in the quarrel.
+- **Verdict:** same answer as KSS (Śaśin). KSS reasons that a secret marriage is like a theft; ours uses Ś's deceit reasoning on purpose (D-091). Ś itself was not re-read.
