@@ -1,0 +1,451 @@
+{
+  "scenes": [
+    {
+      "at": "इस बार विक्रम तेज़",
+      "id": "closing-hand",
+      "mood": "night",
+      "alt": "तेज़ चलता विक्रम अपनी ख़ाली खुली हथेली को देखता हुआ, कंधे पर हिचकोले खाता बेताल",
+      "prompt": "King Vikram, in his night clothes, strides fast to the right, Betal bouncing on his back and grinning beside his ear. The king holds his free hand out before him, half open, and frowns at the empty palm as if a fruit still lay in it. Low pyre light on the palm. Almost black night, no moon.",
+      "ambience": "night",
+      "music": "night-drone",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "sparks drifting past"
+        }
+      ],
+      "characters": [
+        "vikram",
+        "betal"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "कुंडिनपुर में एक",
+      "id": "cracked-sandals",
+      "mood": "day",
+      "alt": "बरामदे में रखी चटके चमड़े की जूतियाँ, पास बैठी दुबली अनंगसेना, दरवाज़े पर पहरेदार",
+      "prompt": "The veranda of a wealthy house in Kundinapura. On a low shelf a man's fine leather shoes, polished but cracked with age. Anangasena sits beside them, thin, cloth in her lap, looking at nothing. At the door behind her two spearmen: one very old, one a youth.",
+      "ambience": "indoors",
+      "music": "grief-string",
+      "accent": "none",
+      "transition": "page",
+      "moves": [
+        {
+          "how": "code",
+          "what": "light crossing the floor"
+        }
+      ],
+      "characters": [
+        "anangasena"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "साल में एक दिन,",
+      "id": "the-curtain-lifts",
+      "mood": "day",
+      "alt": "मेले में हवा से उड़ा पालकी का परदा; भीड़ में ठिठका शशिदेव, हाथ में टपकती जलेबी",
+      "prompt": "A crowded fair near a goddess's temple. A guarded litter passes, four spearmen before and four behind; wind has lifted its curtain and Anangasena's thin grave face shows for one moment. In the crowd Shashi stands frozen, a dripping golden jalebi forgotten in his hand, syrup running to his elbow.",
+      "ambience": "city",
+      "music": "playful",
+      "accent": "none",
+      "transition": "reveal",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the litter curtain fluttering"
+        }
+      ],
+      "characters": [
+        "anangasena",
+        "shashi"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "कामिकल्पलता कुटनी थी।",
+      "id": "the-matchmaker",
+      "mood": "night",
+      "alt": "हँसमुख मोटी कामिकल्पलता घुटना दबाती हुई, सामने मूलदेव और शशिदेव",
+      "prompt": "A lamplit room full of cushions and little boxes. Kamikalpalata, stout and merry, rubs one sore knee and cuts Shashi short with a raised finger. Shashi is mid-speech, hand on heart; Muladeva leans on a pillar, enjoying himself.",
+      "ambience": "indoors",
+      "music": "playful",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the lamp flame"
+        }
+      ],
+      "characters": [
+        "kamikalpalata",
+        "shashi",
+        "muladeva"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "anything sensual"
+      ]
+    },
+    {
+      "at": "किसकी भैंस खोई",
+      "id": "under-the-pipal",
+      "mood": "day",
+      "alt": "पीपल के नीचे आँखें मूँदे बैठी झूठी तपस्विनी, आगे औरतों की क़तार; पीछे कुएँ पर कान लगाए चेली",
+      "prompt": "Under a great pipal tree outside the town Kamikalpalata, disguised as a holy woman in plain undyed cloth, sits with half-closed eyes before a queue of awed townswomen with offerings. In the background at a well her quiet young woman helper fills a pot very slowly, listening to two gossiping women.",
+      "ambience": "forest",
+      "music": "playful",
+      "accent": "none",
+      "transition": "page",
+      "moves": [
+        {
+          "how": "code",
+          "what": "pipal leaves trembling"
+        }
+      ],
+      "characters": [
+        "kamikalpalata-ascetic"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "ash, beads, trident or any sign of a sect"
+      ]
+    },
+    {
+      "at": "\"तुम्हारे दामाद ने",
+      "id": "the-chosen-lie",
+      "mood": "day",
+      "alt": "तपस्विनी के आगे घुटनों पर गिरा पिता, सुन्न माँ, और चुपचाप सिर झुकाए अनंगसेना",
+      "prompt": "Under the pipal tree Kamikalpalata, as the holy woman, speaks with lowered, sorrowful eyes. The dignified father has sunk to his knees; the mother covers her mouth. Behind them Anangasena stands very still, head slightly bowed, not surprised.",
+      "ambience": "silence",
+      "music": "grief-string",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "one leaf falling"
+        }
+      ],
+      "characters": [
+        "kamikalpalata-ascetic",
+        "anangasena",
+        "anangasena-father",
+        "anangasena-mother"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "ash, beads, trident or any sign of a sect"
+      ]
+    },
+    {
+      "at": "कुंज पिता ने",
+      "id": "father-builds",
+      "mood": "day",
+      "alt": "बाँस और चमेली से कुंज बाँधता बूढ़ा पिता, पास से गुज़रती बेटी से नज़र चुराता हुआ",
+      "prompt": "A walled inner garden. The sixty-year-old father, sleeves rolled, ties bamboo and jasmine creepers into a small bower with his own unpractised hands. Anangasena passes with a water pot; he turns his face away from her.",
+      "ambience": "indoors",
+      "music": "none",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "jasmine stirring"
+        }
+      ],
+      "characters": [
+        "anangasena-father",
+        "anangasena"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "तो अगली शाम",
+      "id": "the-first-evening",
+      "mood": "night",
+      "alt": "फूलों के कुंज में एक दीये के आर-पार बैठे मंत्र जपती अनंगसेना और चादर उतारता शशिदेव",
+      "prompt": "Inside the jasmine bower at evening, one lamp on the ground. Anangasena sits upright on one side, fully wrapped in her odhni, lips moving in a whisper, eyes on the stranger. On the other side, a full arm's length and more away, Shashi has just let a big shawl fall back from his head, tongue-tied. Outside the leaves, the seated outline of Kamikalpalata.",
+      "ambience": "indoors",
+      "music": "bansuri",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the lamp flame"
+        }
+      ],
+      "characters": [
+        "anangasena",
+        "shashi"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "touching",
+        "bed",
+        "anything sensual"
+      ]
+    },
+    {
+      "at": "हर सुबह वह दीया",
+      "id": "is-it-his-chin",
+      "mood": "day",
+      "alt": "सुबह दीया उठाकर शशिदेव की ठुड्डी जाँचती अनंगसेना; गंभीर बना बैठा शशिदेव",
+      "prompt": "Comic and tender: early morning in the bower. Anangasena, healthier now, holds up a small lamp and studies Shashi's chin with great seriousness; he sits bolt upright, nose in the air, holding his breath like a man being painted. Kamikalpalata as the holy woman squints and measures with two fingers.",
+      "ambience": "indoors",
+      "music": "playful",
+      "accent": "none",
+      "transition": "chimes",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the lamp flame"
+        }
+      ],
+      "characters": [
+        "anangasena",
+        "shashi",
+        "kamikalpalata-ascetic"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "bed",
+        "anything sensual"
+      ]
+    },
+    {
+      "at": "अगले दिन अनंगसेना की",
+      "id": "at-the-kings-gate",
+      "mood": "day",
+      "alt": "राजा के फाटक पर पालकी रोककर अनंगसेना का आँचल पकड़े रोता हुआ मूलदेव",
+      "prompt": "A palace gate in full sun. Muladeva, disguised in Shashi's cream silk coat, green sash and turban, weeps loudly and clutches the edge of Anangasena's odhni through the open curtain of her litter; she shrinks back, startled. A hundred servants behind him, a crowd gathering, guards running.",
+      "ambience": "city",
+      "music": "damru",
+      "accent": "none",
+      "transition": "tabla",
+      "moves": [
+        {
+          "how": "code",
+          "what": "banners moving"
+        }
+      ],
+      "characters": [
+        "muladeva-as-shashi",
+        "anangasena"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "उसका हाथ तलवार पर",
+      "id": "one-breath",
+      "mood": "day",
+      "alt": "तलवार की मूठ पर राजा का हाथ; सामने मुँह खोले खड़ा मूलदेव",
+      "prompt": "Close and tense: King Shvetaketu, face red with anger, his hand closed on his half-drawn sword. Facing him, an arm's length away, Muladeva in Shashi's cream coat, letting go of the odhni, eyes just widening in a perfect show of astonishment. In the crowd behind, the real Shashi, half his face wrapped in a cloth, terrified.",
+      "ambience": "silence",
+      "music": "none",
+      "accent": "none",
+      "transition": "riser",
+      "moves": [
+        {
+          "how": "code",
+          "what": "a glint along the blade"
+        }
+      ],
+      "characters": [
+        "shvetaketu",
+        "muladeva-as-shashi",
+        "shashi"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "blood"
+      ]
+    },
+    {
+      "at": "भीतर अनंगसेना ने",
+      "id": "the-anklet",
+      "mood": "night",
+      "alt": "दीये की रोशनी में कफ़न में लिपटी देह के पैर में अपनी पायल पहनाती अनंगसेना",
+      "prompt": "A dark bedroom, one lamp. On a low cot lies a woman's body completely wrapped in a plain sheet, only one foot showing. Anangasena, now without any jewellery, kneels and fastens her own silver anklet on that foot, her face full of a question. Kamikalpalata holds the lamp and looks away.",
+      "ambience": "silence",
+      "music": "grief-string",
+      "accent": "child-silence",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the lamp low and unsteady"
+        }
+      ],
+      "characters": [
+        "anangasena",
+        "kamikalpalata-ascetic"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "the dead woman's face",
+        "any wound"
+      ]
+    },
+    {
+      "at": "सुबह राख में से",
+      "id": "the-ash",
+      "mood": "day",
+      "alt": "जले हुए कुंज के पास राख में बैठा पिता; हाथ में पायल लिए माँ",
+      "prompt": "Grey morning. The burnt house and the black stumps of the bamboo bower. The mother sits holding one blackened anklet against her chest. The father sits in the ash, hands open on his knees. King Shvetaketu, on foot and without his crown, stands behind them, head bowed. No body is seen.",
+      "ambience": "pyre",
+      "music": "grief-string",
+      "accent": "none",
+      "transition": "bell-2",
+      "moves": [
+        {
+          "how": "code",
+          "what": "thin smoke rising"
+        }
+      ],
+      "characters": [
+        "anangasena-father",
+        "anangasena-mother",
+        "shvetaketu"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "remains, bones or a body"
+      ]
+    },
+    {
+      "at": "कुछ महीने बाद राजा",
+      "id": "the-veil-lifts",
+      "mood": "day",
+      "alt": "दरबार में घूँघट उठाती औरत को देखकर सिंहासन से आधा उठा राजा",
+      "prompt": "King Shvetaketu has half risen from his throne, stunned. Before him Anangasena, in new clothes of a colour never seen on her, has just lifted her veil and keeps her eyes down. Muladeva, in Shashi's cream coat and green sash, stands beside her with joined hands and a face of perfect innocence. Courtiers freeze.",
+      "ambience": "court",
+      "music": "court-strings",
+      "accent": "none",
+      "transition": "reveal",
+      "moves": [
+        {
+          "how": "code",
+          "what": "curtains stirring in the hall"
+        }
+      ],
+      "characters": [
+        "shvetaketu",
+        "anangasena",
+        "muladeva-as-shashi"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "उसने एक कड़ा निकाला,",
+      "id": "the-tight-bangle",
+      "mood": "day",
+      "alt": "माँ के हाथों से कड़ा पहनता एक हाथ, जिसका अँगूठा अपने आप भीतर मुड़ा है",
+      "prompt": "Close on hands: an old mother's hands ease a tight gold bangle over a younger woman's hand, whose thumb is folded inward to let it pass. Above, just in the picture, the two faces, Anangasena and her mother, looking at each other, neither speaking. Behind, blurred, the father weeping.",
+      "ambience": "silence",
+      "music": "none",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "a slow glint on the bangle"
+        }
+      ],
+      "characters": [
+        "anangasena",
+        "anangasena-mother",
+        "anangasena-father"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "बेताल ने लंबी साँस",
+      "use": "riddle"
+    },
+    {
+      "at": "\"मूलदेव,\" विक्रम ने",
+      "use": "verdict"
+    },
+    {
+      "at": "\"बस? इतना ही?\"",
+      "use": "betal-argues"
+    },
+    {
+      "at": "\"चाल उसने सोची",
+      "use": "night-walk"
+    },
+    {
+      "at": "और वह चला गया,",
+      "use": "flight"
+    },
+    {
+      "at": "शीशम तक पहुँचते-पहुँचते",
+      "id": "the-pale-ring",
+      "mood": "night",
+      "alt": "विक्रम के हाथ में मुर्दे की कलाई, जिस पर बरसों पहने कड़े का हल्का निशान",
+      "prompt": "Under the shinshapa tree, very dark. King Vikram kneels by the dead body he has just taken down and holds its grey wrist towards the faint light of a far pyre: round the wrist runs a pale band where a bracelet was once worn for years. He studies the hand, not the face. Betal's eyes in the shadowed face are open, and for once he is not smiling. Nothing is around his neck.",
+      "ambience": "silence",
+      "music": "night-drone",
+      "accent": "none",
+      "transition": "drop",
+      "moves": [
+        {
+          "how": "code",
+          "what": "far pyre light trembling on the wrist"
+        }
+      ],
+      "characters": [
+        "vikram",
+        "betal"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    }
+  ]
+}

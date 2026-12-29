@@ -1,6 +1,6 @@
 # Betal Pachisi
 
-A Hindi-first web reading experience of the Vikram–Betal tales: the frame plus 19 tales in the first release (D-038), with 25 as the goal. English comes later (D-012). "Betall-Pacchisi" is only the repo name.
+A Hindi-first web reading experience of the Vikram–Betal tales: the frame plus 18 tales in the first release (D-038, D-117), with 25 as the goal. English comes later (D-012). "Betall-Pacchisi" is only the repo name.
 
 **The goal is published stories.** Every story PR changes `content/` (D-084). A PR that only changes process is allowed only when it unblocks writing.
 

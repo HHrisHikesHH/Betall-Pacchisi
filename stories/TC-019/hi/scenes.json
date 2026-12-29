@@ -1,0 +1,441 @@
+{
+  "scenes": [
+    {
+      "at": "आग के आगे खड़ी वह",
+      "id": "open-palm",
+      "mood": "night",
+      "alt": "राजा के कंधे पर बेताल, उसका खुला हाथ राजा की आँखों के आगे; दूर एक लाल आग",
+      "prompt": "Close, from the front: King Vikram, in his night clothes, walks with Betal slumped over his right shoulder. Betal lets one long arm hang down in front of the king's eyes, the palm open towards us, grey with ash, long fingers, dark nails. The king looks past the hand, wary. Very far behind them, tiny, one red fire under a black banyan. Almost black night; one low pyre gives thin hard orange edges to the hand and both faces. No moon.",
+      "ambience": "night",
+      "music": "night-drone",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "far red fire pulsing"
+        }
+      ],
+      "characters": [
+        "vikram",
+        "betal"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "any figure beside the far fire"
+      ]
+    },
+    {
+      "at": "समंदर के किनारे",
+      "id": "locks-and-ledgers",
+      "mood": "day",
+      "alt": "सेठ के घर में रिश्तेदार तिजोरी और भंडार पर ताले लगाते हुए, एक ओर खड़ी माँ-बेटी",
+      "prompt": "Inside a rich merchant's house in the port of Tamralipti; through an arch, ship masts and the sea. Four well-dressed adult male relatives are busy with iron padlocks and a long account book: one locks a strongbox, one locks the pantry door. At the edge, pushed out of the centre of their own house, stand Hiranyavati and Dhanavati in plain white and undyed mourning clothes, silent, watching.",
+      "ambience": "sea",
+      "music": "none",
+      "accent": "none",
+      "transition": "page",
+      "moves": [
+        {
+          "how": "code",
+          "what": "sea light moving on the wall"
+        }
+      ],
+      "characters": [
+        "hiranyavati",
+        "dhanavati"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "सेठ की विधवा",
+      "id": "out-of-the-gate",
+      "mood": "night",
+      "alt": "अँधेरे में नगर के फाटक से निकलती माँ और बेटी, हाथ में छोटी पोटली",
+      "prompt": "Deep night outside the city gate of Tamralipti. Hiranyavati, holding a small knotted bundle, leans on the shoulder of her daughter Dhanavati; the two feel their way into black country with one hand stretched out ahead. Behind them the gate is a faint lamplit shape. In the darkness ahead a tall upright wooden post can only just be guessed.",
+      "ambience": "night",
+      "music": "night-drone",
+      "accent": "none",
+      "transition": "whoosh-slow",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the gate lamp flickering"
+        }
+      ],
+      "characters": [
+        "hiranyavati",
+        "dhanavati"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "any visible body on the post"
+      ]
+    },
+    {
+      "at": "पहले सूली दिखी।",
+      "id": "thief-in-moonlight",
+      "mood": "night",
+      "alt": "चाँदनी में ऊँचे खंभे पर टँगा दुबला चोर, नीचे ठिठकी माँ-बेटी",
+      "prompt": "The moon has just risen at the horizon. Against a tall rough post a condemned thief is held upright, seen from the chest up only, gaunt, his right palm fixed to the wood by one thick iron nail, fingers curled round it; no wound and no blood shown. He looks down at Dhanavati, not with lust but like a man thinking hard. Hiranyavati and Dhanavati stand below, small, moonlit, holding each other. A big banyan to one side.",
+      "ambience": "night",
+      "music": "grief-string",
+      "accent": "none",
+      "transition": "reveal",
+      "moves": [
+        {
+          "how": "code",
+          "what": "moonlight slowly rising"
+        }
+      ],
+      "characters": [
+        "condemned-thief",
+        "hiranyavati",
+        "dhanavati"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "blood or gore",
+        "the lower body of the thief",
+        "any likeness to a crucifix: one arm only, no crossbeam"
+      ]
+    },
+    {
+      "at": "वह पास के गड्ढे से",
+      "id": "water-on-the-nail",
+      "mood": "night",
+      "alt": "कील वाली हथेली पर अंजुली से पानी गिराती माँ; पीछे चुप खड़ी बेटी",
+      "prompt": "Close on hands in moonlight: Hiranyavati pours water from her cupped hands onto the thief's right palm, where a thick iron nail stands; water circles the nail and runs down. Behind, a little out of the light, Dhanavati stands apart hugging the small bundle to her chest, looking straight at us; nobody is looking at her.",
+      "ambience": "silence",
+      "music": "none",
+      "accent": "child-silence",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the water glinting as it falls"
+        }
+      ],
+      "characters": [
+        "condemned-thief",
+        "hiranyavati",
+        "dhanavati"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "blood or gore"
+      ]
+    },
+    {
+      "at": "उसी नगर में एक गुरु",
+      "id": "from-the-roof",
+      "mood": "day",
+      "alt": "छत पर कपड़े सुखाती धनवती, नीचे गली से गुज़रता दुबला मनःस्वामी",
+      "prompt": "Late afternoon in Vakrolaka. On the flat roof of a two-storey house Dhanavati hangs up washing and looks down between two cloths. In the lane below the scholar Manahsvami walks by, thin and lovesick, pretending to be on urgent business; far down the lane a balcony with a flower garland.",
+      "ambience": "city",
+      "music": "playful",
+      "accent": "none",
+      "transition": "page",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the hanging cloths stirring"
+        }
+      ],
+      "characters": [
+        "dhanavati",
+        "manahsvami-scholar"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "चोर के सोने में से",
+      "id": "grass-ring",
+      "mood": "night",
+      "alt": "दीये के पास बैठे दो जन; लड़की हँसकर लड़के की उँगली की घास की अँगूठी दिखाती हुई",
+      "prompt": "A lamplit upper room, both seated on a mat an arm's length apart, fully dressed. Dhanavati, laughing, holds up the hand of the scholar Manahsvami to show him the ring of twisted sacred grass he has forgotten on his finger; he laughs too, embarrassed. On a low stool behind him a closed bag of coins.",
+      "ambience": "indoors",
+      "music": "bansuri",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the lamp flame trembling"
+        }
+      ],
+      "characters": [
+        "dhanavati",
+        "manahsvami-scholar"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "bed",
+        "anything sensual"
+      ]
+    },
+    {
+      "at": "बच्चा सुंदर था,",
+      "id": "closed-fist",
+      "mood": "day",
+      "alt": "पालने में लेटे बच्चे की मुट्ठी खोलती धनवती, पीछे सोच में डूबी माँ",
+      "prompt": "Morning light in the same house. Dhanavati bends over a carved cradle and gently opens her baby's closed fist with one finger. Behind her Hiranyavati stands at the door, one hand on its iron latch, worried.",
+      "ambience": "indoors",
+      "music": "bansuri",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "dust in the morning light"
+        }
+      ],
+      "characters": [
+        "dhanavati",
+        "hiranyavati"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "पालना वही उठाकर",
+      "id": "cradle-at-the-gate",
+      "mood": "night",
+      "alt": "भोर से पहले महल के फाटक पर रखा पालना; सामने दीवार की छाया में खड़ी धनवती",
+      "prompt": "Before dawn. At the great closed gate of a palace a small cradle stands alone on the stone step, a bag of gold at its head. Across the empty street, pressed into the shadow of a wall, Dhanavati stands watching, both arms empty. A first lamp is being lit behind the gate.",
+      "ambience": "silence",
+      "music": "grief-string",
+      "accent": "none",
+      "transition": "bell-2",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the lamp behind the gate growing"
+        }
+      ],
+      "characters": [
+        "dhanavati"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "राजा सूर्यप्रभ के पास",
+      "id": "barefoot-king",
+      "mood": "day",
+      "alt": "नंगे पैर फाटक पर बच्चे को गोद में उठाए बूढ़ा होता राजा",
+      "prompt": "First daylight at the palace gate. King Suryaprabha, barefoot, his shawl slipping, crown forgotten, lifts the baby out of the cradle himself, his face breaking open with joy. Behind him a servant picks up the bag of gold; guards stare at the king's bare feet.",
+      "ambience": "court",
+      "music": "court-strings",
+      "accent": "none",
+      "transition": "reveal",
+      "moves": [
+        {
+          "how": "code",
+          "what": "sunlight spreading over the step"
+        }
+      ],
+      "characters": [
+        "suryaprabha"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "राजा की उँगली में",
+      "id": "teething-ring",
+      "mood": "day",
+      "alt": "दरबार में राजा की मुहर वाली अँगूठी चबाता गोद का बच्चा, घबराए मंत्री",
+      "prompt": "King Suryaprabha on his throne with a laughing baby boy of about eight months, clothed, in his lap; the baby chews on the heavy gold signet ring on the king's finger. Three ministers with papers waiting to be sealed look horrified. The king has eyes only for the child.",
+      "ambience": "court",
+      "music": "playful",
+      "accent": "none",
+      "transition": "tabla",
+      "moves": [
+        {
+          "how": "code",
+          "what": "a glint on the gold ring"
+        }
+      ],
+      "characters": [
+        "suryaprabha"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "जिस दिन रथ निकला,",
+      "id": "last-to-turn-back",
+      "mood": "day",
+      "alt": "राज की सीमा पर दूर जाता रथ; लौटती भीड़ से अलग खड़ी एक औरत",
+      "prompt": "The border of the kingdom, a wide plain. A chariot grows small in golden dust. A crowd of townspeople walks back towards us, chatting. One woman has not turned: Dhanavati, now about forty-five, hair white at the temples, a plain grey-blue odhni, seen from the side, still looking after the chariot.",
+      "ambience": "city",
+      "music": "grief-string",
+      "accent": "none",
+      "transition": "page",
+      "moves": [
+        {
+          "how": "code",
+          "what": "dust drifting behind the chariot"
+        }
+      ],
+      "characters": [
+        "dhanavati-older"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "गंगा पर चंद्रप्रभ",
+      "id": "ashes-in-the-ganga",
+      "mood": "day",
+      "alt": "गंगा की सीढ़ियों पर कलश से पिता की अस्थियाँ बहाता चंद्रप्रभ",
+      "prompt": "Dawn on the stone steps of the Ganga. King Chandraprabha, in plain undyed travelling clothes without a crown, stands knee-deep and lets the ashes of his father go from a small clay urn; marigolds float away. His face is quiet, not yet at peace.",
+      "ambience": "river",
+      "music": "grief-string",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "flowers drifting on the water"
+        }
+      ],
+      "characters": [
+        "chandraprabha"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos"
+      ]
+    },
+    {
+      "at": "पानी हिला।",
+      "id": "three-hands",
+      "mood": "dusk",
+      "alt": "कुएँ के काले पानी से ऊपर उठे तीन खुले हाथ, मुँडेर पर झुका चंद्रप्रभ",
+      "prompt": "Looking steeply down into an old round stone well at Gaya at dusk. Out of the black water rise three forearms, palms open and up. The first, dark and thin, has a thick iron nail in its palm. The second, long and slender, wears a ring of twisted grass. The third, strong and old, wears a heavy gold signet ring. At the rim above, King Chandraprabha kneels, a single ball of cooked rice in his hand, staring. Three terrified priests draw back.",
+      "ambience": "silence",
+      "music": "damru",
+      "accent": "none",
+      "transition": "riser",
+      "moves": [
+        {
+          "how": "code",
+          "what": "rings spreading on the black water"
+        }
+      ],
+      "characters": [
+        "chandraprabha"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "blood or gore",
+        "faces in the water",
+        "threads across the priests' chests"
+      ]
+    },
+    {
+      "at": "चंद्रप्रभ को आगे",
+      "id": "tooth-marks",
+      "mood": "dusk",
+      "alt": "मुहर वाली अँगूठी पर दाँतों के छोटे निशान; उसकी ओर बढ़कर रुका हुआ हाथ",
+      "prompt": "Very close: the old king's hand open above black water, on its gold signet ring a row of tiny tooth marks. From above comes Chandraprabha's own long slender hand holding one ball of rice, stopped a hand's breadth away. Out of focus on either side the hand with the grass ring, the same shape as his own, and the dark hand with the nail.",
+      "ambience": "silence",
+      "music": "none",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "a slow glint on the ring"
+        }
+      ],
+      "characters": [],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "blood or gore",
+        "faces"
+      ]
+    },
+    {
+      "at": "\"तो बोलो, राजा,\"",
+      "use": "riddle"
+    },
+    {
+      "at": "विक्रम ने तुरंत नहीं",
+      "use": "verdict"
+    },
+    {
+      "at": "\"सोना!\" बेताल ने",
+      "use": "betal-argues"
+    },
+    {
+      "at": "\"कुएँ से तीन हाथ",
+      "use": "night-walk"
+    },
+    {
+      "at": "और बोझ उतर गया।",
+      "use": "flight"
+    },
+    {
+      "at": "पेड़ के नीचे पहुँचा,",
+      "id": "the-hand-that-points",
+      "mood": "night",
+      "alt": "शीशम से उलटा लटका बेताल एक उँगली से दूर बरगद की लाल आग दिखाता हुआ",
+      "prompt": "The twisted shinshapa tree on an almost black night. Betal hangs upside down by his bent knees from the long bare branch, a crooked smile, one arm stretched out, a long finger pointing away across the black plain to a tiny red fire under a huge banyan. King Vikram, in his night clothes, stands before him, his head just turning to follow the finger. Nothing is around Betal's neck. Low far pyres give thin orange edges. No moon.",
+      "ambience": "night",
+      "music": "night-drone",
+      "accent": "none",
+      "transition": "drop",
+      "moves": [
+        {
+          "how": "code",
+          "what": "the far red fire pulsing"
+        }
+      ],
+      "characters": [
+        "vikram",
+        "betal"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "any figure beside the far fire"
+      ]
+    }
+  ]
+}
