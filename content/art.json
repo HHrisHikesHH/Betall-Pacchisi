@@ -62,7 +62,20 @@
     "shankhachuda": "Shankhachuda: a young Naga man, drawn as a fully human figure with a faint green-grey tint to the skin and five cobra hoods fanned behind his head, no snake tail; a lean anxious face, oiled black hair, a plain white dhoti with a cloth over his shoulders; no forehead mark.",
     "naga-mother": "Shankhachuda's mother: a small, bent old Naga woman, drawn as a fully human figure with a faint green-grey tint to the skin and three cobra hoods behind her head, no snake tail; white hair, a faded indigo sari covering her fully; no forehead mark.",
     "vasuki-guard": "The guard of the Naga king: a middle-aged Naga man, drawn as a fully human figure with a faint green-grey tint to the skin and three cobra hoods behind his head, no snake tail; a plain dark-blue tunic, a short spear held upright, a lamp at his belt, a tired blank face; no forehead mark.",
-    "garuda": "Garuda: a powerful human body and arms with an eagle's head and a hooked golden beak, vast golden-red wings, gold armlets, eagle talons for feet; fully clothed in a gold-trimmed dhoti and nothing around any neck."
+    "garuda": "Garuda: a powerful human body and arms with an eagle's head and a hooked golden beak, vast golden-red wings, gold armlets, eagle talons for feet; fully clothed in a gold-trimmed dhoti and nothing around any neck.",
+    "anangamanjari": "Anangamanjari: an adult young woman of about twenty-two, a merchant's daughter, a wide quiet mouth and thoughtful eyes, black hair in a loose low bun with a white jasmine string, a marigold-yellow sari with a narrow maroon border covering her fully, small pearl earrings and thin gold bangles, a tiny red tikli on her forehead and no sect mark.",
+    "malatika": "Malatika: an adult young woman of about twenty-three, sturdy, with strong brows and a direct gaze, one thick black braid, a leaf-green sari with a white border covering her fully, plain shell bangles, a tiny red tikli on her forehead and no sect mark.",
+    "manivarman": "Manivarman: a merchant of about twenty-eight, slim, clean-shaven with a soft, tired, gentle face, a dusty slate-blue tunic to the knee, a white dhoti, a small neat cream turban; no forehead mark.",
+    "kamalakara": "Kamalakara: a young man of about twenty-four with curly shoulder-length black hair, a thin moustache and large startled eyes, a sea-green long-sleeved tunic closed to the collar and a white dhoti, no turban; no forehead mark.",
+    "arthadatta": "Arthadatta: a round, soft-faced merchant of about fifty-five with a full grey moustache, a plum-coloured long coat, a white dhoti, a gold-edged orange turban and several finger rings; no forehead mark.",
+    "rupavati": "Rupavati: an adult woman of about thirty, a long calm face, large steady dark eyes, black hair in a low knot with white jasmine, a deep peacock-blue sari with a narrow silver border covering her fully, a grey-blue shawl, small silver earrings and plain bangles; no forehead mark.",
+    "kanakadatta": "Kanakadatta: an adult man of about twenty-five, slight, a clean-shaven narrow face, watchful eyes, neat short black hair, a mustard tunic, white dhoti and rust-red turban. As the disciple: plain brown clothes. As the mad lover: dusty loose hair, a grey tunic and a maroon shawl. As minister: a cream robe, green sash and white turban. No forehead mark.",
+    "punyasharira": "Punyasharira: an old woman ascetic, thin and upright, a deeply lined kind face, white hair in a loose topknot, a faded earth-brown cloth covering her fully, bare feet; no sect mark, beads or ornament.",
+    "ratnadatta": "Ratnadatta: a man of about forty with long oiled curls and a thin moustache, a rose-pink silk tunic, a white dhoti, pearl earrings and a green shawl; no forehead mark.",
+    "manidatta": "Manidatta: a broad man in his late thirties with huge upturned moustaches, a dark red padded tunic, a leather belt, a white dhoti and a grey turban; no forehead mark.",
+    "kumaradatta": "Kumaradatta: a thin, stooping man of about thirty with a pointed beard and ink-stained fingers, a pale green tunic, a white dhoti, a palm-leaf book in hand; no forehead mark.",
+    "vikramabahu": "King Vikramabahu: a stout, cheerful king of about sixty, a trimmed grey beard, a plum robe with gold edging, a small gold crown; not King Vikram; no forehead mark.",
+    "pratapasena": "Prince Pratapasena: a young adult prince in a white tunic, a scarlet cloak and a gold helmet, seen only from behind (except as the tiny painted figure on the cloth)."
   },
   "refs": {
     "style": {
@@ -176,7 +189,9 @@
       "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view with the inside of the left wrist turned out to show the old burn scar, (2) left profile, (3) back view with a cloth bundle on his shoulder. Above them a head-and-shoulders close-up in profile. After style.webp also attach madanasundari.webp and dhavala.webp, for likeness only: give him his sister Madanasundari's eyes, nose and mouth, and exactly Dhavala's height, build, skin tone and clothes; their faces must not be copied whole. Write only the name \"Brother\" in small plain letters at the top."
     },
     "madanasena": {
-      "allow": ["forehead marks"],
+      "allow": [
+        "forehead marks"
+      ],
       "kind": "character",
       "name": "Madanasena",
       "prompt": "Character reference sheet on plain aged paper, four full-length views of the same woman side by side, evenly lit, same scale: (1) front view in day clothes, (2) left profile in day clothes, (3) front view as a bride, (4) back view as a bride. Above them a head-and-shoulders close-up in profile. Write only the name \"Madanasena\" in small plain letters at the top."
