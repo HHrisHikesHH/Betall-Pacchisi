@@ -1,0 +1,375 @@
+{
+  "scenes": [
+    {
+      "at": "विक्रम ने शीशम के नीचे",
+      "id": "aching-shoulder",
+      "mood": "night",
+      "alt": "शीशम के नीचे बेताल को पीठ पर लादते, कंधे की टीस से दाँत भींचते राजा विक्रम",
+      "prompt": "Close, at the foot of the twisted shinshapa tree on an almost black night: King Vikram, in his night clothes, has just heaved Betal onto his back and straightens with a wince, teeth clenched, his right shoulder hunched with pain. Betal, slumped over the king's back with arms hanging, lays one long cold finger exactly on the king's aching right shoulder and looks at it with a sly, curious smile. Nothing is around Betal's neck. One low pyre far to the left is the only light, catching both faces. The night is truly frightening.",
+      "ambience": "night",
+      "music": "night-drone",
+      "accent": "betal-rattle",
+      "moves": [
+        {
+          "how": "layer",
+          "what": "Betal's finger tapping the shoulder",
+          "change": "Betal's hand and finger"
+        }
+      ],
+      "characters": [
+        "vikram",
+        "betal"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks",
+        "a cut rope on the branch"
+      ]
+    },
+    {
+      "at": "पेड़ काँपा",
+      "id": "tree-rains-gold",
+      "mood": "day",
+      "alt": "बादलों तक उठता कल्पवृक्ष, घाटी के गाँवों पर बरसता सोना; नीचे हाथ जोड़े जीमूतवाहन",
+      "prompt": "A Himalayan valley in bright morning light, snow peaks in patterned rows. In a walled palace garden of Kanchanapura, gold-domed, a huge jewel-leaved wishing tree rises off the ground into the clouds, its roots trailing in the air. From its crown a shower of gold coins and gold leaves falls over terraced fields and small village roofs below, where tiny villagers hold up cloths and baskets in joy. In the garden Jimutavahana, as on his sheet: a slender young prince of the sky, calm gentle face, pale blue fully covering tunic and white dhoti, a white flower garland, a small round crest-jewel glowing in a knot of his black hair, stands with palms joined, looking up; beside him his father King Jimutaketu, as on his sheet, an old king with a white beard and a gold crown, watches in wonder. Where the tree stood, an empty hole of dark earth.",
+      "ambience": "forest",
+      "music": "bansuri",
+      "accent": "none",
+      "transition": "reveal",
+      "moves": [
+        {
+          "how": "code",
+          "what": "gold falling slowly from the tree's crown"
+        }
+      ],
+      "characters": [
+        "jimutavahana",
+        "jimutaketu"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "halos",
+        "weapons"
+      ]
+    },
+    {
+      "at": "एक दिन वह गौरी",
+      "id": "veena-in-the-temple",
+      "mood": "day",
+      "alt": "मलय पर गौरी के मंदिर में वीणा बजाती मलयवती, द्वार पर ठिठका जीमूतवाहन",
+      "prompt": "A small stone temple of the goddess Gauri on Mount Malaya among sandalwood trees, its inner shrine with a simple dark stone image of the goddess (no forehead mark). Inside, Malayavati, as on her sheet: an adult young woman with a composed, intelligent face, a deep green odhni and a saffron skirt and blouse that cover her fully, one long black plait, sits playing a veena; she has just raised her eyes. Two companions behind her hide their smiles behind their hands. At the doorway Jimutavahana, as on his sheet: a slender young prince of the sky, calm gentle face, pale blue fully covering tunic and white dhoti, a white flower garland, a small round crest-jewel glowing in a knot of his black hair, has stopped, one hand on the door post. Soft afternoon light, garlands of white flowers on a tray between them.",
+      "ambience": "temple",
+      "music": "bansuri",
+      "accent": "none",
+      "transition": "whoosh-slow",
+      "moves": [
+        {
+          "how": "layer",
+          "what": "Malayavati's fingers on the veena strings",
+          "change": "her hands"
+        }
+      ],
+      "characters": [
+        "malayavati",
+        "jimutavahana"
+      ],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "any rope, cord or noose anywhere"
+      ]
+    },
+    {
+      "at": "पास पहुँचे, तो टीले",
+      "id": "beach-of-bones",
+      "mood": "day",
+      "alt": "समुद्र किनारे नागों की हड्डियों के सफ़ेद टीले, उनके बीच खड़े जीमूतवाहन और मित्रावसु",
+      "prompt": "A wide sea shore under a hard white noon sky. Along the sand rise tall white mounds, one behind another like snow hills, and close up they are heaps of sun-cracked bones and skulls; behind many skulls spreads a fan of thin bones like an opened cobra hood. Sea birds stand on the nearest mound. Far out, a single black rock stands at the water's edge, stained with dark brown streaks. In the foreground Jimutavahana, as on his sheet: a slender young prince of the sky, calm gentle face, pale blue fully covering tunic and white dhoti, a white flower garland, a small round crest-jewel glowing in a knot of his black hair, stands still, his smile gone; beside him Mitravasu, as on his sheet: a young man with a short beard, a saffron tunic and a turban, looks away toward the sea. Bleak, not gory: no flesh, no blood.",
+      "ambience": "sea",
+      "music": "grief-string",
+      "accent": "none",
+      "transition": "whoosh-slow",
+      "moves": [
+        {
+          "how": "code",
+          "what": "waves washing in along the shore"
+        }
+      ],
+      "characters": [
+        "jimutavahana",
+        "mitravasu"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "flesh or fresh blood",
+        "any living Naga"
+      ]
+    },
+    {
+      "at": "सौदा अच्छा चला।",
+      "id": "the-red-cloth",
+      "mood": "night",
+      "alt": "रात में नागों की बस्ती: तह किया लाल कपड़ा लिए एक घर का दरवाज़ा खटखटाता वासुकि का पहरेदार",
+      "prompt": "The underground Naga city of Patala at night: in the far background a lit palace with many lamps on its terraces and a busy lit market street. In the foreground a narrow dark lane of small humble houses. Nagas are drawn as fully human figures with a faint green-grey tint to the skin and a fan of cobra hoods rising behind the head like a canopy (five hoods for Shankhachuda, three for every other Naga), no snake tails. The guard of the Naga king, as on his sheet: a middle-aged Naga with three hoods, a plain dark-blue tunic and a short spear held upright, a lamp at his belt, stands at one small door and raps on it with his knuckles; folded over his other forearm is a bright red cloth. His face is tired and blank, a man doing a nightly task. A crack of lamplight shows at the door's edge.",
+      "ambience": "indoors",
+      "music": "night-drone",
+      "accent": "none",
+      "transition": "swell",
+      "moves": [
+        {
+          "how": "layer",
+          "what": "the guard's knocking hand",
+          "change": "his raised hand"
+        }
+      ],
+      "characters": [
+        "vasuki-guard"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "snake tails",
+        "King Vasuki himself"
+      ]
+    },
+    {
+      "at": "चट्टान से कुछ दूर",
+      "id": "mother-and-son",
+      "mood": "day",
+      "alt": "समुद्र किनारे बेटे शंखचूड के कंधों पर लाल कपड़ा ठीक करती बूढ़ी नागमाता",
+      "prompt": "Morning on the sea shore, the black stained rock a little way off. Nagas are drawn as fully human figures with a faint green-grey tint to the skin and a fan of cobra hoods rising behind the head like a canopy (five hoods for Shankhachuda, three for every other Naga), no snake tails. On the sand an old Naga mother, as on her sheet: a small, bent old woman with white hair, three hoods, a faded indigo sari covering her fully, kneels and straightens the folds of a bright red cloth draped over the shoulders of her son Shankhachuda, as on his sheet: a young Naga man with five hoods, a lean anxious face, oiled black hair, a plain white dhoti. His eyes are wet; her hands do not stop moving. Beside them a small tied food bundle lies unopened. Far behind them, half hidden by a dune, Jimutavahana, as on his sheet: a slender young prince of the sky, calm gentle face, pale blue fully covering tunic and white dhoti, a white flower garland, a small round crest-jewel glowing in a knot of his black hair, has stopped and is listening.",
+      "ambience": "sea",
+      "music": "grief-string",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "layer",
+          "what": "the mother's hands smoothing the red cloth",
+          "change": "her hands"
+        }
+      ],
+      "characters": [
+        "naga-mother",
+        "shankhachuda",
+        "jimutavahana"
+      ],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "snake tails",
+        "cloth wound around the neck"
+      ]
+    },
+    {
+      "at": "वह चट्टान काली थी",
+      "id": "alone-on-the-rock",
+      "mood": "day",
+      "alt": "समुद्र किनारे की काली, दाग़दार चट्टान पर अकेले बैठा जीमूतवाहन",
+      "prompt": "The black execution rock at the sea's edge, its surface streaked with old brown stains, waves breaking white at its foot. On top, small against a vast pale sky, Jimutavahana, as on his sheet: a slender young prince of the sky, calm gentle face, pale blue fully covering tunic and white dhoti, a white flower garland, a small round crest-jewel glowing in a knot of his black hair, sits alone and upright, hands resting open on his knees, face calm, almost smiling, looking out to sea. The empty beach behind him; the white mounds far off. Far on the horizon the sky has just begun to darken in one place.",
+      "ambience": "sea",
+      "music": "none",
+      "accent": "child-silence",
+      "moves": [
+        {
+          "how": "code",
+          "what": "waves breaking at the foot of the rock"
+        }
+      ],
+      "characters": [
+        "jimutavahana"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "any bindings"
+      ]
+    },
+    {
+      "at": "पहले हवा बदली।",
+      "id": "garuda-descends",
+      "mood": "day",
+      "alt": "सूरज ढकते विशाल पंखों के साथ चट्टान पर झपटता गरुड़, उखड़कर गिरती मणि",
+      "prompt": "The last attached image is the kept alone-on-the-rock painting: take from it only the rock, the sea and the shore; do not copy its pose or layout. The sky is darkened by two immense golden-red wings spread from edge to edge; the waves are flattened in one direction. Garuda, as on his sheet: a powerful human body and arms, an eagle's head with a hooked golden beak, vast golden-red wings, gold armlets, eagle talons for feet, swoops onto the rock and grips Jimutavahana around the shoulders and waist in his talons, lifting him; Jimutavahana's face is calm, eyes open. A small round crest-jewel is falling away through the air below them, with a thin streak of red. Dramatic but not gory: no open wounds, no flesh.",
+      "ambience": "sea",
+      "music": "damru",
+      "accent": "none",
+      "transition": "swell",
+      "moves": [
+        {
+          "how": "layer",
+          "what": "the vast wings beating",
+          "change": "Garuda's wings"
+        },
+        {
+          "how": "code",
+          "what": "the jewel falling"
+        }
+      ],
+      "characters": [
+        "garuda",
+        "jimutavahana"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "gore, open wounds or torn flesh",
+        "eating shown"
+      ]
+    },
+    {
+      "at": "उसी समय मलय के आश्रम में",
+      "id": "the-jewel-falls",
+      "mood": "day",
+      "alt": "आश्रम के आँगन में मलयवती के पैरों के पास गिरी, ख़ून लगी मणि",
+      "prompt": "A simple hermitage courtyard on Mount Malaya, swept earth and flat stones, a thatched hut, sandalwood trees. Malayavati, as on her sheet, stands frozen with a water pot slipping from her hip, looking down. At her feet on a flat stone lies a small round crest-jewel, glowing, with a smear of fresh red on it. Behind her, in the hut doorway, old Queen Kanakavati, as on her sheet: a grey-haired queen in a plain cream sari covering her fully, has turned her head.",
+      "ambience": "forest",
+      "music": "none",
+      "accent": "gem-fall",
+      "transition": "impact",
+      "characters": [
+        "malayavati",
+        "kanakavati"
+      ],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "pools of blood"
+      ]
+    },
+    {
+      "at": "वह दौड़ा।",
+      "id": "running-uphill",
+      "mood": "forest",
+      "alt": "ख़ून की बूँदों के पीछे पहाड़ की खड़ी चढ़ाई पर दौड़ता, पुकारता शंखचूड",
+      "prompt": "A steep rocky mountain slope of Malaya with thorny bushes, the sea far below. Shankhachuda, as on his sheet, a young Naga man with five cobra hoods spread wide behind his head and the bright red cloth tied tight at his waist, runs uphill, gasping, one arm flung up, mouth open in a shout. On the stones before his feet a trail of small dark-red drops leads upward. High on the peak above, small against the sky, the golden-red wings of Garuda, folded. Nagas are drawn as fully human figures with a faint green-grey tint to the skin and a fan of cobra hoods rising behind the head like a canopy (five hoods for Shankhachuda, three for every other Naga), no snake tails.",
+      "ambience": "forest",
+      "music": "damru",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "layer",
+          "what": "his raised arm and the red cloth's ends",
+          "change": "his arm and cloth ends"
+        }
+      ],
+      "characters": [
+        "shankhachuda",
+        "garuda"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "snake tails",
+        "gore"
+      ]
+    },
+    {
+      "at": "मलयवती रोई नहीं।",
+      "id": "reproach-to-gauri",
+      "mood": "dusk",
+      "alt": "मलय की चोटी पर गौरी के मंदिर की ओर मुड़कर ललकारती मलयवती; पीछे शोक में डूबा परिवार",
+      "prompt": "A rocky mountain peak at dusk. Malayavati, as on her sheet, stands upright, dry-eyed, her face fierce, one arm stretched toward a small temple spire far off on another hill, the crest-jewel clenched in her other fist. Behind her old Queen Kanakavati, as on her sheet, kneels holding her son's head in her lap; his body lies covered to the chin by a pale shawl, eyes closed. Old King Jimutaketu, as on his sheet, sits slumped on a stone, his staff fallen. Shankhachuda lies with his head bowed at the old king's feet, hoods lowered. Garuda, as on his sheet: a powerful human body and arms, an eagle's head with a hooked golden beak, vast golden-red wings, gold armlets, eagle talons for feet, stands apart with wings drooping and head bowed. Nagas are drawn as fully human figures with a faint green-grey tint to the skin and a fan of cobra hoods rising behind the head like a canopy (five hoods for Shankhachuda, three for every other Naga), no snake tails.",
+      "ambience": "forest",
+      "music": "grief-string",
+      "accent": "none",
+      "transition": "bell-2",
+      "characters": [
+        "malayavati",
+        "kanakavati",
+        "jimutaketu",
+        "jimutavahana",
+        "shankhachuda",
+        "garuda"
+      ],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "wounds or blood on the body",
+        "halos"
+      ]
+    },
+    {
+      "at": "गरुड़ ने हाँ कह दी।",
+      "id": "bones-rise",
+      "mood": "day",
+      "alt": "समुद्र किनारे हड्डियों के टीलों से उठते, आँखें मलते नाग",
+      "prompt": "The last attached image is the kept beach-of-bones painting: take from it only the shore, the sea and the black rock; do not copy its pose or layout. Bright gentle morning light. The white mounds are melting away as Naga men and women of every age but all adults, Nagas are drawn as fully human figures with a faint green-grey tint to the skin and a fan of cobra hoods rising behind the head like a canopy (five hoods for Shankhachuda, three for every other Naga), no snake tails, sit up and stand from them, fully clothed in plain everyday cloth, rubbing their eyes and looking at one another as if waking from a long sleep. A few loose bones still lie on the sand. A soft shower of flowers falls from the sky.",
+      "ambience": "sea",
+      "music": "bansuri",
+      "accent": "none",
+      "transition": "reveal",
+      "moves": [
+        {
+          "how": "code",
+          "what": "flowers drifting down"
+        }
+      ],
+      "characters": [],
+      "allow": [
+        "forehead marks"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks other than a woman's tiny red tikli",
+        "snake tails",
+        "skeletons walking",
+        "children"
+      ]
+    },
+    {
+      "at": "\"तो राजा,\" बेताल ने फिर कहा",
+      "use": "riddle"
+    },
+    {
+      "at": "राजा के पैर नहीं रुके।",
+      "use": "verdict"
+    },
+    {
+      "at": "बेताल ने एक लंबी सीटी",
+      "use": "betal-argues"
+    },
+    {
+      "at": "कंधा एकाएक हल्का",
+      "use": "flight"
+    },
+    {
+      "at": "विक्रम मुड़ा, और चल पड़ा।",
+      "id": "the-worn-path",
+      "mood": "night",
+      "alt": "राख में शीशम तक बनी, पैरों से दबी पगडंडी; उसके बीच रुककर नीचे देखते राजा विक्रम",
+      "prompt": "Seen low, from just behind King Vikram's feet: across the grey ash of the cremation ground runs a single deep, smooth, trodden path of countless overlapping footprints, leading straight to the twisted shinshapa tree far ahead. King Vikram, in his night clothes, alone and with an empty shoulder, has stopped in the middle of the path and looks down at it, one hand pressed to his right shoulder. On either side the ash is smooth and untouched. Far ahead, on the tree's one long bare branch, Betal hangs upside down by his bent knees, small and pale, not laughing, watching. Nothing is around Betal's neck. Two low pyres beside the path are the only light. The night is truly frightening and almost black. No moon.",
+      "ambience": "night",
+      "music": "night-drone",
+      "accent": "none",
+      "moves": [
+        {
+          "how": "code",
+          "what": "pyre light flickering along the path"
+        }
+      ],
+      "characters": [
+        "vikram",
+        "betal"
+      ],
+      "avoid": [
+        "any rope or cord around anyone's neck",
+        "forehead marks",
+        "a cut rope on the branch"
+      ]
+    }
+  ]
+}
