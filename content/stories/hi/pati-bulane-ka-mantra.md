@@ -3,7 +3,9 @@ order: 15
 slug: pati-bulane-ka-mantra
 title: पति बुलाने का मंत्र
 summary: बारह साल से पहरे में बैठी एक पत्नी, एक झूठी तपस्विनी, और पति को लौटा लाने वाला एक मंत्र। फिर ठगों के उस्ताद ने एक ही औरत को मरी हुई भी दिखा दिया, और ज़िंदा भी।
-status: draft
+status: approved
+approved_on: 2026-12-29
+approved_commit: 6dc28a6
 answer: "मूलदेव," विक्रम ने कहा।
 ---
 

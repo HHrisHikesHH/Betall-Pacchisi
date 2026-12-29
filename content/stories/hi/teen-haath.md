@@ -3,7 +3,9 @@ order: 14
 slug: teen-haath
 title: तीन हाथ
 summary: एक राजा पिता का पिंड लेकर कुएँ पर झुका, और पानी से उसे लेने के लिए एक नहीं, तीन हाथ निकले। एक में कील थी, एक में घास की अँगूठी, एक में राजा की मुहर।
-status: draft
+status: approved
+approved_on: 2026-12-29
+approved_commit: 6dc28a6
 answer: विक्रम ने तुरंत नहीं कहा।
 ---
 
