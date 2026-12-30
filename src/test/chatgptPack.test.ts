@@ -15,4 +15,11 @@ describe('content/art/chatgpt', () => {
     }
     expect(Object.keys(committed).filter((path) => !path.endsWith('/START.md'))).toHaveLength(Object.keys(built).length);
   });
+
+  it('has the pictures of every tale, each with one row in START.md', () => {
+    const built = Object.keys(buildPack(artNotes as ArtNotes, scenes, library.shared));
+    for (const scene of Object.values(scenes).flat()) expect(built).toContain(`${scene.key.replace('/', '--')}.md`);
+    const rows = [...committed['/content/art/chatgpt/START.md'].matchAll(/^\| \d+ \| `([^`]+)`/gm)].map((row) => row[1]);
+    expect([...rows].sort()).toEqual([...built].sort());
+  });
 });

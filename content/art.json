@@ -244,6 +244,175 @@
       "kind": "character",
       "name": "Padmanabha",
       "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Padmanabha\" in small plain letters at the top."
+    },
+    "manahsvami": {
+      "kind": "character",
+      "name": "Manahsvami",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Manahsvami\" in small plain letters at the top."
+    },
+    "manahsvami-as-woman": {
+      "kind": "character",
+      "name": "Manahsvami disguised as a young woman",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Manahsvami disguised\" in small plain letters at the top."
+    },
+    "shashiprabha": {
+      "allow": [
+        "forehead marks"
+      ],
+      "kind": "character",
+      "name": "Princess Shashiprabha",
+      "prompt": "Character reference sheet on plain aged paper, four full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view, (4) front view as a bride, in a heavier saffron-and-gold wedding sari with its end drawn forward over her head. Above them a head-and-shoulders close-up in profile. Write only the name \"Shashiprabha\" in small plain letters at the top."
+    },
+    "muladeva": {
+      "kind": "character",
+      "name": "Muladeva",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, the small brass box open in his hand, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Muladeva\" in small plain letters at the top."
+    },
+    "muladeva-old-brahman": {
+      "kind": "character",
+      "name": "Muladeva disguised as an old brahman",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view leaning on his staff, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Muladeva disguised\" in small plain letters at the top."
+    },
+    "shashi": {
+      "kind": "character",
+      "name": "Shashi",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Shashi\" in small plain letters at the top."
+    },
+    "yashaketu": {
+      "kind": "character",
+      "name": "King Yashaketu",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) seated. Above them a head-and-shoulders close-up in profile. Write only the name \"Yashaketu\" in small plain letters at the top."
+    },
+    "jimutavahana": {
+      "kind": "character",
+      "name": "Jimutavahana",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Jimutavahana\" in small plain letters at the top."
+    },
+    "jimutaketu": {
+      "kind": "character",
+      "name": "King Jimutaketu",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view leaning on a plain staff. Above them a head-and-shoulders close-up in profile. Write only the name \"Jimutaketu\" in small plain letters at the top."
+    },
+    "kanakavati": {
+      "kind": "character",
+      "name": "Queen Kanakavati",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Kanakavati\" in small plain letters at the top."
+    },
+    "malayavati": {
+      "kind": "character",
+      "name": "Malayavati",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Malayavati\" in small plain letters at the top."
+    },
+    "naga-mother": {
+      "kind": "character",
+      "name": "Shankhachuda's mother",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view showing the three hoods. Above them a head-and-shoulders close-up in profile. Write only the name \"Naga mother\" in small plain letters at the top."
+    },
+    "shankhachuda": {
+      "kind": "character",
+      "name": "Shankhachuda",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view showing the five hoods. Above them a head-and-shoulders close-up in profile. Write only the name \"Shankhachuda\" in small plain letters at the top."
+    },
+    "garuda": {
+      "kind": "character",
+      "name": "Garuda",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same figure side by side, evenly lit, same scale: (1) front view, wings folded, (2) left profile, wings folded, (3) front view, wings spread wide. Above them a head-and-shoulders close-up in profile. Write only the name \"Garuda\" in small plain letters at the top."
+    },
+    "arthadatta": {
+      "kind": "character",
+      "name": "Arthadatta",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Arthadatta\" in small plain letters at the top."
+    },
+    "manivarman": {
+      "kind": "character",
+      "name": "Manivarman",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Manivarman\" in small plain letters at the top."
+    },
+    "anangamanjari": {
+      "allow": [
+        "forehead marks"
+      ],
+      "kind": "character",
+      "name": "Anangamanjari",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Anangamanjari\" in small plain letters at the top."
+    },
+    "kamalakara": {
+      "kind": "character",
+      "name": "Kamalakara",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Kamalakara\" in small plain letters at the top."
+    },
+    "malatika": {
+      "allow": [
+        "forehead marks"
+      ],
+      "kind": "character",
+      "name": "Malatika",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Malatika\" in small plain letters at the top."
+    },
+    "ratnadatta": {
+      "kind": "character",
+      "name": "Ratnadatta",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Ratnadatta\" in small plain letters at the top."
+    },
+    "manidatta": {
+      "kind": "character",
+      "name": "Manidatta",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Manidatta\" in small plain letters at the top."
+    },
+    "kanakadatta": {
+      "kind": "character",
+      "name": "Kanakadatta",
+      "prompt": "Character reference sheet on plain aged paper, four full-length views of the same man side by side, evenly lit, same scale: (1) front view as a merchant: a long mustard-yellow tunic, white dhoti and small rust-red turban, (2) front view as the disciple: a plain undyed brown cotton tunic and dhoti, no turban, (3) front view as the mad lover: loose dusty hair, a faded maroon shawl over a long grey tunic and dhoti, (4) front view as a minister: a cream robe, dark green sash and white turban. Above them a head-and-shoulders close-up in profile. Write only the name \"Kanakadatta\" in small plain letters at the top."
+    },
+    "rupavati": {
+      "kind": "character",
+      "name": "Rupavati",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Rupavati\" in small plain letters at the top."
+    },
+    "punyasharira": {
+      "kind": "character",
+      "name": "Punyasharira",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Punyasharira\" in small plain letters at the top."
+    },
+    "hiranyavati": {
+      "kind": "character",
+      "name": "Hiranyavati",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Hiranyavati\" in small plain letters at the top."
+    },
+    "dhanavati": {
+      "kind": "character",
+      "name": "Dhanavati",
+      "prompt": "Character reference sheet on plain aged paper, four full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view, (4) front view in plain undyed mourning clothes that cover her fully. Above them a head-and-shoulders close-up in profile. Write only the name \"Dhanavati\" in small plain letters at the top."
+    },
+    "anangasena": {
+      "kind": "character",
+      "name": "Anangasena",
+      "prompt": "Character reference sheet on plain aged paper, four full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view, (4) front view in a sea-green skirt and odhni that cover her fully, with no jewellery at all. Above them a head-and-shoulders close-up in profile. Write only the name \"Anangasena\" in small plain letters at the top."
+    },
+    "kamikalpalata-ascetic": {
+      "kind": "character",
+      "name": "Kamikalpalata disguised as a holy woman",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) seated cross-legged with half-closed eyes. Above them a head-and-shoulders close-up in profile. Write only the name \"Kamikalpalata\" in small plain letters at the top."
+    },
+    "anangasena-father": {
+      "kind": "character",
+      "name": "Anangasena's father",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Father\" in small plain letters at the top."
+    },
+    "anangasena-mother": {
+      "kind": "character",
+      "name": "Anangasena's mother",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same woman side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Mother\" in small plain letters at the top."
+    },
+    "muladeva-as-shashi": {
+      "kind": "character",
+      "name": "Muladeva disguised as Shashi",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. After style.webp also attach muladeva.webp and shashi.webp: the face, beard and build are exactly Muladeva's, the coat, sash and turban exactly Shashi's. Write only the name \"Muladeva as Shashi\" in small plain letters at the top."
+    },
+    "shvetaketu": {
+      "kind": "character",
+      "name": "King Shvetaketu",
+      "prompt": "Character reference sheet on plain aged paper, three full-length views of the same man side by side, evenly lit, same scale: (1) front view, (2) left profile, (3) back view. Above them a head-and-shoulders close-up in profile. Write only the name \"Shvetaketu\" in small plain letters at the top."
     }
   },
   "extras": {
