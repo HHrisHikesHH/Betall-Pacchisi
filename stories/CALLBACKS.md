@@ -10,4 +10,5 @@ Callbacks and call-forwards between tales (D-087). Each brief reads this ledger,
 
 | Motif | Planted in (tale, line) | Called back in (tale, line) | Kind |
 |---|---|---|---|
-| *(none yet)* | | | |
+| Muladeva and the shape-changing pill | TC-015 `ek-goli-do-byah`, Muladeva opens his box | TC-026 `pati-bulane-ka-mantra`, Betal's opening: "रूप बदलने वाली गोली" | callback, same character |
+| Two men named Manahsvami | TC-015, the hero of the pill | TC-019 `teen-haath`, Betal: "यह दूसरा है" | callback, to prevent confusion |

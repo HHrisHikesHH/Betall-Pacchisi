@@ -1,6 +1,6 @@
 # First-release slate
 
-The 19 first-release tales and the frame (D-038). The long-term goal is 25 (D-001, D-035). This table is the **only** status record: there are no per-story status files. Status values and steps: [STORY_WORKFLOW.md](../docs/STORY_WORKFLOW.md#status-values-slatemd). Rows are in reading order (D-089; provisional until the collection grows to 25). New tales wait until the published ones have their pictures (D-107).
+The 18 first-release tales and the frame (D-038, D-117); row 7 is parked. The long-term goal is 25 (D-001, D-035). This table is the **only** status record: there are no per-story status files. Status values and steps: [STORY_WORKFLOW.md](../docs/STORY_WORKFLOW.md#status-values-slatemd). Rows are in reading order (D-089; provisional until the collection grows to 25). New tales wait until the published ones have their pictures (D-107; exception for TC-019 and TC-026, D-120).
 
 | # | ID | Working title | Audit | Evidence confidence | Status | Approved (date, commit) | Note |
 |---|---|---|---|---|---|---|---|
@@ -17,8 +17,8 @@ The 19 first-release tales and the frame (D-038). The long-term goal is 25 (D-00
 | 10 | TC-016 | The sacrifice of Jīmūtavāhana | ADAPT | High | `approved` | 2026-12-25, `5460ad5` | `haddiyon-ka-kinara`. Pictures to paint. |
 | 11 | TC-021 | Anaṅgamañjarī, Maṇivarman and Kamalākara | ADAPT | Moderate to high | `approved` | 2026-12-25, `8c8779b` | `thahre-hue-dil`. Pictures to paint. |
 | 12 | TC-025 | Four brothers and the harlot | MAJOR REWRITE | Low to moderate | `approved` | 2026-12-25, `8c8779b` | `doosri-raat`. Pictures to paint. |
-| 13 | TC-019 | The thief's son: to whom should the funeral offering go? | MAJOR REWRITE | Moderate | `brief` | — |  |
-| 14 | TC-026 | Mūladeva wins a bride for Śaśideva | ADAPT | Low to moderate (provisional) | `brief` | — | Brief look done (D-091): option A. |
+| 13 | TC-019 | The thief's son: to whom should the funeral offering go? | MAJOR REWRITE | Moderate | `approved` | 2026-12-29, `6dc28a6` | `teen-haath`. Pictures to paint. |
+| 14 | TC-026 | Mūladeva wins a bride for Śaśideva | ADAPT | Low to moderate (provisional) | `approved` | 2026-12-29, `6dc28a6` | `pati-bulane-ka-mantra`. D-091 option A. Pictures to paint. |
 | 15 | TC-018 | The brahman's son who failed to gain the magic power | ADAPT | High | `brief` | — |  |
 | 16 | TC-022 | The four brothers who revived a lion | ADAPT | High | `brief` | — |  |
 | 17 | TC-027 | An ogre devastates Arimaulimaṇi's kingdom | MAJOR REWRITE | Low (provisional) | `brief` | — | Brief look done (D-091): option B. |
