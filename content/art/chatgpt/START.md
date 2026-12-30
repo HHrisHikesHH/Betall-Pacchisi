@@ -8,11 +8,11 @@ For each row below:
 
 Do not ask ChatGPT to read the prompt from the repository: in the first try (2026-11-30) it returned pictures that did not follow the file.
 
-Check the picture (faces and clothes match the sheets, everyone opaquely clothed, no thread across a chest or forehead mark (only exception: a tiny red tikli on Madanasena, Lavanyavati, Sunanda and the women in the tale 7 pictures, D-109), no rope on a neck (except the frame's hanged man in rows 145, 147 and 148, D-111), adults look adult, no text or border, right time of day and people), then send it to the coordinator.
+Check the picture (faces and clothes match the sheets, everyone opaquely clothed, no thread across a chest or forehead mark (only exception: a tiny red tikli on Madanasena, Lavanyavati, Sunanda and the women in the tale 7 pictures, D-109, or where the prompt itself gives a woman one), no rope on a neck (except the frame's hanged man in rows 145, 147 and 148, D-111), adults look adult, no text or border, right time of day and people), then send it to the coordinator.
 
 ## Order
 
-Rows 1 to 148 are done; 146 was dropped because ChatGPT would not paint it (in 99, 102 and 108 the scar sits on the forearm or upper arm, not the left wrist; accepted for now; 143 shows a mark on Dharmaraja\'s forehead, kept, D-110). The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
+Rows 149 to 273 are still to paint. Rows 1 to 148 are done; 146 was dropped because ChatGPT would not paint it (in 99, 102 and 108 the scar sits on the forearm or upper arm, not the left wrist; accepted for now; 143 shows a mark on Dharmaraja\'s forehead, kept, D-110). The kept pothi front carries the title, lettered by the user (D-103); its prompt describes the earlier, empty panel.
 
 | # | File | Attach |
 |---|---|---|
@@ -163,5 +163,130 @@ Rows 1 to 148 are done; 146 was dropped because ChatGPT would not paint it (in 9
 | 145 | `katha-ka-aarambh--hanging-man.md` | style, vikram, betal, cremation-ground (or edit your earlier hanging picture, D-111) |
 | 147 | `katha-ka-aarambh--body-on-ground.md` | style, vikram, betal, kept hanging-man painting |
 | 148 | `katha-ka-aarambh--hanging-again.md` | style, vikram, betal, kept hanging-man painting |
+| 149 | `ref-manahsvami.md` | style |
+| 150 | `ref-manahsvami-as-woman.md` | style |
+| 151 | `ref-shashiprabha.md` | style |
+| 152 | `ref-muladeva.md` | style |
+| 153 | `ref-muladeva-old-brahman.md` | style |
+| 154 | `ref-shashi.md` | style |
+| 155 | `ref-yashaketu.md` | style |
+| 156 | `ek-goli-do-byah--spring-festival.md` | style, manahsvami, shashiprabha |
+| 157 | `ek-goli-do-byah--mad-elephant.md` | style, manahsvami, shashiprabha, kept spring-festival painting |
+| 158 | `ek-goli-do-byah--the-pills.md` | style, manahsvami, muladeva, muladeva-old-brahman, shashi |
+| 159 | `ek-goli-do-byah--old-man-at-court.md` | style, manahsvami-as-woman, muladeva-old-brahman, yashaketu |
+| 160 | `ek-goli-do-byah--the-reveal.md` | style, manahsvami, shashiprabha |
+| 161 | `ek-goli-do-byah--groom-sees.md` | style, manahsvami-as-woman |
+| 162 | `ek-goli-do-byah--council-of-fear.md` | style, yashaketu |
+| 163 | `ek-goli-do-byah--tale-of-ila.md` | style, manahsvami-as-woman |
+| 164 | `ek-goli-do-byah--dark-road.md` | style |
+| 165 | `ek-goli-do-byah--false-son.md` | style, muladeva-old-brahman, shashi, yashaketu, kept old-man-at-court painting |
+| 166 | `ek-goli-do-byah--given-before-fire.md` | style, shashiprabha, muladeva-old-brahman, shashi, yashaketu |
+| 167 | `ek-goli-do-byah--the-dispute.md` | style, manahsvami, shashiprabha, muladeva, shashi |
+| 168 | `ref-jimutavahana.md` | style |
+| 169 | `ref-jimutaketu.md` | style |
+| 170 | `ref-kanakavati.md` | style |
+| 171 | `ref-malayavati.md` | style |
+| 172 | `ref-naga-mother.md` | style |
+| 173 | `ref-shankhachuda.md` | style |
+| 174 | `ref-garuda.md` | style |
+| 175 | `haddiyon-ka-kinara--aching-shoulder.md` | style, vikram, betal |
+| 176 | `haddiyon-ka-kinara--city-of-the-sky.md` | style, jimutavahana |
+| 177 | `haddiyon-ka-kinara--tree-rains-gold.md` | style, jimutavahana, jimutaketu |
+| 178 | `haddiyon-ka-kinara--veena-in-the-temple.md` | style, malayavati, jimutavahana |
+| 179 | `haddiyon-ka-kinara--beach-of-bones.md` | style, jimutavahana |
+| 180 | `haddiyon-ka-kinara--the-red-cloth.md` | style |
+| 181 | `haddiyon-ka-kinara--mother-and-son.md` | style, naga-mother, shankhachuda, jimutavahana |
+| 182 | `haddiyon-ka-kinara--offers-his-place.md` | style, naga-mother, shankhachuda, jimutavahana, kept mother-and-son painting |
+| 183 | `haddiyon-ka-kinara--alone-on-the-rock.md` | style, jimutavahana |
+| 184 | `haddiyon-ka-kinara--garuda-descends.md` | style, garuda, jimutavahana, kept alone-on-the-rock painting |
+| 185 | `haddiyon-ka-kinara--the-jewel-falls.md` | style, malayavati, kanakavati |
+| 186 | `haddiyon-ka-kinara--running-uphill.md` | style, shankhachuda, garuda |
+| 187 | `haddiyon-ka-kinara--reproach-to-gauri.md` | style, malayavati, kanakavati, jimutaketu, jimutavahana, shankhachuda, garuda |
+| 188 | `haddiyon-ka-kinara--bones-rise.md` | style, kept beach-of-bones painting |
+| 189 | `haddiyon-ka-kinara--the-worn-path.md` | style, vikram, betal |
+| 190 | `ref-arthadatta.md` | style |
+| 191 | `ref-manivarman.md` | style |
+| 192 | `ref-anangamanjari.md` | style |
+| 193 | `ref-kamalakara.md` | style |
+| 194 | `ref-malatika.md` | style |
+| 195 | `thahre-hue-dil--untouched-ash.md` | style, vikram, betal, cremation-ground |
+| 196 | `thahre-hue-dil--the-son-in-law-stays.md` | style, arthadatta, manivarman, anangamanjari |
+| 197 | `thahre-hue-dil--closed-boxes.md` | style, manivarman, anangamanjari |
+| 198 | `thahre-hue-dil--window-and-mangoes.md` | style, anangamanjari, kamalakara |
+| 199 | `thahre-hue-dil--no-sleep.md` | style, anangamanjari, malatika |
+| 200 | `thahre-hue-dil--two-friends-by-the-tank.md` | style, malatika, anangamanjari |
+| 201 | `thahre-hue-dil--burning-moon-at-noon.md` | style, kamalakara, malatika |
+| 202 | `thahre-hue-dil--i-have-you.md` | style, anangamanjari, kamalakara, malatika |
+| 203 | `thahre-hue-dil--malatika-keeps-watch.md` | style, malatika |
+| 204 | `thahre-hue-dil--the-crowd-makes-way.md` | style, manivarman, arthadatta, anangamanjari, kamalakara |
+| 205 | `thahre-hue-dil--risen-and-cold.md` | style, anangamanjari, kamalakara, manivarman, arthadatta |
+| 206 | `thahre-hue-dil--the-hollow-embrace.md` | style, malatika, anangamanjari |
+| 207 | `thahre-hue-dil--open-boxes.md` | style, anangamanjari, manivarman |
+| 208 | `thahre-hue-dil--warm-ash.md` | style, vikram, betal, cremation-ground |
+| 209 | `ref-ratnadatta.md` | style |
+| 210 | `ref-manidatta.md` | style |
+| 211 | `ref-kanakadatta.md` | style |
+| 212 | `ref-rupavati.md` | style |
+| 213 | `ref-punyasharira.md` | style |
+| 214 | `doosri-raat--back-turned.md` | style, vikram, betal |
+| 215 | `doosri-raat--caravan-city.md` | style, ratnadatta, manidatta, kanakadatta |
+| 216 | `doosri-raat--three-jewels.md` | style, ratnadatta, manidatta, kanakadatta |
+| 217 | `doosri-raat--closing-door.md` | style, rupavati |
+| 218 | `doosri-raat--song-of-the-river-birds.md` | style, ratnadatta, rupavati |
+| 219 | `doosri-raat--sword-and-pitcher.md` | style, manidatta, rupavati |
+| 220 | `doosri-raat--fourth-brother.md` | style, kanakadatta |
+| 221 | `doosri-raat--dawn-fire.md` | style, kanakadatta, punyasharira |
+| 222 | `doosri-raat--behind-the-jars.md` | style, punyasharira, rupavati, kanakadatta |
+| 223 | `doosri-raat--the-first-back.md` | style |
+| 224 | `doosri-raat--elephants-at-the-river.md` | style |
+| 225 | `doosri-raat--deer-and-fire.md` | style |
+| 226 | `doosri-raat--two-shores.md` | style |
+| 227 | `doosri-raat--head-in-her-lap.md` | style, punyasharira, rupavati, kanakadatta |
+| 228 | `doosri-raat--the-weeping-stranger.md` | style, kanakadatta |
+| 229 | `doosri-raat--the-painted-cloth.md` | style, rupavati |
+| 230 | `doosri-raat--one-question.md` | style, rupavati, kanakadatta |
+| 231 | `doosri-raat--behind-closed-doors.md` | style, kanakadatta |
+| 232 | `doosri-raat--turning-at-the-corner.md` | style, kanakadatta, rupavati |
+| 233 | `doosri-raat--face-or-back.md` | style, vikram |
+| 234 | `ref-hiranyavati.md` | style |
+| 235 | `ref-dhanavati.md` | style |
+| 236 | `teen-haath--open-palm.md` | style, vikram, betal |
+| 237 | `teen-haath--locks-and-ledgers.md` | style, hiranyavati, dhanavati |
+| 238 | `teen-haath--out-of-the-gate.md` | style, hiranyavati, dhanavati |
+| 239 | `teen-haath--thief-in-moonlight.md` | style, hiranyavati, dhanavati |
+| 240 | `teen-haath--water-on-the-nail.md` | style, hiranyavati, dhanavati |
+| 241 | `teen-haath--from-the-roof.md` | style, dhanavati |
+| 242 | `teen-haath--grass-ring.md` | style, dhanavati |
+| 243 | `teen-haath--closed-fist.md` | style, dhanavati, hiranyavati |
+| 244 | `teen-haath--cradle-at-the-gate.md` | style, dhanavati |
+| 245 | `teen-haath--barefoot-king.md` | style |
+| 246 | `teen-haath--teething-ring.md` | style |
+| 247 | `teen-haath--last-to-turn-back.md` | style |
+| 248 | `teen-haath--ashes-in-the-ganga.md` | style |
+| 249 | `teen-haath--three-hands.md` | style |
+| 250 | `teen-haath--tooth-marks.md` | style |
+| 251 | `teen-haath--the-hand-that-points.md` | style, vikram, betal |
+| 252 | `ref-anangasena.md` | style |
+| 253 | `ref-kamikalpalata-ascetic.md` | style |
+| 254 | `ref-anangasena-father.md` | style |
+| 255 | `ref-anangasena-mother.md` | style |
+| 256 | `ref-muladeva-as-shashi.md` | style, muladeva, shashi |
+| 257 | `ref-shvetaketu.md` | style |
+| 258 | `pati-bulane-ka-mantra--closing-hand.md` | style, vikram, betal |
+| 259 | `pati-bulane-ka-mantra--cracked-sandals.md` | style, anangasena |
+| 260 | `pati-bulane-ka-mantra--the-curtain-lifts.md` | style, anangasena, shashi |
+| 261 | `pati-bulane-ka-mantra--the-matchmaker.md` | style, shashi, muladeva |
+| 262 | `pati-bulane-ka-mantra--under-the-pipal.md` | style, kamikalpalata-ascetic |
+| 263 | `pati-bulane-ka-mantra--the-chosen-lie.md` | style, kamikalpalata-ascetic, anangasena, anangasena-father, anangasena-mother |
+| 264 | `pati-bulane-ka-mantra--father-builds.md` | style, anangasena-father, anangasena |
+| 265 | `pati-bulane-ka-mantra--the-first-evening.md` | style, anangasena, shashi |
+| 266 | `pati-bulane-ka-mantra--is-it-his-chin.md` | style, anangasena, shashi, kamikalpalata-ascetic |
+| 267 | `pati-bulane-ka-mantra--at-the-kings-gate.md` | style, muladeva-as-shashi, anangasena |
+| 268 | `pati-bulane-ka-mantra--one-breath.md` | style, shvetaketu, muladeva-as-shashi, shashi |
+| 269 | `pati-bulane-ka-mantra--the-anklet.md` | style, anangasena, kamikalpalata-ascetic |
+| 270 | `pati-bulane-ka-mantra--the-ash.md` | style, anangasena-father, anangasena-mother, shvetaketu |
+| 271 | `pati-bulane-ka-mantra--the-veil-lifts.md` | style, shvetaketu, anangasena, muladeva-as-shashi |
+| 272 | `pati-bulane-ka-mantra--the-tight-bangle.md` | style, anangasena, anangasena-mother, anangasena-father |
+| 273 | `pati-bulane-ka-mantra--the-pale-ring.md` | style, vikram, betal |
 
 The row for `do-aanwle--man-by-the-pillar` repaints it: the old picture predates the dress rules.
