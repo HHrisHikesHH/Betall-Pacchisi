@@ -6,10 +6,6 @@ import type { Scene } from './types';
  * One file per picture in content/art/chatgpt/, each prompt in a block the user copies from GitHub into ChatGPT.
  * Generated: node scripts/prompt-pack.mjs --write
  */
-export const PACK_STORIES = ['katha-ka-aarambh', 'kamal-ke-teen-ishare', 'teen-nazuk-mizaj-bhai', 'raakh-ka-rakhwala', 'do-aanwle', 'badle-hue-sir', 'madanasena-ka-vachan', 'khula-katora'];
-/** Shared scenes the frame does not use, still to be painted. */
-export const PACK_SHARED = ['shared/riddle', 'shared/verdict', 'shared/betal-argues'];
-
 const HOW = 'New ChatGPT chat, GitHub app off. Attach the images the prompt lists, then copy the whole block (copy button, top right) and paste it.';
 
 function page(title: string, saveAs: string, prompt: string, moves: string[] = []): string {
@@ -26,20 +22,15 @@ function page(title: string, saveAs: string, prompt: string, moves: string[] = [
 }
 
 /**
- * File name → content. Reference sheets, the scenes of PACK_STORIES and PACK_SHARED, every other view of a shared
- * scene, then the extras.
+ * File name → content. Reference sheets, the scenes of every tale that has a scene file (so a new tale is never left
+ * out), every other view of a shared scene, then the extras.
  */
 export function buildPack(art: ArtNotes, scenes: Record<string, Scene[]>, shared: SceneLibrary['shared']): Record<string, string> {
   const files: Record<string, string> = {};
   for (const id of Object.keys(art.refs)) {
     files[`ref-${id}.md`] = page(`Reference sheet: ${id}`, `${id}.png`, buildRefPrompt(art, id));
   }
-  const all = Object.values(scenes).flat();
-  const wanted = [
-    ...PACK_STORIES.flatMap((slug) => scenes[slug] ?? []),
-    ...PACK_SHARED.flatMap((key) => all.find((scene) => scene.key === key) ?? []),
-  ];
-  for (const scene of wanted) {
+  for (const scene of Object.values(scenes).flat()) {
     const name = scene.key.replace('/', '--');
     const moves = scene.moves.map(buildMovePrompt).filter((m): m is string => Boolean(m));
     files[`${name}.md`] = page(`Scene: ${scene.key}`, `${scene.key.split('/')[1]}.png`, scene.fullPrompt, moves);
